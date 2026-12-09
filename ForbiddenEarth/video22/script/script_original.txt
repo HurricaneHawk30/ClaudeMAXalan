@@ -1,0 +1,95 @@
+=== 00_hook ===
+Millions of people wake up every morning next to a volcano that could erupt at any time. In one city, the weather forecast tells you where the ash will fall today. In another, lava has already run through the streets twice. And at number one: a city of millions built on top of a sleeping supervolcano that is starting to wake up.
+
+=== 01_catania ===
+Number ten. Catania, Italy.
+
+Catania sits at the foot of Mount Etna, the most active volcano in Europe. Around three hundred thousand people live in the city, and around a million in the area around it.
+
+In 1669, Etna opened a crack in its side and lava flowed for weeks toward Catania. The people tried something no one had tried before. Men covered in wet animal skins dug through the hardened edge of the lava flow to send it in a different direction. It worked. But now the lava was heading for the next town, Paternò, and its people came out armed and chased the diggers away.
+
+The lava reached Catania's walls and poured over them. Before the eruption, the city's castle stood on the seashore. After it, the castle was stranded inland, surrounded by new black rock. You can still see it there today.
+
+=== 02_arequipa ===
+Number nine. Arequipa, Peru.
+
+Arequipa is Peru's second-largest city, home to more than a million people. Above it rises El Misti, a perfect cone almost six thousand meters high. The city center is only seventeen kilometers from the summit, and new neighborhoods are climbing up the volcano's lower slopes.
+
+The city is literally built from volcanoes. Its famous white buildings are made of sillar, a light stone formed from ancient volcanic eruptions. That's why Arequipa is called the White City.
+
+And the ground under it tells the same story. Much of Arequipa stands on ash and mudflows from a large eruption of El Misti about two thousand years ago. Scientists call it one of the most dangerous volcanoes in the world, because of how many people now live in its shadow.
+
+=== 03_auckland ===
+Number eight. Auckland, New Zealand.
+
+Most cities have one volcano nearby. Auckland, New Zealand's largest city, is built on top of around fifty-three of them. The hills in its parks, the lakes and craters between its suburbs, are all old volcanoes.
+
+The youngest is Rangitoto, the island you can see from the city's harbor. It rose out of the sea in a violent eruption about six hundred years ago, and the Māori people living nearby watched it happen.
+
+Here's the unsettling part. In this kind of volcanic field, new eruptions usually don't come from old volcanoes. They break through somewhere new. The magma is still there, deep under the city. Scientists can't say exactly when the next eruption will come, or where. It could be in the sea. It could be in someone's backyard.
+
+=== 04_quito ===
+Number seven. Quito, Ecuador.
+
+Quito is a capital city high in the Andes, home to more than two million people. Wrapped around its western side is a volcano called Pichincha. Its active crater, Guagua Pichincha, is only about eleven kilometers from the city.
+
+In 1660, it covered Quito in thick ash. Then, after centuries of only small activity, it woke up again in 1999. In October that year, huge clouds of ash rose over the city. The airport closed again and again. Schools shut.
+
+People were told not to wash the ash off the streets with water, because wet volcanic ash turns into something like cement and blocks the drains. And Pichincha isn't the only threat. On a clear day, you can see snow-capped Cotopaxi from Quito, one of the most dangerous volcanoes in South America.
+
+=== 05_orting ===
+Number six. Orting, USA.
+
+Mount Rainier towers over Seattle and Tacoma, and around three million people live in the region around it. It hasn't had a big eruption for centuries. But scientists rank it among the most dangerous volcanoes in the United States.
+
+The real danger isn't lava. It's lahars, huge rivers of mud, rock and melted ice that can rush down the valleys. The town of Orting is built right on top of an old lahar that buried this valley about five hundred years ago.
+
+So Orting has sirens. If sensors on the mountain detect a lahar, the sirens go off, and people would have roughly forty to sixty minutes to reach higher ground. Tens of thousands of students in the valley take part in lahar evacuation drills, walking to higher ground on foot.
+
+=== 06_mexico_city ===
+Number five. Mexico City, Mexico.
+
+Seventy kilometers southeast of Mexico City stands Popocatépetl. Its name means "smoking mountain," and it lives up to it. Around twenty-five million people live within a hundred kilometers of its crater.
+
+After a long sleep, it woke up in 1994, and it hasn't really stopped since. On some days, it explodes again and again, sending ash clouds kilometers into the sky.
+
+In May 2023, so much ash fell that both of Mexico City's main airports had to stop flights, and schools closed for more than a hundred thousand students. Soldiers were sent to nearby villages, ready to evacuate. For the people of the region, the volcano they call Don Goyo is simply part of the view, and part of the news.
+
+=== 07_grindavik ===
+Number four. Grindavík, Iceland.
+
+Grindavík was a quiet fishing town of around three thousand eight hundred people in southwest Iceland. In November 2023, thousands of earthquakes shook the ground, and huge cracks opened in its streets. The whole town was evacuated in a single night.
+
+In December, the ground split open just north of town, and lava fountains lit up the sky. Then, on January the fourteenth, 2024, sirens woke people at three in the morning. A new crack opened, and then a second one, less than a hundred meters from the first houses. Lava flowed into the town and set three homes on fire.
+
+Iceland had built giant earth walls to push the lava away, and they saved most of the town. But the eruptions kept coming, again and again. Today, Grindavík lives behind its walls, waiting for the next one.
+
+=== 08_kagoshima ===
+Number three. Kagoshima, Japan.
+
+Across the bay from Kagoshima, a city of six hundred thousand people, stands Sakurajima, one of the most active volcanoes on Earth. It has been erupting almost non-stop since 1955. In some years, it has exploded more than a thousand times.
+
+So the people of Kagoshima have learned to live with it. Every morning, the weather forecast doesn't just tell you if it will rain. It tells you where the volcanic ash will fall, so you know whether to hang your laundry outside.
+
+The city gives every household special yellow bags for ash. People sweep it from their roofs and streets and leave the bags at collection points. On Sakurajima itself, concrete shelters stand along the roads, and children wear helmets on the way to school.
+
+=== 09_goma ===
+Number two. Goma, Democratic Republic of the Congo.
+
+Goma is a city of around two million people on the shore of Lake Kivu. Just twenty kilometers to the north stands Nyiragongo, a volcano with a lake of boiling lava inside its crater. And its lava is some of the fastest-flowing on Earth.
+
+In January 2002, the side of the volcano cracked open. Rivers of lava poured straight through the center of Goma and into the lake, cutting the city in two. Around a fifth of the city was destroyed, about two hundred and fifty people died, and hundreds of thousands fled across the border into Rwanda.
+
+In May 2021, it happened again. Lava raced downhill in the night, and around four hundred thousand people fled. This time, the lava stopped just a few hundred meters from the city.
+
+=== 10_naples ===
+Number one. Naples, Italy.
+
+Everyone knows Vesuvius, the volcano that buried Pompeii in the year 79. Today it looms over Naples, and around six hundred thousand people live in the official red zone around it. But it might not be the biggest danger.
+
+West of Naples lies Campi Flegrei, the Phlegraean Fields. It doesn't look like a volcano at all. It's a giant collapsed crater, about twelve kilometers wide, and half a million people live inside it, in towns like Pozzuoli. It's a supervolcano. Its eruption about thirty-nine thousand years ago was one of the biggest in Europe's history.
+
+And right now, the ground is rising. In some places, it has lifted more than a meter in twenty years. Thousands of small earthquakes shake the area, and they're getting stronger. In 2026, the strongest one ever recorded here damaged buildings and injured people. Italy has a plan to evacuate the whole red zone in seventy-two hours. Scientists don't know if it will ever be needed.
+
+=== 11_outro ===
+Ten cities that live next to a volcano. Would you live in one of them? Tell us in the comments. And subscribe, so you don't miss the next story from Forbidden Earth.
