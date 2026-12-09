@@ -1,5 +1,5 @@
 === 00_hook ===
-Some towns have strange rules. Some have rules that sound impossible. One town only lets you in if you've had surgery. Another won't let you be buried there. One locks itself off from the world every night. And at number one: a whole peninsula where women have not been allowed for more than a thousand years.
+Some towns have strange rules. Some have rules that sound impossible. One town only lets you move in if you've had surgery. Another won't let you be buried there. One locks itself off from the world every night. And at number one: an island so sacred that today, only one man at a time is allowed to set foot on it.
 
 === 01_monowi ===
 Number ten. Monowi, Nebraska, USA.
@@ -10,8 +10,17 @@ Her name is Elsie Eiler, and she's the only resident. In the 1930s, around a hun
 
 But the rules still apply. To keep the town's road signs and streetlights, she has to submit the official village plans to the state every year. She collects taxes from her own tavern, and she issues herself a liquor license. The library is her husband's old book collection, in a small shed next door.
 
-=== 02_sark ===
-Number nine. Sark, Channel Islands.
+=== 02_kennesaw ===
+Number nine. Kennesaw, Georgia, USA.
+
+Most towns have rules about what you're not allowed to own. Kennesaw has a rule about what you must own.
+
+In 1982, the city council passed a law saying that every head of household has to keep a gun and ammunition at home. It was a reply to a town in Illinois that had just banned handguns.
+
+There are exceptions: people with disabilities, people who can't afford one, convicted criminals, and anyone whose religion or beliefs are against guns. And in more than forty years, the police say nobody has ever been arrested for breaking it. But the law is still on the books, and it gave Kennesaw a nickname it never quite lost: Gun Town, USA.
+
+=== 03_sark ===
+Number eight. Sark, Channel Islands.
 
 Sark is a small island between England and France, home to around five hundred people. And there are no cars. Not because nobody wants them, but because they're banned. You can walk, ride a bike or take a horse and cart. The only motor vehicles allowed are tractors. Even the ambulance is pulled by one.
 
@@ -19,8 +28,8 @@ Planes aren't allowed to land either. You arrive by boat.
 
 For centuries, Sark was run like a medieval kingdom by a lord called the Seigneur. Only in 2008 did it finally hold its first full democratic election, which made it the last feudal state in Europe. Some old rules survived. For a long time, only the Seigneur was allowed to keep a female dog.
 
-=== 03_kamikatsu ===
-Number eight. Kamikatsu, Japan.
+=== 04_kamikatsu ===
+Number seven. Kamikatsu, Japan.
 
 Kamikatsu is a small mountain town in Japan, home to around fifteen hundred people. There are no garbage trucks here. None.
 
@@ -28,8 +37,17 @@ Instead, residents wash and sort all of their own trash, and bring it to the tow
 
 In 2003, Kamikatsu became the first town in Japan to declare that it would aim for zero waste. Today, it recycles around eighty percent of its trash, while the national average in Japan is about twenty. There's even a shop where people leave things they don't need, and anyone can take them for free.
 
-=== 04_whittier ===
-Number seven. Whittier, Alaska, USA.
+=== 05_monaco ===
+Number six. Monaco.
+
+Monte Carlo has one of the most famous casinos in the world. Millionaires, film stars and tourists from every country come to play roulette under its golden ceilings.
+
+But the people of Monaco can't. Citizens of Monaco are not allowed to gamble in the casino's gaming rooms. The rule goes back to the 1800s, when the prince wanted the casino to bring in money from foreigners, without his own people losing theirs. Even the royal family is kept out of the gaming rooms.
+
+The casino's money did something else for the locals. It helped Monaco stop charging income tax to its residents. So the people of Monaco can't play, but in a way, they've been winning ever since.
+
+=== 06_whittier ===
+Number five. Whittier, Alaska, USA.
 
 Whittier has around two hundred and seventy residents, and almost all of them live in the same building. Begich Towers is a fourteen-story former army barracks. Inside, there's the post office, a shop, a laundry, the police station and a church. In winter, some people barely go outside.
 
@@ -37,8 +55,8 @@ But the strangest rule is how you get in. The only road into Whittier goes throu
 
 And at night, the tunnel closes completely. If you miss the last opening, you're stuck outside until morning, or locked inside the town until the tunnel opens again.
 
-=== 05_green_bank ===
-Number six. Green Bank, West Virginia, USA.
+=== 07_green_bank ===
+Number four. Green Bank, West Virginia, USA.
 
 In the middle of the forests of West Virginia stands one of the largest movable objects on land: the Green Bank Telescope, a radio dish a hundred meters wide. It listens to faint signals from deep space. And it's so sensitive that ordinary phones and Wi-Fi drown those signals out.
 
@@ -46,17 +64,8 @@ So, since 1958, the town around it has lived in a radio quiet zone. Within ten m
 
 For decades, people here talked face to face and used landlines. Only in 2025 did the observatory allow one type of Wi-Fi, so the local school could finally go online.
 
-=== 06_tristan ===
-Number five. Tristan da Cunha, South Atlantic.
-
-Edinburgh of the Seven Seas is the only settlement on Tristan da Cunha, the most remote inhabited island on Earth. The nearest city is over two thousand kilometers away. There's no airport. The only way in is a ship that takes about a week.
-
-Around two hundred and fifty people live here. And you can't just move in. Nobody from outside can buy land, because all the land belongs to the community. To live here, you basically have to be born here, or marry someone who was.
-
-Even visiting needs permission from the Island Council. Most people on the island share just a handful of surnames, passed down from the first settlers who arrived in the 1800s.
-
-=== 07_villa_las_estrellas ===
-Number four. Villa Las Estrellas, Antarctica.
+=== 08_villa_las_estrellas ===
+Number three. Villa Las Estrellas, Antarctica.
 
 Villa Las Estrellas is one of the only places in Antarctica where families live, with children going to school. It's a small Chilean village on King George Island, with a few dozen homes, a post office, a chapel and a school.
 
@@ -64,8 +73,8 @@ But before you move here, there's one condition. You have to have your appendix 
 
 The reason is simple. The village has a small clinic, but no surgeon. The nearest major hospital is more than a thousand kilometers away, across one of the stormiest seas in the world. In winter, the weather can stop all planes and ships for days. An appendicitis attack here could kill you. So the village removes the risk before you arrive.
 
-=== 08_longyearbyen ===
-Number three. Longyearbyen, Svalbard, Norway.
+=== 09_longyearbyen ===
+Number two. Longyearbyen, Svalbard, Norway.
 
 Longyearbyen is one of the northernmost towns on Earth, home to around two and a half thousand people. And it has some unusual rules.
 
@@ -73,23 +82,14 @@ You're not allowed to keep a cat, because they would hunt the Arctic birds. When
 
 The ground is permanently frozen, so bodies don't decay. Around 1950, people realized the bodies in the town's small cemetery were still intact. Decades later, scientists dug up victims of the 1918 flu pandemic and found traces of the virus still preserved in them. So the cemetery stopped taking new burials. Today, people who are seriously ill are flown to mainland Norway.
 
-=== 09_sarov ===
-Number two. Sarov, Russia.
+=== 10_okinoshima ===
+Number one. Okinoshima, Japan.
 
-For decades, Sarov didn't officially exist. It wasn't on public maps. It had no real name, only a code: Arzamas-16. Even people who lived there weren't supposed to say where they lived.
+Between Japan and Korea, there's a small, green island with steep cliffs. In the Shinto religion, the whole island is considered a god. For centuries, it was one of the most sacred places in Japan.
 
-The reason was hidden behind its fences. In 1946, the Soviet Union chose this small town in the forests east of Moscow to secretly build its first atomic bomb. Scientists, engineers and their families were moved in, and the whole town was sealed off.
+Its rules were strict. Women were never allowed. Men could visit only once a year, just two hundred of them. Before landing, each man had to take off all his clothes and wash himself in the sea. Nothing could be taken away, not even a leaf. And visitors were not supposed to talk about what they saw.
 
-Sarov is still a closed city today. It's surrounded by a guarded fence. Outsiders need a special permit to enter, and even relatives of the people who live there have to apply in advance to visit. Around ninety thousand people live inside.
-
-=== 10_athos ===
-Number one. Mount Athos, Greece.
-
-In northern Greece, a long, green peninsula reaches into the sea. It's home to twenty ancient monasteries and around two thousand Orthodox monks. It governs itself. And for more than a thousand years, women have not been allowed to set foot here.
-
-The rule is called the avaton. Women can't even come ashore. Boats carrying women have to stay at least five hundred meters from the coast. The ban goes even further. Female farm animals are traditionally kept out too, so the monks bring in eggs and milk from outside. The one exception everyone agrees on is cats, because they catch the mice.
-
-Men who want to visit need a special permit, and only a limited number are issued each day. For the monks, the whole peninsula is a place of prayer, and they intend to keep it this way.
+Archaeologists have found around eighty thousand ancient offerings on the island, including gold rings and mirrors, which is why it's called the warehouse of treasures from the sea. In 2017, it became a UNESCO World Heritage Site. Then the shrine went further. Since 2018, no visitors at all are allowed. Only priests live there, taking turns, usually one at a time, praying every day on an island almost no one will ever see.
 
 === 11_outro ===
 Ten towns with rules you won't believe. Which rule would you find hardest to live with? Tell us in the comments. And subscribe, so you don't miss the next story from Forbidden Earth.

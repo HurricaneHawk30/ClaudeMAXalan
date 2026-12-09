@@ -1,37 +1,37 @@
-# video21 — 10 Places on Maps That Never Existed: план кадров
+# video21 — 10 Towns Slowly Poisoned by Their Own Industry: план кадров
 
 Текст диктора — `script_original.txt` (12 разделов, ~1500 слов, ≈11 мин).
 
-**Новый формат подачи.** Главный приём этого видео — «карта против реальности». Сначала показываем место на старой карте (PD), затем медленный наезд на него, а потом то, что там на самом деле: пустой океан, лёд, поле или перекрёсток. Старых карт на Wikimedia Commons, в Library of Congress и Stanford (David Rumsey — только под CC BY / PD) очень много. Карты — основной материал, природа и пейзажи — вторые.
+**Главный приём — «источник и город в одном кадре».** Каждый раздел открывается кадром, где видно и предприятие (труба, шахта, отвалы, завод), и жилые дома рядом. Затем — «тогда и сейчас»: старое фото процветающего города (PD) → тот же город сегодня (пустые улицы, ограждения, предупреждающие знаки). Предупреждающие знаки (LEAD HAZARD, KEEP OFF, Superfund) — отдельными крупными кадрами, они работают лучше всего.
 
-Правила — как обычно: без портретов и крупных лиц, без водяных знаков. Пири, Толль, Фробишер — **без портретов**: вместо них их корабли (Roosevelt, «Заря»), снаряжение и пейзажи. Карты 1798–1936 — PD. Google Maps и Google Earth — **без скриншотов интерфейса** (это не наша лицензия); вместо них спутниковые снимки NASA / Copernicus Sentinel того же места (пустой океан) и наша собственная анимированная «карта с меткой», которая исчезает.
+**Деликатность — главное правило этого видео.** Никаких кадров больных людей, детей крупно, пострадавших от болезни Минамата (знаменитые фото Юджина Смита — **не брать**, это и авторское право, и чужое горе), никаких больниц и анализов крови крупно. Только места, предприятия, природа, знаки, архивные общие планы города. Люди — только мелко, со спины. Компании называем только как в тексте, без оценок.
 
 | Раздел | Папка | Что показать по тексту | Плашка |
 | --- | --- | --- | --- |
-| 00_hook | все | Быстрая смена: горы Конг на старой карте → остров Калифорния «морковкой» → ледяная пустыня Арктики → метка «Sandy Island» на нашей карте гаснет, под ней океан; в конце FORBIDDEN EARTH | — |
-| 01_kong | `kong` | Карта Реннелла 1798 года с горами через всю Западную Африку (наезд), другие атласы XIX века с горами, затем реальная саванна и холмы Буркина-Фасо / Кот-д'Ивуара, город Конг | NEVER EXISTED |
-| 02_frisland | `frisland` | Карта Дзено 1558 года, Фрисландия на карте Меркатора, затем побережье Гренландии с моря (то, что увидел Фробишер), айсберги | INVENTED IN 1558 |
-| 03_hy_brasil | `hy_brasil` | Карты с круглым островом с каналом посередине (Ортелий 1572 и др.), туман над Атлантикой у западного побережья Ирландии, скалы Мохер в тумане | SEEN 1 DAY IN 7 YEARS |
-| 04_california | `california` | Карты с островной Калифорнией (1622–1700), затем спутниковый снимок полуострова Нижняя Калифорния (NASA) — видно, что он соединён с материком | "NOT AN ISLAND" |
-| 05_sannikov | `sannikov` | Остров Котельный, Новосибирские острова, корабль «Заря» (архивное фото PD), паковый лёд, миражи над льдом, ледокол 1930-х | EXPLORER VANISHED |
-| 06_crocker | `crocker` | Карта 1910-х с «Crocker Land — seen by Peary 1906», скалы мыса Томас-Хаббард / Элсмир, собачьи упряжки (архив экспедиции, PD), фата-моргана над льдом | IT WAS A MIRAGE |
-| 07_argleton | `argleton` | Поля и дорога A59 у Охтона (Geograph), станция Town Green, наша анимированная метка «Argleton» на схеме, которая исчезает | ONLY ONLINE |
-| 08_bermeja | `bermeja` | Карта 1779 года с Бермехой (LOC), Мексиканский залив со спутника, нефтяная платформа в заливе, исследовательское судно | $ BILLIONS IN OIL |
-| 09_agloe | `agloe` | Дорожные карты 1930-х (если найдутся PD / CC — без логотипов Esso), холмы Катскилл, перекрёсток NY 206 (Geograph-аналог / Commons), старый сельский магазин (общий кадр без вывесок брендов) | A FAKE TOWN BECAME REAL |
-| 10_sandy | `sandy` | Карта Адмиралтейства с «Sandy I.» (PD), Коралловое море со спутника (NASA / Sentinel) — пустая вода, исследовательское судно в море (CSIRO, если под CC BY), плот пемзы в океане (NASA Earth Observatory, 2019), наша метка гаснет | 136 YEARS ON THE MAP |
-| 11_outro | — | Спокойный фон — старая карта Атлантики крупно, медленная панорама; логотип и Subscribe слева, центр и правая половина свободны | — |
-
-**Анимированная метка** (делает Claude Code, без чужих интерфейсов): простая тёмная карта-схема в стиле канала, красная точка-маркер с подписью места; на словах «nothing there» маркер мигает и исчезает. Используется в 00_hook, 07_argleton и 10_sandy.
+| 00_hook | все | Быстрая смена: серые отвалы Пичера над домами → красная река у Норильска (Sentinel 2020) → знак Love Canal за забором → пустая улица Калачей; в конце FORBIDDEN EARTH | — |
+| 01_anniston | `anniston` | Аннистон сверху, территория бывшего завода, ручей Сноу-Крик, знаки Superfund / предупреждения о рыбе (EPA, PD) | PCB TOWN |
+| 02_libby | `libby` | Либби в долине среди гор, бывший рудник вермикулита (EPA, PD), работы по очистке, знак Superfund | FIRST EMERGENCY |
+| 03_picher | `picher` | Серые отвалы chat над городом, знак LEAD HAZARD / «Don't play on chat piles», красный ручей Тар-Крик, пустая Main Street, следы торнадо 2008 (NWS / FEMA, PD) | GHOST TOWN |
+| 04_love_canal | `love_canal` | Архивные фото EPA 1978 (PD): забор, пустые дома, школа 99-й улицы снаружи; Ниагара-Фолс, сегодняшняя огороженная территория | SCHOOL ON A DUMP |
+| 05_kabwe | `kabwe` | Город сверху, «Black Mountain» — отвал шлака, старые постройки рудника, кварталы рядом (только CC BY / CC BY-SA) | 95% OF CHILDREN |
+| 06_la_oroya | `la_oroya` | Город в узкой андской долине с трубой завода, голые склоны вокруг, река Мантаро | 99% |
+| 07_minamata | `minamata` | Залив Минамата сегодня, мемориал и Музей болезни Минамата снаружи, рыбацкие лодки, бухта; **без фото пострадавших** | MERCURY BAY |
+| 08_dzerzhinsk | `dzerzhinsk` | Химические заводы, Ока, город, «Белое море» — шламонакопитель со спутника (Sentinel) | MOST POLLUTED |
+| 09_norilsk | `norilsk` | Трубы Норильска зимой, мёртвый лес в тундре, красная река Амбарная (Sentinel 2020, ESA), город в полярную ночь | RIVERS TURNED RED |
+| 10_kalachi | `kalachi` | Деревня в казахской степи, пустые дома, заброшенный посёлок Красногорский и уранорудник (только CC / PD), карта Акмолинской области | THEY FELL ASLEEP |
+| 11_outro | — | Спокойный фон — степь у Калачей или очищенная Love Canal (зелёное поле за забором), медленная панорама; логотип и Subscribe слева | — |
 
 **Обложка** (Claude Code, `tools/thumbnail/make_thumbnail.js`):
-- кадр: старая карта Атлантики или Тихого океана (PD) с островом, обведённым красным кругом; если карта слишком пёстрая — пустой океан сверху (NASA) с красным кругом;
-- большой текст: `DOESN'T EXIST`;
-- янтарная строка: `BUT IT WAS ON THE MAP`.
+- кадр: серые отвалы chat над домами Пичера (или знак LEAD HAZARD перед отвалами); запасной — дымящие трубы Норильска над городом;
+- большой текст: `POISONED`;
+- янтарная строка: `TOWNS KILLED BY THEIR OWN INDUSTRY`.
 
-Название на YouTube (ставит Claude при настройке): `10 Places on Maps That Never Existed (One Was on Google for Years)` (проверим по vidIQ).
+Название на YouTube (ставит Claude при настройке): `10 Towns Slowly Poisoned by Their Own Industry (In One, People Kept Falling Asleep)` (проверим по vidIQ).
 
-Произношение: Kong — KONG · Rennell — REN-ul · Mungo Park — MUNG-goh PARK · Louis-Gustave Binger — loo-EE goos-TAHV ban-ZHAY · Frisland — FRIZ-lund · Nicolò Zeno — nee-koh-LOH ZEH-noh · Mercator — mer-KAY-ter · Frobisher — FROH-bish-er · Hy-Brasil — HY bruh-ZIL · Ferdinand — FUR-dih-nand · Sannikov — SAN-ih-kof · Yakov — YAH-kof · Eduard von Toll — ED-oo-ard fon TOLL · Zarya — ZAR-yuh · Peary — PEER-ee · Crocker — KROK-er · MacMillan — mak-MIL-un · Argleton — AR-gul-tun · Ormskirk — ORMS-kurk · Lancashire — LANG-kuh-sher · Bermeja — ber-MEH-hah · Yucatán — yoo-kuh-TAHN · Agloe — AG-loh · Lindberg — LIND-burg · Alpers — AL-perz · Catskill — KAT-skil · Rand McNally — RAND mak-NAL-ee · New Caledonia — new kal-ih-DOH-nee-uh · Velocity — vuh-LOS-ih-tee · pumice — PUM-iss.
+Карты: глобус → страна → точка; на каждой карте — значок источника (шахта / завод) и кружок города рядом.
 
-Источники фактов: Wikipedia + Cambridge «Journal of African History» и Big Think (горы Конг, Реннелл 1798, Бингер 1887–1889, Oxford Atlas 1936 — UCL 2026), Library of Congress и Atlas Obscura (Фрисландия, карта Дзено 1558, Меркатор 1569, Фробишер 1578), Library of Congress и Big Think (Хай-Бразил, 1325, Brasil Rock 1865), Public Domain Review, Big Think и Stanford (Калифорния-остров, 1622, указ Фердинанда VI 1747, ~1000 карт), Springer «Eastern Arctic Seas Encyclopedia» и РГО (Земля Санникова, 1811, Толль 1900–1902, «Садко» 1937), Wikipedia, National Geographic и Mental Floss (Земля Крокера, 1906, экспедиция 1913–1917, дневник Пири), ABC News, Telegraph и Atlas Obscura (Арглтон, 2008–2010), Lonely Planet, AFP и La Jornada (Бермеха, 1539, поиски 2009), Wikipedia, NPR / WAMC и Big Think (Агло, Линдберг и Алперс, 1930-е), CSIRO, Университет Сиднея, Monash «Obituary: Sandy Island (1876–2012)», NBC / Live Science (остров Сэнди, ноябрь 2012, Velocity 1876, пемза).
+Произношение: Anniston — AN-is-tun · PCBs — P C Bs · Monsanto — mon-SAN-toh · Libby — LIB-ee · vermiculite — ver-MIK-yoo-lite · asbestos — as-BES-tus · Picher — PITCH-er · chat — CHAT · Love Canal — as written · Niagara — ny-AG-ruh · Kabwe — KAHB-way · Zambia — ZAM-bee-uh · La Oroya — lah oh-ROY-ah · Andes — AN-deez · Minamata — mee-nah-MAH-tah · Dzerzhinsk — jer-ZHINSK · Norilsk — nuh-REELSK · Gulag — GOO-lahg · palladium — puh-LAY-dee-um · Kalachi — kah-LAH-chee · Kazakhstan — kah-zakh-STAHN.
 
-Деликатное: Бермеха — версию о «тайном уничтожении» подаём только как слух («Some people in Mexico claimed…»), без ЦРУ и без политических символов.
+Источники фактов: EPA, CBS 60 Minutes, NPR, SEC 10-K Solutia (Аннистон: PCB 1929–1971, урегулирование 2003 года ~700 млн долл., ~20–21 тыс. жителей), EPA 2009, NBC/AP, GAO (Либби: вермикулит ~70 % США, >200–400 смертей, первая в истории EPA чрезвычайная ситуация в здравоохранении), Wikipedia, NPR, NBC, EPA (Пичер: 9 726 жителей в 1920, ~35 % детей с повышенным свинцом, торнадо 2008, роспуск 2009), University at Buffalo archive, National Geographic, CHEJ (Love Canal: 1942–1953, ~20 тыс. т отходов, продажа за 1 доллар, 1978), NPR 2025, CDC MMWR 2014, HRW 2025 (Кабве: 1904–1994, >95 % детей, «зона жертвоприношения» ООН), TIME 2007, Pure Earth, NBC/AP (Ла-Ороя: с 1922 года, 99 % детей в 1999), Wikipedia, Ministry of Environment Japan, NIMD (Минамата: 1956, «болезнь танцующих кошек», 2 265 признанных), Guinness World Records, TIME, Blacksmith 2007 (Дзержинск: ~300 тыс. т отходов 1930–1998, 42/47 лет), Inside Climate News, Undark, Moscow Times, Wikipedia (Норильск: SO₂, мёртвый лес, разлив 2020 года ~21 тыс. т, штраф ~2 млрд долл.), Wikipedia, Guardian, RFE/RL, Mental Floss (Калачи: с 2013 года, ~150 случаев, версия CO 2015 года, переселение).
+
+Деликатное: см. выше — без пострадавших, без детей крупно, без больниц; компании — только факты из текста; Норильск и Дзержинск — без политики.
