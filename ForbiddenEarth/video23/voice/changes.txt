@@ -1,0 +1,8 @@
+video23 voice changes (task 31)
+- Years spelled out as words: 1800s "eighteen hundreds", 1918, 1930s, 1950, 1958, 1982, 2003, 2004, 2008, 2017, 2018, 2025.
+- "UNESCO" said as a word ("Unesco").
+- Phonemes set for: Monowi, Elsie Eiler, Kennesaw, Sark, Seigneur, Kamikatsu, Monaco, Monte Carlo, Whittier, Begich,
+  Villa Las Estrellas, Longyearbyen, Svalbard, Okinoshima, Shinto, UNESCO.
+- Whisper check: numbers and dates are read as written ("150", "2004", "1982", "500", "2008", "1,500", "45", "2003", "80 %",
+  "270", "14-story", "1958", "10 miles", "2025", "1950", "1918", "80,000", "2017", "2018"). Whisper spells the names its own way
+  ("Monowai", "Senyur", "Kamekatsu", "Villa Las Estreas"); the voice follows the phonemes above.

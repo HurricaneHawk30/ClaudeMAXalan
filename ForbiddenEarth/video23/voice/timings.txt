@@ -1,0 +1,16 @@
+Forbidden Earth - video23 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:22.825   22.825s
+01_monowi        00:23.625  01:18.325   54.700s
+02_kennesaw      01:19.125  02:10.100   50.975s
+03_sark          02:10.900  03:03.150   52.250s
+04_kamikatsu     03:03.950  04:00.375   56.425s
+05_monaco        04:01.175  04:52.925   51.750s
+06_whittier      04:53.725  05:47.675   53.950s
+07_green_bank    05:48.475  06:53.625   65.150s
+08_villa_las_estrellas 06:54.425  07:49.200   54.775s
+09_longyearbyen  07:50.000  08:45.850   55.850s
+10_okinoshima    08:46.650  09:56.100   69.450s
+11_outro         09:56.900  10:09.275   12.375s
+
+TOTAL            10:09.275  (609.275s)
