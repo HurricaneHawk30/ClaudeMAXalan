@@ -1,0 +1,10 @@
+video22 voice changes (task 30)
+- Years spelled out as words: 985 "nine eighty-five", 1408 "fourteen oh eight", 1587, 1590, 1700s "seventeen hundreds", 1899, 1900,
+  1921, 1925, 1937, 1945, 1950, 1967, 1978; "Flight 19" -> "Flight nineteen"; "US" -> "U S".
+- Phonemes set for: Bennington, Glastenbury, Middie, Welden, Tetford, Valentich, Cessna, Tasmania, Deering, Hatteras, Lauderdale,
+  Fawcett, Rimell, Mato Grosso, Earhart, Noonan, Howland, Nikumaroro, Flannan, Eilean Mor, Ducat, Hvalsey, Roanoke, Croatoan.
+- Whisper check: numbers and dates are read as written ("21st of October, 1978", "31st of January 1921", "5th of December, 1945",
+  "2nd of July", "15th of December 1900", "985", "1408", "1587", "1590"). Whisper spells some names its own way ("Glastonbury",
+  "Mitty", "Weldon", "Rollie Rimmel", "Aylenmoor", "Duckett", "Kvalsi"); the voice follows the phonemes above.
+  Doubles in the transcript ("They We have" 3:33, "The The story" 5:13, "history. history." 6:59) were re-checked on short clips:
+  read once.
