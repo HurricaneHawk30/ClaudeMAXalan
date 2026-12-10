@@ -1,0 +1,114 @@
+   0.00    6.68 Borders are supposed to be simple, a line between two countries, but some of them make no sense at all.
+   7.24   11.32 A library where you can read a book in one country and return it in another.
+  12.04   14.40 Two islands where you can look across at tomorrow.
+  15.06   17.88 An island that changes country every six months.
+  18.50   24.20 And at number one, a town where the border runs through houses, shops, and living rooms.
+  26.02   26.58 10.
+  27.18   37.38 Point Roberts, USA Point Roberts is part of the United States, but if you want to drive there from the rest of the country, you have to go through Canada.
+  38.94   41.94 It sits at the tip of a small peninsula south of Vancouver.
+  42.74   50.54 In 1846, the US and Britain agreed that the border would follow a straight line, the 49th parallel.
+  51.40   55.04 Nobody seems to have noticed that this line cut off the tip of the peninsula.
+  55.92   64.56 So around a thousand Americans ended up living on a piece of land you can only reach by crossing two international borders or by boat.
+  66.12   69.12 Older children go to school on the American mainland.
+  69.92   73.58 That means crossing the border four times every school day.
+  75.56   76.02 Number 9.
+  76.56   77.58 Merkit Baltic Sea.
+  79.26   84.74 Merkit is a tiny rocky island between Sweden and Finland, smaller than a city block.
+  85.48   90.10 In 1809, a treaty drew the border straight across the middle of it.
+  91.44   95.56 In 1885, a lighthouse was built for the Finnish side.
+  96.28   97.58 There was just one problem.
+  98.18  103.42 The builders put it on the highest point of the rock, which turned out to be on the Swedish side.
+ 104.90  106.98 For a hundred years, nobody fixed it.
+ 107.50  112.00 Then in 1985, the two countries came up with a clever solution.
+ 112.68  122.66 They redrew the border in a strange zigzag shape around the lighthouse, so it would stand in Finland, while both countries kept exactly the same amount of land.
+ 123.42  127.18 The new border is marked by holes drilled into the bare rock.
+ 129.22  129.58 8.
+ 129.84  138.58 Livia, Spain Livia is a Spanish town of around 1 ,500 people, but it's completely surrounded by France.
+ 140.08  149.60 In 1659, after a long war, Spain agreed to give France 33 villages in the Pyrenees Mountains, But Livia argued that it wasn't a village.
+ 150.26  151.02 It was a town.
+ 151.60  153.28 Its royal charter said so.
+ 153.74  155.80 And the treaty only mentioned villages.
+ 156.52  161.08 So Livia stayed Spanish, stranded a few kilometers inside France.
+ 162.68  167.08 Today it's connected to Spain by a short road that crosses French territory.
+ 167.76  172.42 It has Spanish police, Spanish phone numbers, and Spanish street signs.
+ 172.42  172.54 lines.
+ 173.10  177.72 It also has one of the oldest pharmacies in Europe, which is now a museum.
+ 179.88  180.38 Number 7.
+ 180.94  182.44 Büzingen am Hochrein, Germany.
+ 184.16  194.90 Büzingen is a German village of around 1 ,500 people, but it's completely surrounded by Switzerland, separated from the rest of Germany by less than a kilometer.
+ 196.26  198.52 So it lives in both countries at once.
+ 199.20  204.00 Officially, the money Money is the euro, but people mostly pay with Swiss francs.
+ 204.26  207.18 It has a German postcode and a Swiss postcode.
+ 207.82  211.68 Next to the town hall, there were both German and Swiss phone boxes.
+ 212.42  216.24 People pay German taxes but shop under Swiss customs rules.
+ 217.80  223.20 And its football club, FC Boozingen, is a German team that plays in the Swiss league.
+ 224.96  225.64 6.
+ 226.38  242.02 The Haskell Free Library and Opera House, USA in Canada In the town of Derby Line, Vermont and Stansted, Quebec, there's an old library and theater built on purpose right across the border in 1904.
+ 243.68  245.94 The front door is in the United States.
+ 246.58  248.08 Most of the books are in Canada.
+ 248.56  253.40 A black line on the floor shows where one country ends and the other begins.
+ 254.08  262.24 Upstairs in the Opera House, most of the audience sits in the United States, while the performers on stage are mostly in Canada.
+ 263.76  272.90 It was built as a symbol of friendship between two neighbors, and for over 100 years, Canadians simply walked across the street to the American front door.
+ 273.60  276.82 In 2025, the United States ended that.
+ 277.44  286.50 Now Canadians must use a separate entrance on their own side, but inside, readers from both countries still sit side by side.
+ 288.46  289.00 Number 5.
+ 289.52  297.76 The Diomede Islands Baring Strait In the middle of the Baring Strait between Alaska and Russia are two rocky islands.
+ 298.46  300.38 Big Diomede belongs to Russia.
+ 301.00  303.42 Little Diomede belongs to the United States.
+ 304.06  307.90 At their closest, they're just 3 .8 kilometers apart.
+ 308.74  312.24 But the International Date Line runs between them.
+ 312.98  315.36 So Big Diomede is 21 hours ahead.
+ 316.10  320.90 When it's Monday morning on Little Diomede, it's already Tuesday on Big Diomede.
+ 321.60  325.06 That's why they're called Tomorrow Island and Yesterday Island.
+ 326.66  329.24 Around 80 people live on Little Diomede.
+ 329.78  334.50 Big Diomede has no permanent residence, only a Russian military station.
+ 334.50  338.10 In winter, the sea between them sometimes freezes.
+ 338.82  340.90 In theory, you could walk into tomorrow.
+ 341.56  343.98 In practice, crossing is not allowed.
+ 346.40  346.40 4.
+ 346.90  353.48 Bir Tawil, Africa Almost every piece of land on Earth is claimed by at least one country.
+ 354.36  358.44 Bir Tawil, between Egypt and Sudan, is claimed by none.
+ 359.44  365.44 The reason is two different border lines, drawn in 1899 and 1902.
+ 366.26  371.72 One line gives a valuable area by the Red Sea, the Halib triangle, to Egypt.
+ 372.34  373.70 The other gives it to Sudan.
+ 374.48  381.40 Both countries want the Halib triangle, and whichever line you accept, Bir Tawil ends up on the other side.
+ 381.84  385.02 So claiming Beertawil would mean giving up the triangle.
+ 386.76  392.10 The result is over 2 ,000 square kilometers of desert that belongs to no one.
+ 392.78  396.22 Several people have traveled there and declared their own countries.
+ 396.96  398.56 None of them has been recognized.
+ 400.68  401.22 Number 3.
+ 401.70  403.94 The Halakagrabari, India and Bangladesh.
+ 405.18  415.66 Along the border between India and Bangladesh, there used to be over a hundred and sixty enclaves, small pieces of one country surrounded by the other.
+ 416.36  420.04 Some of them even had pieces of the first country inside them.
+ 421.48  423.30 And one was the strangest of all.
+ 423.98  427.68 Dahala Kagrabari was a small field that belonged to India.
+ 428.28  435.22 It sat inside a piece of Bangladesh, which sat inside a piece of India, India, which sat inside Bangladesh.
+ 436.06  438.80 It was the only enclave of its kind in the world.
+ 440.24  445.90 To reach the Indian capital from that field, you would have had to cross the border again and again.
+ 446.70  452.00 In 2015, India and Bangladesh finally agreed to swap the enclaves.
+ 452.76  456.48 Around 50 ,000 people living in them got to choose their country.
+ 458.54  459.02 Number 2.
+ 459.50  461.24 Pheasant Island, Spain, and France.
+ 462.10  469.10 In the Bitesau River between Spain and France, there's a small island about 200 meters long.
+ 469.76  473.04 Nobody lives there, but it has a remarkable history.
+ 474.52  483.08 In 1659, the King's representatives met on this island to sign the peace treaty that ended a long war between the two countries.
+ 483.84  491.28 The following year, the young French King Louis XIV came here to meet his future bride, a Spanish princess.
+ 493.02  496.38 To keep the peace, the island was shared in a unique way.
+ 497.00  499.72 From February to July, it belongs to Spain.
+ 500.46  503.16 From August to January, it belongs to France.
+ 503.88  508.86 Every six months, the island changes country, and it has been doing so for centuries.
+ 511.00  515.46 Number one, Barla Hairtalk in Barla, Nassau, Belgium, and the Netherlands.
+ 517.04  526.22 At first, Barla looks like an ordinary small town, but it's actually two towns in two countries mixed together like puzzle pieces.
+ 527.02  536.42 There are about 22 pieces of Belgium scattered inside the Netherlands, and inside some of those Belgian pieces, there are pieces of the Netherlands again.
+ 537.86  541.96 The border runs through streets, gardens, cafes, and even houses.
+ 542.68  546.02 It's marked on the ground with white crosses and little metal plates.
+ 546.86  548.40 So which country do you live in?
+ 548.76  550.94 It depends on where your front door is.
+ 551.50  557.08 One house even has two front doors, one in each country, with two different house numbers.
+ 558.64  564.46 In 2020, during the pandemic, Belgium closed its shops, but the Netherlands didn't.
+ 564.46  572.20 One clothing shop in Barla sits on the border, so it taped off its Belgian half and kept selling from the Dutch half.
+ 573.36  577.40 Customers could buy some clothes, but not the ones on the other side of the tape.
+ 579.30  581.02 Ten borders that make no sense.
+ 581.80  583.86 Which one would you most like to stand on?
+ 584.40  585.40 Tell us in the comments.
+ 586.08  589.68 And subscribe so you don't miss the next story from Forbidden Earth.

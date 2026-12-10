@@ -1,0 +1,16 @@
+Forbidden Earth - video24 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:24.875   24.875s
+01_point_roberts 00:25.675  01:14.100   48.425s
+02_market        01:14.900  02:07.825   52.925s
+03_llivia        02:08.625  02:58.500   49.875s
+04_busingen      02:59.300  03:43.900   44.600s
+05_haskell       03:44.700  04:47.100   62.400s
+06_diomede       04:47.900  05:44.600   56.700s
+07_bir_tawil     05:45.400  06:39.325   53.925s
+08_dahala        06:40.125  07:37.175   57.050s
+09_pheasant      07:37.975  08:29.700   51.725s
+10_baarle        08:30.500  09:38.050   67.550s
+11_outro         09:38.850  09:50.450   11.600s
+
+TOTAL            09:50.450  (590.450s)

@@ -1,0 +1,10 @@
+video24 voice changes (task 32)
+- Years spelled out as words: 1659, 1809, 1846, 1885, 1899, 1902, 1904, 1985, 2015, 2020, 2025.
+- "the US" read as "the U S"; "Louis the Fourteenth" and "three point eight" read as written.
+- Phonemes set for: Märket, Llívia, Pyrenees, Büsingen am Hochrhein, Haskell, Derby Line, Stanstead, Diomede, Bir Tawil,
+  Halaib, Dahala Khagrabari, Bidasoa, Baarle, Baarle-Hertog, Baarle-Nassau.
+- Whisper check: numbers and dates are read as written ("1846", "49th parallel", "1809", "1885", "1985", "1659", "1,500",
+  "1904", "2025", "3.8 kilometers", "21 hours", "1899", "1902", "2,000", "2015", "50,000", "200 meters", "22", "2020").
+  Whisper spells the names its own way ("Merkit", "Livia", "Büzingen am Hochrein", "Halib", "Barla Hairtalk"); the voice
+  follows the phonemes above. Repeats in the transcript ("the money Money" 3:19, "India, India" 7:12, "street signs. lines."
+  2:52) were re-checked on short clips — each is said once.
