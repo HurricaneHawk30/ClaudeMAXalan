@@ -1780,5 +1780,353 @@
 "key": "shi_15",
 "title": "File:201901 Murals about Xin'anjiang Dam at Jiande Station.jpg",
 "pass": 2
+},
+{
+"dir": "video27/visuals/src/xiaozhai",
+"key": "xia_01",
+"title": "File:Xiaozhaitiankeng.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/xiaozhai",
+"key": "xia_02",
+"title": "File:Xiaozhaidifeng.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/sima_humboldt",
+"key": "sim_01",
+"title": "File:Cerro Guaiquinima, Venezuela.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/sima_humboldt",
+"key": "sim_02",
+"title": "File:Venezuela relief location map.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/winter_park",
+"key": "win_01",
+"title": "File:Winter-park-florida-sinkhole-1981-11-USGS.png",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/winter_park",
+"key": "win_02",
+"title": "File:Winter Park Sinkhole - panoramio.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/winter_park",
+"key": "win_03",
+"title": "File:Winter Park Sinkhole - panoramio (2).jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/winter_park",
+"key": "win_04",
+"title": "File:Winter Park Sinkhole - panoramio (1).jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/winter_park",
+"key": "win_05",
+"title": "File:Lake Osceola in Winter Park, Florida.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_01",
+"title": "File:Guatemala City 2010 sinkhole 1.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_02",
+"title": "File:Guatemala City 2010 sinkhole 2.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_03",
+"title": "File:Guatemala city sinkhole 2007 composite view.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_04",
+"title": "File:Building at edge of Guatemala city sinkhole.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_05",
+"title": "File:Construction work related to 2007 Guatemala city sinkhole.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_06",
+"title": "File:Agatha 2010-05-29 1705Z.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_07",
+"title": "File:Agatha 2010 track.png",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_08",
+"title": "File:Aerial view of Guatemala City - Guatemala Highrises.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/guatemala",
+"key": "gua_09",
+"title": "File:Aerial view of Guatemala City - Guatemala - 10.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/zacatepec",
+"key": "zac_01",
+"title": "File:Socavón de Santa María Zacatepec, Puebla.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/zacatepec",
+"key": "zac_02",
+"title": "File:Socavón de Santa María Zacatepec.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/zacatepec",
+"key": "zac_03",
+"title": "File:SMZacatepecPlaza.JPG",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/zacatepec",
+"key": "zac_04",
+"title": "File:KioskSMZacatepec.JPG",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/bayou_corne",
+"key": "bay_01",
+"title": "File:Pic from the canoe on Bayou Corne.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/bayou_corne",
+"key": "bay_02",
+"title": "File:Frasch Process used on a salt dome.png",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/bayou_corne",
+"key": "bay_03",
+"title": "File:Salt Dome.JPG",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/bayou_corne",
+"key": "bay_04",
+"title": "File:Salt Cavern.tif",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/bayou_corne",
+"key": "bay_05",
+"title": "File:Wiercenie-pod-wysadem.png",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/bayou_corne",
+"key": "bay_06",
+"title": "File:Salt dome hg.png",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/berezniki",
+"key": "ber_01",
+"title": "File:Proval4 Thalmann(x)Kalinin.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/berezniki",
+"key": "ber_02",
+"title": "File:Провал в г.Березники на БРУ-1.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/berezniki",
+"key": "ber_03",
+"title": "File:Карта расположения провалов в Березниках 2021.png",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/berezniki",
+"key": "ber_04",
+"title": "File:Proval4Berezniki marked.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/berezniki",
+"key": "ber_05",
+"title": "File:Berezniki banner.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/berezniki",
+"key": "ber_06",
+"title": "File:Central Square of Berezniki in 2023.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/berezniki",
+"key": "ber_07",
+"title": "File:Berezniki City Administration.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/batagaika",
+"key": "bat_01",
+"title": "File:Batagaika crater NASA.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/batagaika",
+"key": "bat_02",
+"title": "File:Batagaika Crater evolution 1999-2013.png",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/batagaika",
+"key": "bat_03",
+"title": "File:Batagaika Crater, Sakha Republic.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/batagaika",
+"key": "bat_04",
+"title": "File:Gateway to Hell- Batagaika Crater ESA22289466.jpeg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/batagaika",
+"key": "bat_05",
+"title": "File:Earth from Space- Batagaika Crater ESA522424.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/batagaika",
+"key": "bat_06",
+"title": "File:Batagaika Crater (cropped).jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/batagaika",
+"key": "bat_07",
+"title": "File:Edn3336-fig-0001-m.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_01",
+"title": "File:Darvasa gas crater panorama crop.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_02",
+"title": "File:Darvaza gas crater, Jähennem derwezesi, Door to Hell, Gates of Hell, Derweze, Turkmenistan.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_03",
+"title": "File:Derweze -Surroundings- Darvaza gas crater - 2015.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_04",
+"title": "File:The Door to Hell.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_05",
+"title": "File:Darvaza Gas Crater.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_06",
+"title": "File:Fires Reduce in the Darvaza Gas Crater (CIRA 2025-05-11 - dayfire doortohell nolabels0).png",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_07",
+"title": "File:Inside Darvaza gas crater, Jähennem derwezesi, Door to Hell, Gates of Hell, Derweze, Turkmenistan.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_08",
+"title": "File:Glow of Darvaza gas crater, Jähennem derwezesi, Door to Hell, Gates of Hell, Derweze, Turkmenistan.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_09",
+"title": "File:Darvaza Gas Crater (42435084232).jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_10",
+"title": "File:Darvaza Gas Crater (42435082502).jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_11",
+"title": "File:Derweze gas fire2.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_12",
+"title": "File:Takirs of Karakum Desert.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/darvaza",
+"key": "dar_13",
+"title": "File:Karakum Desert, Turkmenistan.jpg",
+"pass": 2
+},
+{
+"dir": "video27/visuals/src/peigneur",
+"key": "pei_01",
+"title": "File:Lake Peigneur.jpg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/peigneur",
+"key": "pei_02",
+"title": "File:MAPPA PEIGNEUR.jpeg",
+"pass": 1
+},
+{
+"dir": "video27/visuals/src/peigneur",
+"key": "pei_03",
+"title": "File:Delcambre Canal Railroad Bridge.jpg",
+"pass": 1
 }
 ]
