@@ -1,0 +1,16 @@
+Forbidden Earth - video26 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:27.125   27.125s
+01_dunwich       00:27.925  01:30.750   62.825s
+02_rungholt      01:31.550  02:33.200   61.650s
+03_samabaj       02:34.000  03:30.625   56.625s
+04_port_royal    03:31.425  04:27.500   56.075s
+05_baiae         04:28.300  05:27.100   58.800s
+06_atlit_yam     05:27.900  06:25.975   58.075s
+07_pavlopetri    06:26.775  07:22.100   55.325s
+08_alexandria    07:22.900  08:24.350   61.450s
+09_heracleion    08:25.150  09:25.400   60.250s
+10_shicheng      09:26.200  10:33.600   67.400s
+11_outro         10:34.400  10:46.275   11.875s
+
+TOTAL            10:46.275  (646.275s)

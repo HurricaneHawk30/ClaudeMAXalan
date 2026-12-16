@@ -1,0 +1,16 @@
+Forbidden Earth - video25 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:29.000   29.000s
+01_goseck        00:29.800  01:31.000   61.200s
+02_modhera       01:31.800  02:29.050   57.250s
+03_mnajdra       02:29.850  03:28.075   58.225s
+04_fajada        03:28.875  04:32.000   63.125s
+05_karnak        04:32.800  05:27.400   54.600s
+06_angkor        05:28.200  06:18.575   50.375s
+07_chichen_itza  06:19.375  07:16.675   57.300s
+08_maeshowe      07:17.475  08:16.325   58.850s
+09_abu_simbel    08:17.125  09:22.950   65.825s
+10_newgrange     09:23.750  10:26.450   62.700s
+11_outro         10:27.250  10:40.450   13.200s
+
+TOTAL            10:40.450  (640.450s)

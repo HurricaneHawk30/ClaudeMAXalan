@@ -1,0 +1,16 @@
+Forbidden Earth - video27 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:27.900   27.900s
+01_xiaozhai      00:28.700  01:24.100   55.400s
+02_sima_humboldt 01:24.900  02:23.200   58.300s
+03_winter_park   02:24.000  03:21.000   57.000s
+04_guatemala     03:21.800  04:19.150   57.350s
+05_zacatepec     04:19.950  05:21.825   61.875s
+06_bayou_corne   05:22.625  06:20.025   57.400s
+07_berezniki     06:20.825  07:20.500   59.675s
+08_batagaika     07:21.300  08:18.950   57.650s
+09_darvaza       08:19.750  09:23.750   64.000s
+10_peigneur      09:24.550  10:41.400   76.850s
+11_outro         10:42.200  10:54.150   11.950s
+
+TOTAL            10:54.150  (654.150s)

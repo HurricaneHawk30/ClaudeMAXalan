@@ -1,0 +1,16 @@
+Forbidden Earth - video28 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:24.325   24.325s
+01_adaminaby     00:25.125  01:24.075   58.950s
+02_curon         01:24.875  02:21.800   56.925s
+03_mologa        02:22.600  03:27.425   64.825s
+04_heuersdorf    03:28.225  04:33.850   65.625s
+05_gibellina     04:34.650  05:38.725   64.075s
+06_hibbing       05:39.525  06:40.300   60.775s
+07_philae        06:41.100  07:46.250   65.150s
+08_hasankeyf     07:47.050  08:54.100   67.050s
+09_newtok        08:54.900  09:54.475   59.575s
+10_kiruna        09:55.275  11:08.200   72.925s
+11_outro         11:09.000  11:20.600   11.600s
+
+TOTAL            11:20.600  (680.600s)
