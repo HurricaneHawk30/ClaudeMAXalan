@@ -14,7 +14,8 @@ FILES = {os.path.splitext(os.path.basename(p))[0]: os.path.relpath(p, HERE)
 BEAMS = json.load(open(os.path.join(HERE, "src", "diagrams", "beams.json")))
 SKIP = (set(sys.argv[sys.argv.index("--skip") + 1].split(",")) if "--skip" in sys.argv else set()) | {l.split()[0] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rejects.txt")) if l.strip()}
 DRAFT = "--draft" in sys.argv     # missing stills -> grey placeholder cards in work/ph (layout check only)
-PORTRAIT = {"new_01", "new_04", "new_05", "new_06", "ang_03"}     # shown as an inset over a blurred copy
+PORTRAIT = {"new_01", "new_04", "new_05", "new_06", "ang_03",
+            "abu_01", "abu_04", "abu_07", "abu_09", "abu_13", "abu_15", "abu_16", "abu_18"}     # shown as an inset over a blurred copy
 
 IN = lambda s0=1.0, s1=1.10, c0=(0.5, 0.5), c1=None: {"s0": s0, "s1": s1, "c0": list(c0), "c1": list(c1 or c0)}
 OUT = lambda s0=1.12, s1=1.0, c0=(0.5, 0.5), c1=None: {"s0": s0, "s1": s1, "c0": list(c0), "c1": list(c1 or c0)}
@@ -103,72 +104,72 @@ overlays.append({"type": "brand", "t0": 25.0, "t1": 29.4, "fin": 0.9, "fout": 0.
 
 # #10 Goseck
 P("#10", "GOSECK CIRCLE", "GERMANY", "frames_goseck", 29.8, 91.8, [
-    ["gos_04", "gos_03", "gos_05", "gos_13", "gos_17", "gos_14"],
+    ["gos_04", "gos_03", "gos_05", "gos_06"],
     ("B", "goseck_plan", 62.2, 70.6, [{"draw": 2.4, "stagger": 1.6, "date": DEC,
         "labels": [lab("SUNRISE", 0.80, 0.66), lab("SUNSET", 0.20, 0.66)]}]),
-    ["gos_15", "MAP", "gos_12", "gos_08", "gos_01", "gos_02"],
+    ["gos_07", "MAP", "gos_01", "gos_02"],
 ], "7,000 YEARS OLD")
 
 # #9 Modhera
 P("#9", "MODHERA SUN TEMPLE", "GUJARAT, INDIA", "frames_modhera", 91.8, 149.85, [
-    ["mod_01", "mod_14", "mod_12", "mod_10"],
+    ["mod_01", "mod_03", "mod_05"],
     ("B", "modhera_plan", 116.0, 129.8, [{"draw": 3.2, "date": EQX, "labels": [lab("FIRST LIGHT", 0.10, 0.31)]}]),
-    ["mod_08", "mod_07", "mod_09", "mod_06", "MAP", "mod_04", "mod_02"],
+    ["mod_07", "mod_06", "MAP", "mod_04", "mod_02"],
 ], "FIRST LIGHT ON THE GOD")
 
 # #8 Mnajdra
 P("#8", "MNAJDRA", "MALTA", "frames_mnajdra", 149.85, 208.875, [
-    ["mna_03", "mna_07", "mna_08", "mna_04"],
+    ["mna_03", "mna_07", "mna_04"],
     ("B", "mnajdra_plan", 171.5, 193.0, [
         {"beams": BEAMS["mnajdra_plan"][:1], "b": 10.8, "draw": 2.2, "date": EQX, "labels": [lab("EQUINOX", 0.40, 0.84)]},
         {"beams": BEAMS["mnajdra_plan"][1:], "a": 11.4, "draw": 2.0, "date": "JUN 21 · DEC 21",
          "labels": [lab("SOLSTICES", 0.62, 0.84)]}]),
-    ["mna_05", "mna_02", "mna_09", "MAP", "mna_11", "mna_13"],
+    ["mna_05", "mna_02", "mna_06", "MAP", "mna_01"],
 ], "A CALENDAR IN STONE")
 
 # #7 Fajada Butte (closed to the public: no climbing shots)
 P("#7", "FAJADA BUTTE", "NEW MEXICO, USA", "frames_fajada", 208.875, 272.8, [
-    ["faj_01", "faj_05", "faj_02", "faj_03", "faj_12"],
+    ["faj_01", "faj_05", "faj_02", "faj_03"],
     ("B", "fajada_dagger", 239.3, 248.6, [{"draw": 3.0, "sun_r": 28, "date": JUN, "labels": [lab("NOON", 0.60, 0.10)]}]),
-    ["faj_09", "MAP", "faj_08", "faj_11", "faj_10", "faj_07"],
+    ["faj_04", "MAP", "faj_06", "faj_07"],
 ], "DAGGER OF LIGHT")
 
 # #6 Karnak
 P("#6", "KARNAK", "LUXOR, EGYPT", "frames_karnak", 272.8, 328.2, [
-    ["kar_11", "kar_05", "kar_08", "kar_09", "kar_14", "kar_04", "MAP"],
+    ["kar_01", "kar_05", "kar_02", "kar_03", "kar_04", "MAP"],
     ("B", "karnak_axis", 307.0, 320.6, [{"draw": 4.0, "date": DEC}]),
-    ["kar_06", "kar_13"],
+    ["kar_06", "kar_07"],
 ], "DEC 21 SUNRISE")
 
 # #5 Angkor Wat
 P("#5", "ANGKOR WAT", "CAMBODIA", "frames_angkor", 328.2, 379.375, [
-    ["ang_09", "ang_11", "ang_13", "ang_07"],
+    ["ang_02", "ang_06", "ang_07"],
     ("B", "angkor_axis", 351.7, 357.6, [{"draw": 1.6, "sun_r": 30, "date": EQX}]),
-    ["ang_01", "ang_03", "ang_02", "ang_05", "MAP", "ang_06", "ang_14"],
+    ["ang_03", "ang_05", "MAP"],
 ], "SUN ON THE CROWN")
 
 # #4 Chichén Itzá
 P("#4", "CHICHÉN ITZÁ", "YUCATÁN, MEXICO", "frames_chichen_itza", 379.375, 437.475, [
-    ["chi_06", "chi_10", "chi_14", "chi_12"],
+    ["chi_06", "chi_07", "chi_04"],
     ("S", "chichen_serpent", 405.4, 411.2, STILL),
     ("B", "chichen_serpent_lit", 411.2, 418.3, [{"type": "datechip", "text": EQX, "a": -5.4, "fin": 0.5, "fout": 0.5}]),
-    ["chi_01", "chi_02", "chi_05", "chi_03", "MAP", "chi_04", "chi_13"],
+    ["chi_01", "chi_03", "MAP", "chi_05"],
 ], "THE SERPENT DESCENDS")
 
 # #3 Maeshowe
 P("#3", "MAESHOWE", "ORKNEY, SCOTLAND", "frames_maeshowe", 437.475, 497.125, [
-    ["mae_03", "mae_01", "mae_05", "mae_02", "mae_12"],
+    ["mae_03", "mae_01", "mae_05", "mae_02"],
     ("B", "maeshowe_section", 467.1, 476.4, [{"draw": 2.6, "date": DEC, "labels": [lab("SUNSET", 0.08, 0.66)]}]),
-    ["mae_07", "mae_15", "MAP", "mae_13", "mae_14", "mae_16"],
+    ["mae_04", "mae_06", "MAP"],
 ], "SUNSET IN THE TOMB")
 
 # #2 Abu Simbel
 P("#2", "ABU SIMBEL", "ASWAN, EGYPT", "frames_abu_simbel", 497.125, 563.75, [
-    ["abu_01", "abu_18", "abu_04"],
+    ["abu_18", "abu_16", "abu_01", "abu_04"],
     ("B", "abu_simbel_plan", 520.2, 535.9, [{"draw": 3.6, "date": "FEB 22 · OCT 22"}]),
     ["abu_09", "abu_07"],
     ("S", "abu_17", 546.6, 551.2, IN(1.0, 1.08)),
-    ["abu_12", "abu_10", "abu_13", "MAP", "abu_14", "abu_02"],
+    ["abu_10", "abu_15", "abu_13", "MAP", "abu_14", "abu_02"],
 ], "PTAH STAYS IN THE DARK")
 
 # #1 Newgrange
