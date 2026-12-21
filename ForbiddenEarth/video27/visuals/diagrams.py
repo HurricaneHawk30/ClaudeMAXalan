@@ -77,11 +77,32 @@ def peigneur_frames():
         for j in range(5):
             rr = r * (1 - j / 5); a0 = (k * 14 + j * 70) % 360
             d.arc([cx - rr, cy - rr, cx + rr, cy + rr], a0, a0 + 240, fill=(18, 24, 30), width=8)
-        d.text((96, 70), "LAKE PEIGNEUR · NOVEMBER 20, 1980", font=F("Oswald-Bold.ttf", 44), fill=(214, 218, 214))
+        d.text((W - 96, 70), "LAKE PEIGNEUR · NOVEMBER 20, 1980", font=F("Oswald-Bold.ttf", 44), fill=(214, 218, 214), anchor="ra")  # right: the 3 HOURS tag sits top-left
         d.text((1320, 220), "JEFFERSON ISLAND", font=F("Inter-Bold.ttf", 26), fill=(214, 218, 214))
         d.text((1540, 430), "DELCAMBRE CANAL", font=F("Inter-Bold.ttf", 26), fill=(214, 218, 214))
         im.save(os.path.join(out, f"f{k:03d}.jpg"), quality=92)
     print("frames_peigneur_drain 90")
 
+def peigneur_mine():
+    im, d = base("LAKE PEIGNEUR · SALT MINE UNDER THE LAKE (SECTION, NOT TO SCALE)")
+    gy = 440
+    d.rectangle([0, gy, W, H], fill=EARTH)
+    d.rectangle([520, gy - 40, 1500, gy], fill=WATER); label(d, 1010, gy - 70, "LAKE (~3 M DEEP)", 28, INK) if False else label(d, 700, gy - 70, "LAKE (~3 M DEEP)", 28, INK)
+    d.rectangle([0, gy - 14, 520, gy], fill=(48, 70, 52)); d.rectangle([1500, gy - 14, W, gy], fill=(48, 70, 52))
+    d.polygon([(560, H), (620, 620), (720, 540), (900, 510), (1080, 530), (1200, 600), (1260, H)], fill=SALT)
+    label(d, 910, 575, "SALT DOME", 32, (40, 44, 48))
+    for y in (690, 820, 950):                                              # mine levels
+        d.rectangle([660, y, 1180, y + 34], fill=BG)
+        for x in range(700, 1180, 110): d.rectangle([x, y - 40, x + 50, y + 74], fill=BG)
+    label(d, 1480, 840, "SALT MINE TUNNELS", 30, INK)
+    d.line([1180, 837, 1330, 840], fill=DIM, width=3)
+    d.rectangle([1018, gy - 120, 1032, gy - 40], fill=INK); d.polygon([(990, gy - 120), (1060, gy - 120), (1025, gy - 190)], outline=INK, width=4)
+    label(d, 1025, gy - 220, "OIL RIG", 26, AMB)
+    d.line([1025, gy - 40, 1025, 680], fill=(150, 150, 150), width=4)
+    label(d, 1100, 640, "DRILL", 26, DIM)
+    save(im, "peigneur_mine", "Lake Peigneur salt mine and drill (schematic)")
+
 if __name__ == "__main__":
-    salt_dome(); berezniki(); peigneur_frames()
+    import sys
+    if sys.argv[1:] == ["mine"]: peigneur_mine()
+    else: salt_dome(); berezniki(); peigneur_frames(); peigneur_mine()

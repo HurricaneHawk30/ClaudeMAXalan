@@ -9,7 +9,7 @@ One request at a time with a pause; 429/503 honour Retry-After.
 
 The .json uses the same fields as the Wikimedia downloader, so make_credits.py works unchanged.
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import html, json, os, re, sys, time, urllib.parse, urllib.request
 
 UA = ("ForbiddenEarthBot/1.0 (https://www.youtube.com/@ForbiddenEarthStories; images for a documentary "
       "YouTube channel) Python-urllib/%d.%d" % sys.version_info[:2])
@@ -18,7 +18,7 @@ _last = [0.0]
 
 
 def fetch(url, binary=False):
-    delay = 60
+    delay = 60; tries = 0
     while True:
         wait = PAUSE - (time.time() - _last[0])
         if wait > 0: time.sleep(wait)
@@ -33,6 +33,8 @@ def fetch(url, binary=False):
                 w = int(ra) if ra and ra.isdigit() else delay
                 print(f"HTTP {e.code}, waiting {w} s", flush=True); time.sleep(w); delay = min(delay * 2, 3600)
                 continue
+            if e.code >= 500 and tries < 3:            # transient server error (e.g. loc.gov 520): retry a few times
+                tries += 1; print(f"HTTP {e.code}, retry {tries} in 30 s", flush=True); time.sleep(30); continue
             raise
 
 
@@ -90,13 +92,38 @@ def nasa_get(c):
     return fetch(hrefs[0], True), hrefs[0]
 
 
+# ---------------- USGS (www.usgs.gov media library; only items marked Public Domain) ----------------
+def usgs_search(query, pages):
+    out, seen = [], set()
+    for p in range(pages):
+        h = fetch("https://www.usgs.gov/search?" + urllib.parse.urlencode({"keywords": query, "page": p}))
+        for slug in re.findall(r'href="(/media/images/[^"#?]+)"', h):
+            if slug in seen or "organizational-chart" in slug: continue
+            seen.add(slug)
+            pg = fetch("https://www.usgs.gov" + slug)
+            if "Public Domain" not in pg: continue
+            orig = re.search(r"(https://[^'\"]*amazonaws\.com/[^'\"]*s3fs-public/(?!styles/)[^'\"]+\.(?:jpe?g|png))", pg, re.I)
+            thumb = re.search(r"(https://[^'\"]*/styles/medium/[^'\"]+)", pg)
+            title = re.search(r"<h1[^>]*>(.*?)</h1>", pg, re.S)
+            if not orig: continue
+            desc = re.search(r"Detailed Description(.*?)</div>\s*</div>", pg, re.S)
+            out.append({"id": "https://www.usgs.gov" + slug, "title": html.unescape(re.sub(r"<[^>]+>|\s+", " ", title.group(1))).strip() if title else slug,
+                        "thumb": (thumb or orig).group(1), "big": orig.group(1), "author": "USGS",
+                        "note": html.unescape(re.sub(r"<[^>]+>|\s+", " ", desc.group(1))).strip()[:400] if desc else ""})
+    return out
+
+
+def usgs_get(c):
+    return fetch(c["big"], True), c["big"]
+
+
 # ---------------- common ----------------
 def search(prov, place_dir, query, pages=1):
     out = os.path.join(place_dir, "cand_" + prov); os.makedirs(out, exist_ok=True)
     cj = os.path.join(out, "cand.json")
     cands = json.load(open(cj)) if os.path.exists(cj) else []
     seen = {c["id"] for c in cands}
-    for c in (loc_search if prov == "loc" else nasa_search)(query, pages):
+    for c in {"loc": loc_search, "nasa": nasa_search, "usgs": usgs_search}[prov](query, pages):
         if c["id"] not in seen: seen.add(c["id"]); c["query"] = query; cands.append(c)
     for i, c in enumerate(cands):
         p = os.path.join(out, "%02d.jpg" % i)
@@ -123,12 +150,16 @@ def sheet(out, n, cols=6, w=320, h=213):
 def get(prov, place_dir, idx, key):
     from PIL import Image
     c = json.load(open(os.path.join(place_dir, "cand_" + prov, "cand.json")))[int(idx)]
-    data, url = (loc_get if prov == "loc" else nasa_get)(c)
+    data, url = {"loc": loc_get, "nasa": nasa_get, "usgs": usgs_get}[prov](c)
     p = os.path.join(place_dir, key + ".jpg"); open(p, "wb").write(data)
     w, h = Image.open(p).size
     if prov == "loc":
         meta = {"title": c["title"], "author": c["author"] or "Unknown", "credit": "Library of Congress, Prints & Photographs Division",
                 "license": "Public domain", "license_url": "", "license_ok": True, "url": c["id"], "date": c.get("date", "")}
+    elif prov == "usgs":
+        meta = {"title": c["title"], "author": "USGS", "credit": "U.S. Geological Survey", "license": "Public domain (USGS)",
+                "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+                "license_ok": True, "url": c["id"], "date": "", "note": c.get("note", "")}
     else:
         meta = {"title": c["title"], "author": c["author"], "credit": "NASA" + (f" ({c['center']})" if c.get("center") else ""),
                 "license": "Public domain (NASA)", "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",

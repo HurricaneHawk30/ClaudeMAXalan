@@ -1,0 +1,1698 @@
+{
+ "duration": 654.15,
+ "audio": "../voice/full.mp3",
+ "shots": [
+  {
+   "src": "src/batagaika/bat_04.jpg",
+   "t0": 0.0,
+   "t1": 4.9,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0,
+   "xout": 0.3
+  },
+  {
+   "src": "src/darvaza/dar_03.jpg",
+   "t0": 4.9,
+   "t1": 10.68,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/berezniki/ber_04.jpg",
+   "t0": 10.68,
+   "t1": 15.06,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/peigneur/pei_06.jpg",
+   "t0": 15.06,
+   "t1": 28.45,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_xiaozhai",
+   "num": "#10",
+   "name": "XIAOZHAI TIANKENG",
+   "sub": "CHINA",
+   "t0": 28.45,
+   "t1": 31.575,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_xiaozhai",
+   "t0": 31.575,
+   "t1": 35.075,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_xiaozhai",
+   "t0": 35.075,
+   "t1": 35.5,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/xiaozhai/xia_02.jpg",
+   "t0": 52.3,
+   "t1": 60.3625,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/xiaozhai/xia_02.jpg",
+   "t0": 60.3625,
+   "t1": 68.425,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_xiaozhai",
+   "t0": 68.425,
+   "t1": 84.55,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/xiaozhai/xia_01.jpg",
+   "t0": 35.5,
+   "t1": 52.3,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.03,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_sima_humboldt",
+   "num": "#9",
+   "name": "SIMA HUMBOLDT",
+   "sub": "VENEZUELA",
+   "t0": 84.55,
+   "t1": 87.675,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_sima_humboldt",
+   "t0": 87.675,
+   "t1": 91.175,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_sima_humboldt",
+   "t0": 91.175,
+   "t1": 112.2,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/sima_humboldt/sim_02.jpg",
+   "t0": 122.4,
+   "t1": 133.125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_sima_humboldt",
+   "t0": 133.125,
+   "t1": 143.85,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/sima_humboldt/sim_01.jpg",
+   "t0": 112.2,
+   "t1": 122.4,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.03,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_winter_park",
+   "num": "#8",
+   "name": "WINTER PARK",
+   "sub": "USA",
+   "t0": 143.85,
+   "t1": 146.975,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_winter_park",
+   "t0": 146.975,
+   "t1": 150.475,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/winter_park/win_02.jpg",
+   "t0": 150.475,
+   "t1": 155.81666666666666,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/winter_park/win_03.jpg",
+   "t0": 155.81666666666666,
+   "t1": 161.15833333333333,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/winter_park/win_04.jpg",
+   "t0": 161.15833333333333,
+   "t1": 166.5,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/winter_park/win_05.jpg",
+   "t0": 178.2,
+   "t1": 182.1,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/winter_park/win_06.jpg",
+   "t0": 182.1,
+   "t1": 186.0,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/winter_park/win_07.jpg",
+   "t0": 186.0,
+   "t1": 189.89999999999998,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_winter_park",
+   "t0": 189.89999999999998,
+   "t1": 193.79999999999998,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/winter_park/win_08.jpg",
+   "t0": 193.79999999999998,
+   "t1": 197.7,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/winter_park/win_09.jpg",
+   "t0": 197.7,
+   "t1": 201.6,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/winter_park/win_01.jpg",
+   "t0": 166.5,
+   "t1": 178.2,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.03,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_guatemala",
+   "num": "#7",
+   "name": "GUATEMALA CITY",
+   "sub": "GUATEMALA",
+   "t0": 201.6,
+   "t1": 204.725,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_guatemala",
+   "t0": 204.725,
+   "t1": 208.225,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/guatemala/gua_02.jpg",
+   "t0": 208.225,
+   "t1": 214.8125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/guatemala/gua_02.jpg",
+   "t0": 214.8125,
+   "t1": 221.4,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/guatemala/gua_03.jpg",
+   "t0": 234.5,
+   "t1": 240.8,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/guatemala/gua_04.jpg",
+   "t0": 240.8,
+   "t1": 247.1,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_guatemala",
+   "t0": 247.1,
+   "t1": 253.39999999999998,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/guatemala/gua_05.jpg",
+   "t0": 253.39999999999998,
+   "t1": 259.7,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/guatemala/gua_01.jpg",
+   "t0": 221.4,
+   "t1": 234.5,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.03,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_zacatepec",
+   "num": "#6",
+   "name": "SANTA MAR\u00cdA ZACATEPEC",
+   "sub": "MEXICO",
+   "t0": 259.7,
+   "t1": 262.825,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_zacatepec",
+   "t0": 262.825,
+   "t1": 266.325,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zacatepec/zac_02.jpg",
+   "t0": 266.325,
+   "t1": 274.4625,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zacatepec/zac_02.jpg",
+   "t0": 274.4625,
+   "t1": 282.6,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zacatepec/zac_03.jpg",
+   "t0": 293.2,
+   "t1": 302.95,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_zacatepec",
+   "t0": 302.95,
+   "t1": 312.7,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zacatepec/zac_04.jpg",
+   "t0": 312.7,
+   "t1": 322.45,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zacatepec/zac_01.jpg",
+   "t0": 282.6,
+   "t1": 293.2,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.03,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_bayou_corne",
+   "num": "#5",
+   "name": "BAYOU CORNE",
+   "sub": "USA",
+   "t0": 322.45,
+   "t1": 325.575,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_bayou_corne",
+   "t0": 325.575,
+   "t1": 329.075,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/bayou_corne/bay_01.jpg",
+   "t0": 329.075,
+   "t1": 340.0,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/bayou_corne/bay_02.jpg",
+   "t0": 357.0,
+   "t1": 362.975,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/bayou_corne/bay_03.jpg",
+   "t0": 362.975,
+   "t1": 368.95,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_bayou_corne",
+   "t0": 368.95,
+   "t1": 374.92499999999995,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/bayou_corne/bay_05.jpg",
+   "t0": 374.92499999999995,
+   "t1": 380.9,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/diagrams/salt_dome.png",
+   "t0": 340.0,
+   "t1": 348.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.04,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "src": "src/diagrams/salt_dome_collapse.png",
+   "t0": 348.6,
+   "t1": 357.0,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.04,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_berezniki",
+   "num": "#4",
+   "name": "BEREZNIKI",
+   "sub": "RUSSIA",
+   "t0": 380.9,
+   "t1": 384.025,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_berezniki",
+   "t0": 384.025,
+   "t1": 387.525,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_berezniki",
+   "t0": 387.525,
+   "t1": 390.4,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/berezniki/ber_02.jpg",
+   "t0": 401.1,
+   "t1": 407.76666666666665,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/berezniki/ber_02.jpg",
+   "t0": 407.76666666666665,
+   "t1": 414.43333333333334,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_berezniki",
+   "t0": 414.43333333333334,
+   "t1": 427.7666666666667,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/berezniki/ber_03.jpg",
+   "t0": 427.7666666666667,
+   "t1": 434.4333333333334,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/berezniki/ber_03.jpg",
+   "t0": 434.4333333333334,
+   "t1": 441.1,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/diagrams/berezniki_mines.png",
+   "t0": 390.4,
+   "t1": 401.1,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.04,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_batagaika",
+   "num": "#3",
+   "name": "BATAGAIKA",
+   "sub": "RUSSIA",
+   "t0": 441.1,
+   "t1": 444.225,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_batagaika",
+   "t0": 444.225,
+   "t1": 447.725,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_batagaika",
+   "t0": 447.725,
+   "t1": 448.0,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/batagaika/bat_02.jpg",
+   "t0": 457.0,
+   "t1": 467.75,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/batagaika/bat_03.jpg",
+   "t0": 467.75,
+   "t1": 478.5,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_batagaika",
+   "t0": 478.5,
+   "t1": 489.25,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/batagaika/bat_04.jpg",
+   "t0": 489.25,
+   "t1": 500.0,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/batagaika/bat_01.jpg",
+   "t0": 448.0,
+   "t1": 457.0,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.03,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_darvaza",
+   "num": "#2",
+   "name": "DARVAZA",
+   "sub": "TURKMENISTAN",
+   "t0": 500.0,
+   "t1": 503.125,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_darvaza",
+   "t0": 503.125,
+   "t1": 506.625,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/darvaza/dar_01.jpg",
+   "t0": 506.625,
+   "t1": 513.828125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/darvaza/dar_01.jpg",
+   "t0": 513.828125,
+   "t1": 521.03125,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/darvaza/dar_02.jpg",
+   "t0": 521.03125,
+   "t1": 528.234375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/darvaza/dar_02.jpg",
+   "t0": 528.234375,
+   "t1": 535.4375,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_darvaza",
+   "t0": 535.4375,
+   "t1": 549.84375,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/darvaza/dar_03.jpg",
+   "t0": 549.84375,
+   "t1": 557.046875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/darvaza/dar_03.jpg",
+   "t0": 557.046875,
+   "t1": 564.25,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_peigneur",
+   "num": "#1",
+   "name": "LAKE PEIGNEUR",
+   "sub": "USA",
+   "t0": 564.25,
+   "t1": 567.375,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_peigneur",
+   "t0": 567.375,
+   "t1": 570.875,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_peigneur",
+   "t0": 570.875,
+   "t1": 574.2,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/peigneur/pei_01.jpg",
+   "t0": 589.6,
+   "t1": 600.25,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/peigneur/pei_02.jpg",
+   "t0": 600.25,
+   "t1": 610.9,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/peigneur/pei_03.jpg",
+   "t0": 620.6,
+   "t1": 626.0,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/peigneur/pei_04.jpg",
+   "t0": 626.0,
+   "t1": 631.4000000000001,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_peigneur",
+   "t0": 631.4000000000001,
+   "t1": 636.8000000000001,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/peigneur/pei_05.jpg",
+   "t0": 636.8000000000001,
+   "t1": 642.2,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/diagrams/peigneur_mine.png",
+   "t0": 574.2,
+   "t1": 589.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.04,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "frames": "maps/frames_peigneur_drain",
+   "t0": 610.9,
+   "t1": 620.6,
+   "f0": 0,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "src": "src/xiaozhai/xia_02.jpg",
+   "t0": 642.2,
+   "t1": 654.15,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.06,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0,
+   "inset": false
+  }
+ ],
+ "overlays": [
+  {
+   "type": "brand",
+   "t0": 22.5,
+   "t1": 27.0,
+   "fin": 0.9,
+   "fout": 0.5
+  },
+  {
+   "type": "badge",
+   "text": "DEEPEST ON EARTH",
+   "t0": 28.849999999999998,
+   "t1": 34.975,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#10",
+   "text": "XIAOZHAI TIANKENG, CHINA",
+   "t0": 35.175000000000004,
+   "t1": 83.75
+  },
+  {
+   "type": "scale",
+   "sils": [
+    {
+     "kind": "eiffel",
+     "x": 0.42,
+     "y": 0.78,
+     "h": 350,
+     "w": 330,
+     "stack": 2,
+     "label": "2 \u00d7 EIFFEL TOWER"
+    }
+   ],
+   "depth": {
+    "x": 0.72,
+    "y0": 0.12,
+    "y1": 0.78,
+    "text": "662 M"
+   },
+   "stagger": 0.6,
+   "t0": 35.7,
+   "t1": 52.3
+  },
+  {
+   "type": "badge",
+   "text": "A FOREST INSIDE A HOLE",
+   "t0": 84.95,
+   "t1": 91.075,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#9",
+   "text": "SIMA HUMBOLDT, VENEZUELA",
+   "t0": 91.27499999999999,
+   "t1": 143.04999999999998
+  },
+  {
+   "type": "scale",
+   "sils": [
+    {
+     "kind": "eiffel",
+     "x": 0.42,
+     "y": 0.78,
+     "h": 700,
+     "w": 420,
+     "label": "EIFFEL TOWER"
+    }
+   ],
+   "depth": {
+    "x": 0.72,
+    "y0": 0.12,
+    "y1": 0.78,
+    "text": "314 M"
+   },
+   "stagger": 0.6,
+   "t0": 112.4,
+   "t1": 122.4
+  },
+  {
+   "type": "badge",
+   "text": "IT ATE A HOUSE",
+   "t0": 144.25,
+   "t1": 150.375,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#8",
+   "text": "WINTER PARK, USA",
+   "t0": 150.575,
+   "t1": 200.79999999999998
+  },
+  {
+   "type": "scale",
+   "sils": [
+    {
+     "kind": "house",
+     "x": 0.5,
+     "y": 0.72,
+     "h": 170,
+     "w": 220,
+     "label": "3-BEDROOM HOUSE"
+    }
+   ],
+   "depth": null,
+   "stagger": 0.6,
+   "t0": 166.7,
+   "t1": 178.2
+  },
+  {
+   "type": "badge",
+   "text": "30 STORIES DEEP",
+   "t0": 202.0,
+   "t1": 208.125,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#7",
+   "text": "GUATEMALA CITY, GUATEMALA",
+   "t0": 208.325,
+   "t1": 258.9
+  },
+  {
+   "type": "scale",
+   "sils": [
+    {
+     "kind": "tower",
+     "x": 0.5,
+     "y": 0.78,
+     "h": 560,
+     "w": 150,
+     "label": "30 STORIES"
+    }
+   ],
+   "depth": null,
+   "stagger": 0.6,
+   "t0": 221.6,
+   "t1": 234.5
+  },
+  {
+   "type": "badge",
+   "text": "BIGGER THAN A FOOTBALL FIELD",
+   "t0": 260.09999999999997,
+   "t1": 266.22499999999997,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#6",
+   "text": "SANTA MAR\u00cdA ZACATEPEC, MEXICO",
+   "t0": 266.425,
+   "t1": 321.65
+  },
+  {
+   "type": "scale",
+   "sils": [
+    {
+     "kind": "field",
+     "x": 0.5,
+     "y": 0.66,
+     "h": 230,
+     "w": 560,
+     "label": "FOOTBALL FIELD"
+    }
+   ],
+   "depth": null,
+   "stagger": 0.6,
+   "t0": 282.8,
+   "t1": 293.2
+  },
+  {
+   "type": "badge",
+   "text": "THE SWAMP OPENED",
+   "t0": 322.84999999999997,
+   "t1": 328.97499999999997,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#5",
+   "text": "BAYOU CORNE, USA",
+   "t0": 329.175,
+   "t1": 380.09999999999997
+  },
+  {
+   "type": "badge",
+   "text": "A CITY OVER EMPTY MINES",
+   "t0": 381.29999999999995,
+   "t1": 387.42499999999995,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#4",
+   "text": "BEREZNIKI, RUSSIA",
+   "t0": 387.625,
+   "t1": 440.3
+  },
+  {
+   "type": "badge",
+   "text": "GATEWAY TO THE UNDERWORLD",
+   "t0": 441.5,
+   "t1": 447.625,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#3",
+   "text": "BATAGAIKA, RUSSIA",
+   "t0": 447.82500000000005,
+   "t1": 499.2
+  },
+  {
+   "type": "scale",
+   "sils": [],
+   "depth": {
+    "x": 0.72,
+    "y0": 0.2,
+    "y1": 0.8,
+    "text": "~100 M"
+   },
+   "stagger": 0.6,
+   "t0": 448.2,
+   "t1": 457.0
+  },
+  {
+   "type": "badge",
+   "text": "BURNING SINCE 1971?",
+   "t0": 500.4,
+   "t1": 506.525,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#2",
+   "text": "DARVAZA, TURKMENISTAN",
+   "t0": 506.725,
+   "t1": 563.45
+  },
+  {
+   "type": "badge",
+   "text": "GONE IN 3 HOURS",
+   "t0": 564.65,
+   "t1": 570.775,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#1",
+   "text": "LAKE PEIGNEUR, USA",
+   "t0": 570.975,
+   "t1": 641.4000000000001
+  },
+  {
+   "type": "tag",
+   "text": "3 HOURS",
+   "t0": 611.1,
+   "t1": 620.6
+  },
+  {
+   "type": "endcard",
+   "t0": 642.7,
+   "t1": 654.15,
+   "fin": 1.2,
+   "fout": 0.6
+  }
+ ]
+}
