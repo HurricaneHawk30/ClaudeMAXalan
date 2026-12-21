@@ -351,7 +351,8 @@ OLD_C, NEW_C = (196, 92, 74), (242, 169, 59)
 def move_frame(out, o, t):
     """video28 main device ("moving arrow"): OLD point (red) and NEW point (amber), a dashed curved arrow drawn from
     old to new, and a distance pill at its middle. o["old"], o["new"] = (x, y) screen fractions; o["dist"] text;
-    optional o["bend"] (fraction of the length, sideways curve), o["old_label"], o["new_label"]."""
+    optional o["bend"] (fraction of the length, sideways curve), o["old_label"], o["new_label"], o["old_dx"] (px: OLD pill
+    beside the dot instead of above it, so it does not cover the map's own place label)."""
     a = smooth((t - o["t0"]) / 0.4) * (1 - smooth((t - (o["t1"] - 0.5)) / 0.5))
     p = smooth((t - o["t0"] - 0.9) / o.get("draw", 1.8))
     (x0, y0), (x1, y1) = [(x * W, y * H) for x, y in (o["old"], o["new"])]
@@ -360,13 +361,13 @@ def move_frame(out, o, t):
              for u in np.linspace(0, 1, 60)]
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     f = font("Oswald-Bold.ttf", 38)
-    def dot(lay, x, y, col, lab, al):
+    def dot(lay, x, y, col, lab, al, dx=0):
         g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
         gd.ellipse([x - 30, y - 30, x + 30, y + 30], fill=col + (int(150 * al),)); lay = Image.alpha_composite(lay, g.filter(ImageFilter.GaussianBlur(10)))
         d = ImageDraw.Draw(lay); d.ellipse([x - 15, y - 15, x + 15, y + 15], fill=(250, 250, 246, int(255 * al)), outline=col + (int(255 * al),), width=6)
-        lb = Image.new("RGBA", (W, H), (0, 0, 0, 0)); _pill(ImageDraw.Draw(lb), x, y - 62, lab, col, f)
+        lb = Image.new("RGBA", (W, H), (0, 0, 0, 0)); _pill(ImageDraw.Draw(lb), x + dx, y - 62 if not dx else y, lab, col, f)
         lb.putalpha(lb.getchannel("A").point(lambda v: int(v * al))); return Image.alpha_composite(lay, lb)
-    lay = dot(lay, x0, y0, OLD_C, o.get("old_label", "OLD"), smooth((t - o["t0"] - 0.2) / 0.5))
+    lay = dot(lay, x0, y0, OLD_C, o.get("old_label", "OLD"), smooth((t - o["t0"] - 0.2) / 0.5), o.get("old_dx", 0))
     part = _partial(curve, p)
     if len(part) > 1:
         g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(g); gd.line(part, fill=(0, 0, 0, 200), width=16, joint="curve")
@@ -380,7 +381,8 @@ def move_frame(out, o, t):
     if p > 0.97:
         lay = dot(lay, x1, y1, NEW_C, o.get("new_label", "NEW"), smooth((t - o["t0"] - 0.9 - o.get("draw", 1.8)) / 0.5))
         al = smooth((t - o["t0"] - 1.1 - o.get("draw", 1.8)) / 0.5)
-        mx, my = curve[30]; lb = Image.new("RGBA", (W, H), (0, 0, 0, 0)); _pill(ImageDraw.Draw(lb), mx + nx * 60, my + ny * 60, o["dist"], (250, 250, 246), f)
+        sg = 1 if o.get("bend", -0.18) >= 0 else -1      # distance pill on the outer side of the curve
+        mx, my = curve[30]; lb = Image.new("RGBA", (W, H), (0, 0, 0, 0)); _pill(ImageDraw.Draw(lb), mx + sg * nx * 60, my + sg * ny * 60, o["dist"], (250, 250, 246), f)
         lb.putalpha(lb.getchannel("A").point(lambda v: int(v * al))); lay = Image.alpha_composite(lay, lb)
     return over(out * (1 - 0.15 * a), np.asarray(lay).astype(np.float32) / 255, a)
 

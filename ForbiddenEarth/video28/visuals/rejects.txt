@@ -1,0 +1,5 @@
+phi_06 low resolution (799 px stereo half)
+hib_07 stereo card, half is only ~800 px
+gib_02 Messina strait, not western Sicily
+gib_03 south-east Sicily, fiducial marks
+gib_04 MISR analysis panels with labels

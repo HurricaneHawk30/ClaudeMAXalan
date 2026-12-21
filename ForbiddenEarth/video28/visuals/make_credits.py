@@ -7,7 +7,7 @@ edl = json.load(open(sys.argv[1]))
 used, seen = [], set()
 for s in sorted(edl["shots"], key=lambda s: s["t0"]):
     src = s.get("src")
-    if src and src not in seen:
+    if src and src not in seen and not src.startswith("maps"):   # our own maps need no credit
         seen.add(src); used.append((s["t0"], src))
 
 def tc(t): return f"{int(t // 60)}:{t % 60:04.1f}"
@@ -44,13 +44,14 @@ for i, (t, src) in enumerate(used, 1):
     if not (m["license_ok"] or is_ogl3(m["license"])): bad.append(src)
     title = re.sub(r"\.(jpe?g|png|tiff?)$", "", m["title"], flags=re.I)
     author = m["author"] or m["credit"] or "Unknown"
+    if "Library of Congress" in m.get("credit", ""): author = f"{author} (Library of Congress)"
     lic = m["license"] + (f" ({m['license_url']})" if m["license_url"] else "")
     if is_ogl3(m["license"]): lic = "Open Government Licence v3.0 (" + OGL + ")"
     lines.append(f"{i}. \"{title}\" by {author}. {lic}. Source: {m['url']}")
     compact.append(compact_line(title, author, m["license"]))
     if m["license"].lower().startswith(("public domain", "pd", "cc0")):
         pd_src.append(m.get("source", ""))
-        pd_auth.append(author)
+        pd_auth.append("Library of Congress" if "Library of Congress" in m.get("credit", "") else author)
     else:
         attrib.append(compact_line(title, author, m["license"])); attrib_raw.append((title, author, m["license"]))
 lines += ["", "Changes: images were cropped, color-graded and animated (zoom/pan).",

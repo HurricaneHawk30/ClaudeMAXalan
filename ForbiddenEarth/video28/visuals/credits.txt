@@ -1,0 +1,37 @@
+IMAGE CREDITS - Forbidden Earth, episode 28: 10 Towns That Had to Move
+
+1. "Houses being torn down in North Hibbing, Minnesota" by vachon, john (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017813570/
+2. "Egypt. Assuan and Philae. Temple of Isis at Philae" by matson photo service (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019705742/
+3. "Egypt. Assuan and Philae. The Kiosk at Philae" by matson photo service (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019705743/
+4. "NASA's BARREL Mission in Sweden" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e000229
+5. "View of Snowy Mountains area of Australian Alps as photographed from Skylab" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/SL3-27-180
+6. "Tirol - Reschen (1494 m.) mit See" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2025711141/
+7. "Panorama, with left bank of Mologa River and Church of the Intercession (1780), Ustiuzhna, Russia" by brumfield, william craft (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018682098/
+8. "g. Rybinsk s si︠e︡vera" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680539/
+9. "g. Mologa" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680531/
+10. "Obshchīĭ vid g. Rybinska" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680537/
+11. "Reĭd v Rybinski︠e︡. Sni︠a︡to s kolokolʹni sobora" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680538/
+12. "Island of Sicily taken by Expedition Two crew" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss002e7651
+13. "Third Avenue, Hibbing, Minn." by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2013646438/
+14. "The old town of Hibbing (North Hibbing) is still being torn down as open pit mining operations expand" by vachon, john (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017813548/
+15. "Mahoning pit. Hibbing, Minnesota" by vachon, john (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017813465/
+16. "Albany Mine, Hibbing, Minnesota" by vachon, john (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017813420/
+17. "Mahoning pit on the Minnesota iron range. Hibbing, Minnesota" by vachon, john (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017813470/
+18. "Closed school in North Hibbing, Minnesota" by vachon, john (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017813583/
+19. "Hull-Rust Mahoning Open Pit Iron Mine, Third Avenue East, Hibbing, St. Louis County, MN" by historic american engineering record (Library of Congress). Public domain. Source: http://www.loc.gov/item/mn0138/
+20. "Philae" by beato, antonio (Library of Congress). Public domain. Source: http://www.loc.gov/item/2003690016/
+21. "Egyptian views; Assuan and Philae. Kiosk at Philae, looking S.W., taken from a boat" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019693063/
+22. "View on the island of Philae" by frith, francis (Library of Congress). Public domain. Source: http://www.loc.gov/item/00652594/
+23. "Egyptian views; Assuan and Philae. Kiosk at Philae, looking E." by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019693062/
+24. "Egypt’s Nile River turns into Lake Nasser at the Aswan High Dam" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss074e0315952
+25. "iss064e006268" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss064e006268
+26. "Nile River, Lake Nasser, Aswan Dam, Egypt" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/s43-96-096
+27. "Yukon Delta, Alaska" by NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA25124
+28. "NASA's BARREL Mission in Sweden" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e000249
+29. "NASA's BARREL Mission in Sweden" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e000251
+30. "IMG_4293" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e000645
+
+Changes: images were cropped, color-graded and animated (zoom/pan).
+Maps: made with Natural Earth data (public domain), naturalearthdata.com.
+Fonts: Oswald and Inter (SIL Open Font License).
+Narration: Kokoro TTS (Apache 2.0).
