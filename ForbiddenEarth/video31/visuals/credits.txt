@@ -1,0 +1,24 @@
+IMAGE CREDITS - Forbidden Earth, episode 31: 10 Buildings in Places Nobody Should Build
+
+1. "Grèce. Thessalie. Metéora. Couvent St. Stefanos" by photoglob co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017658141/
+2. "Bell Rock light house during a storm from the North East" by turner, j. m. w. (joseph mallord william), horsburgh, james (Library of Congress). Public domain. Source: http://www.loc.gov/item/2005688383/
+3. "Himalayan Glaciers in Bhutan" by NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA12092
+4. "[Mountainous landscape in Ladakh]" by kandell, alice s. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2024643179/
+5. "[Mountainous landscape in Ladakh with large structures, possibly monasteries]" by kandell, alice s. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2024643180/
+6. "[Lamayuru Monastery, Ladakh]" by kandell, alice s. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2024643148/
+7. "Lamayuru Monastery, built centuries ago in a lake bed outside of Leh" by kandell, alice s. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2024643152/
+8. "[East coast at high water, Le Mont St. Michel, France]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2001698478/
+9. "Sri Lanka" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss071e014023
+10. "Towns and cities in Asia Minor - Trebizond on the Black Sea" by underwood & underwood (Library of Congress). Public domain. Source: http://www.loc.gov/item/2004672920/
+11. "Pontic Range, Turkey" by NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA26450
+12. "Grèce. Metéora. Varlaam" by photoglob co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017658142/
+13. "Grèce. Thessalie. Vue des Metéores" by photoglob co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017658140/
+14. "Holy Trinity monastery on its sky-island, (W.S.W.) and cliffs at Meteora, Greece" by underwood & underwood (Library of Congress). Public domain. Source: http://www.loc.gov/item/2003680499/
+15. "Only access to monastery of St. Baarlam - 250 feet by rope - Meteora, Greece" by jarvis, j. f. (john fillis) (Library of Congress). Public domain. Source: http://www.loc.gov/item/2003681470/
+16. "Monastery of Hagia Trias (Holy Trinity), on the marvelous Meteora rocks, Northern Greece" by h.c. white co (Library of Congress). Public domain. Source: http://www.loc.gov/item/2020680870/
+17. "Monastery of St. Barlaam, Meteora, Greece" by keystone view company (Library of Congress). Public domain. Source: http://www.loc.gov/item/2003680477/
+
+Changes: images were cropped, color-graded and animated (zoom/pan).
+Maps: made with Natural Earth data (public domain), naturalearthdata.com.
+Fonts: Oswald and Inter (SIL Open Font License).
+Narration: Kokoro TTS (Apache 2.0).

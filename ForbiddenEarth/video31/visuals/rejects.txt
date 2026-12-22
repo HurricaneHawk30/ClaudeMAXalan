@@ -1,0 +1,7 @@
+met_05 (stereo card, people in the foreground)
+met_08 (stereo card, people in the foreground)
+met_10 (stereo card, people in the foreground)
+met_12 (stereo card, people in the foreground)
+met_07 (stereo card, weaker duplicate of the net)
+met_09 (stereo card, weaker duplicate)
+sig_02 (false-colour height map)

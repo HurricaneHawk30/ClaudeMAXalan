@@ -1,0 +1,1971 @@
+{
+ "duration": 700.1,
+ "audio": "../voice/full.mp3",
+ "shots": [
+  {
+   "src": "src/meteora/met_01.jpg",
+   "t0": 0.0,
+   "t1": 6.66,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0,
+   "xout": 0.3
+  },
+  {
+   "frames": "maps/frames_katskhi",
+   "t0": 6.66,
+   "t1": 9.74,
+   "f0": 70,
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/bell_rock/bel_01.jpg",
+   "t0": 9.74,
+   "t1": 14.46,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "crop": [
+    0.14,
+    0.08,
+    0.88,
+    0.85
+   ]
+  },
+  {
+   "src": "src/tigers_nest/tig_01.jpg",
+   "t0": 14.46,
+   "t1": 18.1,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_hanging_temple",
+   "t0": 18.1,
+   "t1": 27.625,
+   "f0": 104,
+   "xin": 0.3,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_taung_kalat",
+   "num": "#10",
+   "name": "TAUNG KALAT",
+   "sub": "MYANMAR",
+   "t0": 27.625,
+   "t1": 30.75,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_taung_kalat",
+   "t0": 30.75,
+   "t1": 34.25,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_taung_kalat/0088.jpg",
+   "t0": 34.25,
+   "t1": 40.564,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_taung_kalat/0096.jpg",
+   "t0": 40.564,
+   "t1": 46.878,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_taung_kalat/0072.jpg",
+   "t0": 46.878,
+   "t1": 53.19199999999999,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_taung_kalat/0100.jpg",
+   "t0": 53.19199999999999,
+   "t1": 59.50599999999999,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_taung_kalat/0080.jpg",
+   "t0": 59.50599999999999,
+   "t1": 65.82,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_taung_kalat/0092.jpg",
+   "t0": 76.52,
+   "t1": 83.33500000000001,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_taung_kalat/0064.jpg",
+   "t0": 83.33500000000001,
+   "t1": 90.15,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_taung_kalat",
+   "t0": 65.82,
+   "t1": 76.52,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_phuktal",
+   "num": "#9",
+   "name": "PHUKTAL MONASTERY",
+   "sub": "INDIA",
+   "t0": 90.15,
+   "t1": 93.275,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_phuktal",
+   "t0": 93.275,
+   "t1": 96.775,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/phuktal/phu_01.jpg",
+   "t0": 96.775,
+   "t1": 103.53200000000001,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/phuktal/phu_02.jpg",
+   "t0": 103.53200000000001,
+   "t1": 110.289,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_phuktal",
+   "t0": 110.289,
+   "t1": 117.046,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/phuktal/phu_03.jpg",
+   "t0": 117.046,
+   "t1": 123.803,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/phuktal/phu_04.jpg",
+   "t0": 123.803,
+   "t1": 130.56,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_phuktal",
+   "t0": 156.76,
+   "t1": 157.825,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_phuktal",
+   "t0": 130.56,
+   "t1": 156.76,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_mont_saint_michel",
+   "num": "#8",
+   "name": "MONT-SAINT-MICHEL",
+   "sub": "FRANCE",
+   "t0": 157.825,
+   "t1": 160.95,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_mont_saint_michel",
+   "t0": 160.95,
+   "t1": 164.45,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mont_saint_michel/msm_01.jpg",
+   "t0": 164.45,
+   "t1": 172.9925,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mont_saint_michel/msm_01.jpg",
+   "t0": 172.9925,
+   "t1": 181.535,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_mont_saint_michel/0088.jpg",
+   "t0": 181.535,
+   "t1": 187.23,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_mont_saint_michel/0096.jpg",
+   "t0": 187.23,
+   "t1": 192.925,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_mont_saint_michel/0072.jpg",
+   "t0": 192.925,
+   "t1": 198.62,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_mont_saint_michel/0100.jpg",
+   "t0": 217.32,
+   "t1": 222.11,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_mont_saint_michel/0080.jpg",
+   "t0": 222.11,
+   "t1": 226.9,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_mont_saint_michel",
+   "t0": 198.62,
+   "t1": 217.32,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_sigiriya",
+   "num": "#7",
+   "name": "SIGIRIYA",
+   "sub": "SRI LANKA",
+   "t0": 226.9,
+   "t1": 230.025,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_sigiriya",
+   "t0": 230.025,
+   "t1": 233.525,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sigiriya/0088.jpg",
+   "t0": 233.525,
+   "t1": 240.91250000000002,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sigiriya/0096.jpg",
+   "t0": 240.91250000000002,
+   "t1": 248.3,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/sigiriya/sig_01.jpg",
+   "t0": 272.5,
+   "t1": 282.6375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sigiriya/0072.jpg",
+   "t0": 282.6375,
+   "t1": 287.70624999999995,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sigiriya/0100.jpg",
+   "t0": 287.70624999999995,
+   "t1": 292.775,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_sigiriya",
+   "t0": 248.3,
+   "t1": 272.5,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_sumela",
+   "num": "#6",
+   "name": "SUMELA MONASTERY",
+   "sub": "TURKEY",
+   "t0": 292.775,
+   "t1": 295.9,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_sumela",
+   "t0": 295.9,
+   "t1": 299.4,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/sumela/sum_01.jpg",
+   "t0": 299.4,
+   "t1": 305.305,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.0,
+    0.42,
+    1.0,
+    0.95
+   ],
+   "inset": true
+  },
+  {
+   "src": "src/sumela/sum_01.jpg",
+   "t0": 305.305,
+   "t1": 311.21000000000004,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.0,
+    0.42,
+    1.0,
+    0.95
+   ],
+   "inset": true
+  },
+  {
+   "src": "maps/frames_sumela/0088.jpg",
+   "t0": 311.21000000000004,
+   "t1": 317.115,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sumela/0096.jpg",
+   "t0": 317.115,
+   "t1": 323.02000000000004,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/sumela/sum_02.jpg",
+   "t0": 336.72,
+   "t1": 342.92,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/sumela/sum_02.jpg",
+   "t0": 342.92,
+   "t1": 349.12,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_sumela",
+   "t0": 360.32,
+   "t1": 363.325,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_sumela",
+   "t0": 323.02000000000004,
+   "t1": 336.72,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_sumela",
+   "t0": 349.12,
+   "t1": 360.32,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_katskhi",
+   "num": "#5",
+   "name": "KATSKHI PILLAR",
+   "sub": "GEORGIA",
+   "t0": 363.325,
+   "t1": 366.45,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_katskhi",
+   "t0": 366.45,
+   "t1": 369.95,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_katskhi/0088.jpg",
+   "t0": 369.95,
+   "t1": 375.625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_katskhi/0096.jpg",
+   "t0": 375.625,
+   "t1": 381.3,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_katskhi/0072.jpg",
+   "t0": 393.0,
+   "t1": 399.565,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_katskhi/0100.jpg",
+   "t0": 399.565,
+   "t1": 406.13,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_katskhi/0080.jpg",
+   "t0": 406.13,
+   "t1": 412.695,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_katskhi/0092.jpg",
+   "t0": 412.695,
+   "t1": 419.26,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_katskhi",
+   "t0": 429.96,
+   "t1": 430.05,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_katskhi",
+   "t0": 381.3,
+   "t1": 393.0,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_katskhi",
+   "t0": 419.26,
+   "t1": 429.96,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_meteora",
+   "num": "#4",
+   "name": "METEORA",
+   "sub": "GREECE",
+   "t0": 430.05,
+   "t1": 433.175,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_meteora",
+   "t0": 433.175,
+   "t1": 436.675,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/meteora/met_01.jpg",
+   "t0": 436.675,
+   "t1": 440.6325,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/meteora/met_02.jpg",
+   "t0": 440.6325,
+   "t1": 444.59000000000003,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/meteora/met_03.jpg",
+   "t0": 444.59000000000003,
+   "t1": 448.5475,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_meteora",
+   "t0": 448.5475,
+   "t1": 452.505,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/meteora/met_04.jpg",
+   "t0": 452.505,
+   "t1": 456.46250000000003,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.08,
+    0.08,
+    0.48,
+    0.8
+   ],
+   "inset": true
+  },
+  {
+   "src": "src/meteora/met_06.jpg",
+   "t0": 456.46250000000003,
+   "t1": 460.42,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.04,
+    0.06,
+    0.48,
+    0.86
+   ],
+   "inset": true
+  },
+  {
+   "src": "src/meteora/met_11.jpg",
+   "t0": 481.12,
+   "t1": 487.36,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.06,
+    0.07,
+    0.48,
+    0.85
+   ],
+   "inset": true
+  },
+  {
+   "src": "src/meteora/met_13.jpg",
+   "t0": 487.36,
+   "t1": 493.6,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.07,
+    0.06,
+    0.48,
+    0.85
+   ],
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_meteora",
+   "t0": 460.42,
+   "t1": 481.12,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_bell_rock",
+   "num": "#3",
+   "name": "BELL ROCK LIGHTHOUSE",
+   "sub": "SCOTLAND",
+   "t0": 493.6,
+   "t1": 496.725,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_bell_rock",
+   "t0": 496.725,
+   "t1": 500.225,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/bell_rock/bel_01.jpg",
+   "t0": 500.225,
+   "t1": 507.07375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.14,
+    0.08,
+    0.88,
+    0.85
+   ]
+  },
+  {
+   "src": "src/bell_rock/bel_01.jpg",
+   "t0": 507.07375,
+   "t1": 513.9225,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.14,
+    0.08,
+    0.88,
+    0.85
+   ]
+  },
+  {
+   "src": "maps/frames_bell_rock/0088.jpg",
+   "t0": 513.9225,
+   "t1": 520.77125,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_bell_rock/0096.jpg",
+   "t0": 520.77125,
+   "t1": 527.62,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_bell_rock/0072.jpg",
+   "t0": 544.82,
+   "t1": 551.21,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_bell_rock/0100.jpg",
+   "t0": 551.21,
+   "t1": 557.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_bell_rock",
+   "t0": 527.62,
+   "t1": 544.82,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_tigers_nest",
+   "num": "#2",
+   "name": "TIGER'S NEST",
+   "sub": "BHUTAN",
+   "t0": 557.6,
+   "t1": 560.725,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_tigers_nest",
+   "t0": 560.725,
+   "t1": 564.225,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/tigers_nest/tig_01.jpg",
+   "t0": 564.225,
+   "t1": 570.55375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/tigers_nest/tig_01.jpg",
+   "t0": 570.55375,
+   "t1": 576.8824999999999,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/frames_tigers_nest/0088.jpg",
+   "t0": 576.8824999999999,
+   "t1": 583.21125,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_tigers_nest/0096.jpg",
+   "t0": 583.21125,
+   "t1": 589.54,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_tigers_nest/0072.jpg",
+   "t0": 606.74,
+   "t1": 612.6700000000001,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_tigers_nest/0100.jpg",
+   "t0": 612.6700000000001,
+   "t1": 618.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_tigers_nest",
+   "t0": 589.54,
+   "t1": 606.74,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_hanging_temple",
+   "num": "#1",
+   "name": "HANGING TEMPLE",
+   "sub": "CHINA",
+   "t0": 618.6,
+   "t1": 621.725,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_hanging_temple",
+   "t0": 621.725,
+   "t1": 625.225,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hanging_temple/0088.jpg",
+   "t0": 625.225,
+   "t1": 632.3625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hanging_temple/0096.jpg",
+   "t0": 632.3625,
+   "t1": 639.5,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hanging_temple/0072.jpg",
+   "t0": 668.2,
+   "t1": 674.8333333333334,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hanging_temple/0100.jpg",
+   "t0": 674.8333333333334,
+   "t1": 681.4666666666667,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hanging_temple/0080.jpg",
+   "t0": 681.4666666666667,
+   "t1": 688.1,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_hanging_temple",
+   "t0": 639.5,
+   "t1": 668.2,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "src": "src/meteora/met_02.jpg",
+   "t0": 688.1,
+   "t1": 700.1,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.06,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0,
+   "inset": false
+  }
+ ],
+ "overlays": [
+  {
+   "type": "cutaway",
+   "name": "hanging_temple",
+   "t0": 18.200000000000003,
+   "t1": 25.34,
+   "pmin": 0.3,
+   "pmax": 0.8
+  },
+  {
+   "type": "cutaway",
+   "name": "taung_kalat",
+   "t0": 66.02,
+   "t1": 76.52
+  },
+  {
+   "type": "cutaway",
+   "name": "phuktal",
+   "t0": 130.76,
+   "t1": 156.76
+  },
+  {
+   "type": "cutaway",
+   "name": "mont_saint_michel",
+   "t0": 198.82,
+   "t1": 217.32
+  },
+  {
+   "type": "cutaway",
+   "name": "sigiriya",
+   "t0": 248.5,
+   "t1": 272.5
+  },
+  {
+   "type": "cutaway",
+   "name": "sumela",
+   "pmax": 0.66,
+   "t0": 323.22,
+   "t1": 336.72
+  },
+  {
+   "type": "cutaway",
+   "name": "sumela",
+   "pmin": 0.66,
+   "t0": 349.32,
+   "t1": 360.32
+  },
+  {
+   "type": "cutaway",
+   "name": "katskhi",
+   "pmax": 0.28,
+   "t0": 381.5,
+   "t1": 393.0
+  },
+  {
+   "type": "cutaway",
+   "name": "katskhi",
+   "pmin": 0.28,
+   "t0": 419.46,
+   "t1": 429.96
+  },
+  {
+   "type": "cutaway",
+   "name": "meteora",
+   "t0": 460.62,
+   "t1": 481.12
+  },
+  {
+   "type": "cutaway",
+   "name": "bell_rock",
+   "t0": 527.82,
+   "t1": 544.82
+  },
+  {
+   "type": "cutaway",
+   "name": "tigers_nest",
+   "t0": 589.74,
+   "t1": 606.74
+  },
+  {
+   "type": "cutaway",
+   "name": "hanging_temple",
+   "t0": 639.7,
+   "t1": 668.2
+  },
+  {
+   "type": "alti",
+   "value": 40,
+   "zero": "VALLEY",
+   "t0": 6.86,
+   "t1": 9.76,
+   "max": 46
+  },
+  {
+   "type": "alti",
+   "value": 900,
+   "zero": "VALLEY",
+   "t0": 14.66,
+   "t1": 18.06,
+   "max": 1000
+  },
+  {
+   "type": "brand",
+   "t0": 25.44,
+   "t1": 27.325,
+   "fin": 0.6,
+   "fout": 0.4
+  },
+  {
+   "type": "alti",
+   "value": 170,
+   "zero": "PLAIN",
+   "t0": 54.08,
+   "t1": 59.58,
+   "max": 200
+  },
+  {
+   "type": "alti",
+   "value": 777,
+   "zero": "BASE",
+   "t0": 65.42,
+   "t1": 71.42,
+   "fmt": "{:,.0f} STEPS",
+   "max": 860
+  },
+  {
+   "type": "badge",
+   "text": "777 STEPS UP",
+   "t0": 28.025,
+   "t1": 34.15,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#10",
+   "text": "TAUNG KALAT, MYANMAR",
+   "t0": 34.35,
+   "t1": 89.35000000000001
+  },
+  {
+   "type": "alti",
+   "value": 3800,
+   "zero": "SEA LEVEL",
+   "t0": 110.02,
+   "t1": 115.52,
+   "mode": "asl",
+   "fmt": "{:,.0f} M ASL",
+   "max": 4400
+  },
+  {
+   "type": "badge",
+   "text": "BUILT INTO A CAVE",
+   "t0": 90.55000000000001,
+   "t1": 96.67500000000001,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#9",
+   "text": "PHUKTAL MONASTERY, INDIA",
+   "t0": 96.875,
+   "t1": 157.02499999999998
+  },
+  {
+   "type": "alti",
+   "value": 14,
+   "zero": "LOW TIDE",
+   "t0": 171.62,
+   "t1": 177.12,
+   "fmt": "{:.0f} M TIDE",
+   "max": 16
+  },
+  {
+   "type": "alti",
+   "value": 80,
+   "zero": "SAND",
+   "t0": 195.88,
+   "t1": 200.88,
+   "max": 92
+  },
+  {
+   "type": "badge",
+   "text": "ON TOP OF THE TIDE",
+   "t0": 158.225,
+   "t1": 164.35,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#8",
+   "text": "MONT-SAINT-MICHEL, FRANCE",
+   "t0": 164.54999999999998,
+   "t1": 226.1
+  },
+  {
+   "type": "alti",
+   "value": 180,
+   "zero": "PLAIN",
+   "t0": 234.68,
+   "t1": 240.18,
+   "max": 210
+  },
+  {
+   "type": "badge",
+   "text": "A PALACE ON A ROCK",
+   "t0": 227.3,
+   "t1": 233.425,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#7",
+   "text": "SIGIRIYA, SRI LANKA",
+   "t0": 233.625,
+   "t1": 291.97499999999997
+  },
+  {
+   "type": "alti",
+   "value": 300,
+   "zero": "VALLEY",
+   "t0": 302.72,
+   "t1": 308.22,
+   "max": 350
+  },
+  {
+   "type": "badge",
+   "text": "THE CLIFF IS THE WALL",
+   "t0": 293.17499999999995,
+   "t1": 299.29999999999995,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#6",
+   "text": "SUMELA MONASTERY, TURKEY",
+   "t0": 299.5,
+   "t1": 362.525
+  },
+  {
+   "type": "alti",
+   "value": 40,
+   "zero": "VALLEY",
+   "t0": 372.52000000000004,
+   "t1": 378.02000000000004,
+   "max": 46
+  },
+  {
+   "type": "badge",
+   "text": "40 METERS OF ROCK",
+   "t0": 363.72499999999997,
+   "t1": 369.84999999999997,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#5",
+   "text": "KATSKHI PILLAR, GEORGIA",
+   "t0": 370.05,
+   "t1": 429.25
+  },
+  {
+   "type": "alti",
+   "value": 400,
+   "zero": "VALLEY",
+   "t0": 456.54,
+   "t1": 461.54,
+   "max": 460
+  },
+  {
+   "type": "badge",
+   "text": "HAULED UP IN NETS",
+   "t0": 430.45,
+   "t1": 436.575,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#4",
+   "text": "METEORA, GREECE",
+   "t0": 436.77500000000003,
+   "t1": 492.8
+  },
+  {
+   "type": "alti",
+   "value": 35,
+   "zero": "REEF",
+   "t0": 505.02,
+   "t1": 511.02,
+   "mode": "water",
+   "water": 3.7,
+   "max": 40
+  },
+  {
+   "type": "badge",
+   "text": "BUILT BETWEEN TIDES",
+   "t0": 494.0,
+   "t1": 500.125,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#3",
+   "text": "BELL ROCK LIGHTHOUSE, SCOTLAND",
+   "t0": 500.32500000000005,
+   "t1": 556.8000000000001
+  },
+  {
+   "type": "alti",
+   "value": 900,
+   "zero": "VALLEY",
+   "t0": 568.84,
+   "t1": 574.34,
+   "max": 1000
+  },
+  {
+   "type": "badge",
+   "text": "900 METERS UP",
+   "t0": 558.0,
+   "t1": 564.125,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#2",
+   "text": "TIGER'S NEST, BHUTAN",
+   "t0": 564.325,
+   "t1": 617.8000000000001
+  },
+  {
+   "type": "alti",
+   "value": 50,
+   "zero": "RIVER",
+   "t0": 630.96,
+   "t1": 636.46,
+   "fmt": "{:.0f}+ M",
+   "max": 58
+  },
+  {
+   "type": "badge",
+   "text": "HELD BY HIDDEN BEAMS",
+   "t0": 619.0,
+   "t1": 625.125,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#1",
+   "text": "HANGING TEMPLE, CHINA",
+   "t0": 625.325,
+   "t1": 687.3000000000001
+  },
+  {
+   "type": "endcard",
+   "t0": 688.6,
+   "t1": 700.1,
+   "fin": 1.2,
+   "fout": 0.6
+  }
+ ]
+}

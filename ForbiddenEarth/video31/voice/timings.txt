@@ -1,0 +1,16 @@
+Forbidden Earth - video31 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:26.825   26.825s
+01_taung_kalat   00:27.625  01:29.350   61.725s
+02_phuktal       01:30.150  02:37.025   66.875s
+03_mont_saint_michel 02:37.825  03:46.100   68.275s
+04_sigiriya      03:46.900  04:51.975   65.075s
+05_sumela        04:52.775  06:02.525   69.750s
+06_katskhi       06:03.325  07:09.250   65.925s
+07_meteora       07:10.050  08:12.800   62.750s
+08_bell_rock     08:13.600  09:16.800   63.200s
+09_tigers_nest   09:17.600  10:17.800   60.200s
+10_hanging_temple 10:18.600  11:27.300   68.700s
+11_outro         11:28.100  11:40.100   12.000s
+
+TOTAL            11:40.100  (700.100s)
