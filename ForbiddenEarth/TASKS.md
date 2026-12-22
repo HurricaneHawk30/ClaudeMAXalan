@@ -3013,7 +3013,7 @@
 
 **Credits** — `visuals/credits.txt` и `visuals/credits_youtube.txt` (153 знака, без HTML-сущностей, заканчивается «Images were cropped and color graded.»). Главы — `youtube/chapters.txt`. Название из плана: `10 Places Where Animals Outnumber People (One Has 100 Million Crabs)`.
 
-**Место на диске** — до рендера 39 ГБ свободно (после удаления `video31/visuals/work/seg` и кадров карт video31), после — 39 ГБ.
+**Место на диске** — до рендера 39 ГБ свободно (после удаления `video31/visuals/work/seg` и кадров карт video31), после — 38 ГБ.
 
 **fe-media** — коммит `a38e66a`:
 - `video32/video32.mp4.part00–02` (95 МБ, 95 МБ, 85 МБ);
