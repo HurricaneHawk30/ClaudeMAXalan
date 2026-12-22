@@ -1,0 +1,42 @@
+[
+ {
+  "id": "http://www.loc.gov/item/afc1989022_ag_c001/",
+  "title": "Victoria Prader and Camille Pradere, Dayton, Nevada; Gravestones, Dayton, Nevada; Town scenes, Eureka, Nevada",
+  "thumb": "https://tile.loc.gov/image-services/iiif/service:afc:afc1989022:afc1989022_ag_c001:afc1989022_ag_c001_02/full/pct:6.25/0/default.jpg",
+  "big": "https://tile.loc.gov/image-services/iiif/service:afc:afc1989022:afc1989022_ag_c001:afc1989022_ag_c001_02/full/pct:100/0/default.jpg",
+  "author": "graham, andrea",
+  "date": "1989-11-09",
+  "rights": "No known restrictions on use or reproduction.",
+  "query": "Dayton Nevada"
+ },
+ {
+  "id": "http://www.loc.gov/item/afc1989022_ag_b002/",
+  "title": "Warehouse and assay office, Eureka, Nevada; Camille Pradere and Victoria Pradere, Dayton, Nevada; Gravestones, Austin, Nevada",
+  "thumb": "https://tile.loc.gov/image-services/iiif/service:afc:afc1989022:afc1989022_ag_b002:afc1989022_ag_b002_02/full/pct:6.25/0/default.jpg",
+  "big": "https://tile.loc.gov/image-services/iiif/service:afc:afc1989022:afc1989022_ag_b002:afc1989022_ag_b002_02/full/pct:100/0/default.jpg",
+  "author": "graham, andrea",
+  "date": "1989-11-05",
+  "rights": "No known restrictions on use or reproduction.",
+  "query": "Dayton Nevada"
+ },
+ {
+  "id": "http://www.loc.gov/item/nv0043/",
+  "title": "Sutro Tunnel Entrance, Comstock Mines vicinity, Dayton, Lyon County, NV",
+  "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nv/nv0000/nv0043/photos/103818p_150px.jpg",
+  "big": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nv/nv0000/nv0043/photos/103818pv.jpg",
+  "author": "sutro, adolph, bailey, w",
+  "date": "",
+  "rights": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html",
+  "query": "Dayton Nevada"
+ },
+ {
+  "id": "http://www.loc.gov/item/nv0042/",
+  "title": "Bluestone Manufacturing Company, Main Street & Shady Avenue, Dayton, Lyon County, NV",
+  "thumb": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nv/nv0000/nv0042/sheet/00001_150px.jpg",
+  "big": "https://tile.loc.gov/storage-services/service/pnp/habshaer/nv/nv0000/nv0042/sheet/00001v.jpg",
+  "author": "historic american buildings survey, hartwig, robert l",
+  "date": "",
+  "rights": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html",
+  "query": "Dayton Nevada"
+ }
+]

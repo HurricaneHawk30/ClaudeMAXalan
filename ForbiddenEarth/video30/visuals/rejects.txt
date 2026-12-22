@@ -1,0 +1,7 @@
+con_02 (Conch Republic emblem on the buoy)
+hut_03 (Pilbara, not Hutt River)
+hut_04 (wheat harvest in Washington, USA)
+mol_02 (HABS drawing sheet)
+mal_03 (stereo card, too small)
+mal_05 (stereo card with people)
+mal_07 (stereo card: two halves, too small after crop)

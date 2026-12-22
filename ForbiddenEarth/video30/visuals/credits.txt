@@ -1,0 +1,34 @@
+IMAGE CREDITS - Forbidden Earth, episode 30: 10 Countries That Shouldn't Exist
+
+1. "Seven Mile Bridge, Linking Florida Keys, Marathon, Monroe County, FL" by coe, c. s., flagler, henry morrison (Library of Congress). Public domain. Source: http://www.loc.gov/item/fl0293/
+2. "City of Key West at Key West, Fla., The" by detroit publishing co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2016798540/
+3. "Valletta - Malta - Entrance Grand Harbour" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2025713609/
+4. "Air views of Palestine. Jerusalem from the air (The Old City). Jerusalem. Church of the Holy Sepulchre. Showing Church of the Redeemer and the Muristan" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019713032/
+5. "Sutro Tunnel Entrance, Comstock Mines vicinity, Dayton, Lyon County, NV" by sutro, adolph, bailey, w (Library of Congress). Public domain. Source: http://www.loc.gov/item/nv0043/
+6. "[General view from the west, Bordighera, Riviera]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2001699280/
+7. "[General view from the east, Bordighera, Riviera]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2001699281/
+8. "[Via Romana, Bordighera, Riviera]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2001699279/
+9. "[General view, San Remo, Riviera]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2001699347/
+10. "[The harbor, San Remo, Riviera]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2001699348/
+11. "[General view, San Remo, Riviera]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2001699353/
+12. "Vilʹna. Zari︠e︡chnai︠a︡ chastʹ" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680061/
+13. "Vilʹna. Zapadnai︠a︡ chastʹ goroda s r. Vilīeĭ" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680059/
+14. "Vilʹna. Obshchīĭ vid s zapada" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680062/
+15. "g. Vilʹna. Obshchīĭ vid s si︠e︡v.-vost. s zamkovoĭ gory" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680058/
+16. "Vilʹna. Zamkovai︠a︡ gora" by prokudin-gorskiĭ, sergeĭ mikhaĭlovich (Library of Congress). Public domain. Source: http://www.loc.gov/item/2018680065/
+17. "Truman's "Little White House," Key West, Florida" by highsmith, carol m. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2011630387/
+18. "View from hotel, Key West, Fla" by detroit publishing co (Library of Congress). Public domain. Source: http://www.loc.gov/item/2016799042/
+19. "Fishing boats, Key West" by detroit publishing co., homer, winslow (Library of Congress). Public domain. Source: http://www.loc.gov/item/2016816442/
+20. "Sponge fleet in harbor, Key West, Fla." by detroit publishing co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2016799329/
+21. "Custom House and harbor, Key West" by detroit photographic co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2008678265/
+22. "Hutt Lagoon, Australia" by NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA26510
+23. "Western Australia's silhouetted coastline on the coast of the Indian Ocean" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss072e145182
+24. "The sun's glint beams off the Adriatic Sea contrasting with the "boot" of Italy" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss073e0254866
+25. "Boot of Italy taken during Expedition Six" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss006e33736
+26. "Jerusalem (El-Kouds). Interior of the Muristan" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019698312/
+27. "Malta. Strada Reale" by photoglob co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017660207/
+
+Changes: images were cropped, color-graded and animated (zoom/pan).
+Maps: made with Natural Earth data (public domain), naturalearthdata.com.
+Fonts: Oswald and Inter (SIL Open Font License).
+Narration: Kokoro TTS (Apache 2.0).

@@ -1,0 +1,16 @@
+Forbidden Earth - video30 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:24.175   24.175s
+01_molossia      00:24.975  01:27.725   62.750s
+02_seborga       01:28.525  02:32.125   63.600s
+03_uzupis        02:32.925  03:38.725   65.800s
+04_liberland     03:39.525  04:45.225   65.700s
+05_conch_republic 04:46.025  05:50.875   64.850s
+06_hutt_river    05:51.675  06:58.425   66.750s
+07_minerva       06:59.225  08:08.400   69.175s
+08_rose_island   08:09.200  09:19.625   70.425s
+09_sealand       09:20.425  10:34.000   73.575s
+10_order_of_malta 10:34.800  11:45.975   71.175s
+11_outro         11:46.775  11:58.075   11.300s
+
+TOTAL            11:58.075  (718.075s)
