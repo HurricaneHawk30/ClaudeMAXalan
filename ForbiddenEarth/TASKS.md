@@ -2642,3 +2642,183 @@
 **Доставка.** GitHub Release для этой сессии запрещён (HTTP 403) — видео и обложка отправлены файлами в чат.
 
 **Место на диске** — до рендера 45 ГБ свободно (после удаления `video27/visuals/work/seg` и кадров карт video27), после — 44 ГБ.
+
+## 37. Полное видео video29 + обложка — TODO
+
+Видео 29: **10 Places Where Physics Seems Broken**. Выход — вторник, 29 декабря; видео нужно к 28 декабря. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 37–40 по порядку.
+
+Текст: `ForbiddenEarth/video29/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video29/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Death Valley уже был в video04 (жара); здесь только Рейстрек-Плайя и её камни, без кадров жары и общих видов долины.
+- Молнии Кататумбо уже были в video04 — не брать.
+- Без людей крупно; в Сеноте Анхелита — без лиц дайверов.
+- Главный приём — «RULE / REALITY»: плашка-правило перечёркивается, потом белая плашка REALITY и короткая анимированная схема настоящей причины (подробно в `visuals_plan.md`).
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `magnetic_hill` | Magnetic Hill, Canada |
+| `kelso_dunes` | Kelso Dunes, USA |
+| `brocken` | Brocken, Germany |
+| `kinder_downfall` | Kinder Downfall, England |
+| `cenote_angelita` | Cenote Angelita, Mexico |
+| `morning_glory` | Morning Glory, Australia |
+| `eternal_flame` | Eternal Flame Falls, USA |
+| `blood_falls` | Blood Falls, Antarctica |
+| `racetrack_playa` | Racetrack Playa, USA |
+| `boiling_river` | Boiling River, Peru |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них; если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video28/visuals/work/seg` и кадры карт video28. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` со словарями под этот текст (годы и даты → слова: «1780», «1800s», «1911», «1933», «2003», «2007», «2011», «2013», «2023», «2024»), фонемы по списку из `visuals_plan.md` (Moncton, New Brunswick, Mojave, Kelso, Caltech, Brocken, Harz, Walpurgis, Johann Silberschlag, Kinder Scout, Cenote Angelita, Tulum, Yucatán, Burketown, Carpentaria, Cape York, McMurdo, Griffith, Playa, Norris, Andrés Ruzo, Shanay-Timpishka, Pucallpa, Asháninka — проверить на слух), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video29/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video29/render/review_720p.mp4` (до 45 МБ), `video29/render/contact_sheet_full.jpg`;
+- `video29/visuals/credits.txt` и `video29/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video29/youtube/chapters.txt`: `0:00 Intro`, `#10 Magnetic Hill, Canada`, `#9 Kelso Dunes, USA`, `#8 Brocken, Germany`, `#7 Kinder Downfall, England`, `#6 Cenote Angelita, Mexico`, `#5 Morning Glory, Australia`, `#4 Eternal Flame Falls, USA`, `#3 Blood Falls, Antarctica`, `#2 Racetrack Playa, USA`, `#1 Boiling River, Peru`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video29/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–28 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video29/video29.mp4.partNN`, рядом `video29.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 38. Полное видео video30 + обложка — TODO
+
+Видео 30: **10 Countries That Shouldn't Exist**. Выход — четверг, 31 декабря; видео нужно к 30 декабря. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 37–40 по порядку.
+
+Текст: `ForbiddenEarth/video30/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video30/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Строго нейтрально, без политических оценок (особенно Либерленд, Хорватия/Сербия).
+- Без фото реальных основателей и правителей крупно, без флагов-товарных знаков микронаций.
+- Без кадров из фильма Netflix о Розовом острове.
+- Главный приём — «штамп в паспорте»: страница паспорта выезжает на карте, на неё падает янтарный штамп с годом, населением и площадью, внизу серая строка NOT RECOGNISED AS A COUNTRY (тексты штампов — в `visuals_plan.md`).
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `molossia` | Molossia, USA |
+| `seborga` | Seborga, Italy |
+| `uzupis` | Užupis, Lithuania |
+| `liberland` | Liberland, Danube |
+| `conch_republic` | Conch Republic, USA |
+| `hutt_river` | Hutt River, Australia |
+| `minerva` | Minerva Reefs, Pacific |
+| `rose_island` | Rose Island, Italy |
+| `sealand` | Sealand, North Sea |
+| `order_of_malta` | Order of Malta |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них; если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video29/visuals/work/seg` и кадры карт video29. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` со словарями под этот текст (годы и даты → слова: «1099», «1798», «1834», «1960s», «1963», «1967», «1968», «1969», «1970», «1971», «1972», «1977», «1978», «1982», «1983», «1987», «1994», «1997», «1998», «2015», «2019», «2020»), фонемы по списку из `visuals_plan.md` (Molossia, Dayton, Kevin Baugh, valora, Seborga, Liguria, Giorgio Carbone, luigino, Užupis, Vilnius, Paupio, Vít Jedlička, Gornja Siga, Danube, Conch, Dennis Wardlow, Leonard Casley, Hutt, Minerva, Tonga, Fiji, Giorgio Rosa, Rimini, Esperanto, Insulo de la Rozoj, Roughs, Suffolk, Hospitaller, Rhodes, Via Condotti, Aventine — проверить на слух), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video30/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video30/render/review_720p.mp4` (до 45 МБ), `video30/render/contact_sheet_full.jpg`;
+- `video30/visuals/credits.txt` и `video30/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video30/youtube/chapters.txt`: `0:00 Intro`, `#10 Molossia, USA`, `#9 Seborga, Italy`, `#8 Užupis, Lithuania`, `#7 Liberland, Danube`, `#6 Conch Republic, USA`, `#5 Hutt River, Australia`, `#4 Minerva Reefs, Pacific`, `#3 Rose Island, Italy`, `#2 Sealand, North Sea`, `#1 Order of Malta`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video30/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–28 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video30/video30.mp4.partNN`, рядом `video30.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 39. Полное видео video31 + обложка — TODO
+
+Видео 31: **10 Buildings in Places Nobody Should Build**. Выход — суббота, 2 января; видео нужно к 1 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 37–40 по порядку.
+
+Текст: `ForbiddenEarth/video31/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video31/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Монахи и паломники — только общими планами, без лиц.
+- Клифф-Палас уже был в video02 — заменён на Мон-Сен-Мишель.
+- Легенды (тигрица, 386 год Сумелы) — только как легенды, без «доказательств» на экране.
+- Главный приём — «высотомер» + «разрез»: янтарная линейка у края кадра поднимается до высоты здания, затем анимированный разрез, как здание держится (балки в скале, сети, лестницы).
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `taung_kalat` | Taung Kalat, Myanmar |
+| `phuktal` | Phuktal Monastery, India |
+| `mont_saint_michel` | Mont-Saint-Michel, France |
+| `sigiriya` | Sigiriya, Sri Lanka |
+| `sumela` | Sumela Monastery, Turkey |
+| `katskhi` | Katskhi Pillar, Georgia |
+| `meteora` | Meteora, Greece |
+| `bell_rock` | Bell Rock Lighthouse, Scotland |
+| `tigers_nest` | Tiger's Nest, Bhutan |
+| `hanging_temple` | Hanging Temple, China |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них; если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video30/visuals/work/seg` и кадры карт video30. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` со словарями под этот текст (годы и даты → слова: «1200s», «1350s», «1692», «1799», «1807», «1810», «1811», «1920s», «1923», «1944», «1949», «1990s», «1998», «2005», «2009», «2015», «2019»), фонемы по списку из `visuals_plan.md` (Taung Kalat, Popa, Bagan, U Khandi, nats, Phuktal, Zanskar, Ladakh, Jangsem Sherap Zangpo, Mont-Saint-Michel, Normandy, Aubert, Merveille, Sigiriya, Kashyapa, Sumela, Barnabas, Sophronios, Katskhi, Chiatura, Maxime Qavtaradze, Meteora, Kalambaka, Meteoron, Arbroath, Paro Taktsang, Padmasambhava, Shanxi, Hengshan, Taoist, tung oil — проверить на слух), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video31/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video31/render/review_720p.mp4` (до 45 МБ), `video31/render/contact_sheet_full.jpg`;
+- `video31/visuals/credits.txt` и `video31/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video31/youtube/chapters.txt`: `0:00 Intro`, `#10 Taung Kalat, Myanmar`, `#9 Phuktal Monastery, India`, `#8 Mont-Saint-Michel, France`, `#7 Sigiriya, Sri Lanka`, `#6 Sumela Monastery, Turkey`, `#5 Katskhi Pillar, Georgia`, `#4 Meteora, Greece`, `#3 Bell Rock Lighthouse, Scotland`, `#2 Tiger's Nest, Bhutan`, `#1 Hanging Temple, China`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video31/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–28 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video31/video31.mp4.partNN`, рядом `video31.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 40. Полное видео video32 + обложка — TODO
+
+Видео 32: **10 Places Where Animals Outnumber People**. Выход — воскресенье, 3 января; видео нужно к 2 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 37–40 по порядку.
+
+Текст: `ForbiddenEarth/video32/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video32/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Без мёртвых и раненых животных (в т.ч. птенцы альбатросов с пластиком на Мидуэе, гибель лошадей на Сейбле, падёж скота в Монголии).
+- Okunoshima: история завода ядовитого газа — фактами, без жертв на экране.
+- Общие фото животных не подписывать как конкретный остров.
+- Главный приём — табло «ANIMALS vs PEOPLE»: два счётчика растут рядом и сворачиваются в янтарную строку-соотношение вроде `1 PERSON : 60,000 CRABS`.
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `big_major_cay` | Big Major Cay, Bahamas |
+| `aoshima` | Aoshima, Japan |
+| `okunoshima` | Okunoshima, Japan |
+| `sable_island` | Sable Island, Canada |
+| `mongolia` | Mongolia |
+| `congress_bridge` | Congress Avenue Bridge, USA |
+| `st_paul` | Saint Paul Island, Alaska |
+| `south_georgia` | South Georgia, South Atlantic |
+| `midway` | Midway Atoll, USA |
+| `christmas_island` | Christmas Island, Australia |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них; если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video31/visuals/work/seg` и кадры карт video31. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` со словарями под этот текст (годы и даты → слова: «1700s», «1929», «1942», «1945», «1950s», «1956», «1960s», «1971», «1980», «1984», «1986», «1988», «2010s», «2016», «2018», «2024», «2025», «2026»), фонемы по списку из `visuals_plan.md` (Exuma, Big Major Cay, Staniel Cay, Aoshima, Shikoku, Okunoshima, Sable, Halifax, Acadian, Nova Scotia, Mongolia, gers, Naadam, Merlin Tuttle, Unangan, Aleut, Aleutian, Bering, Saint Andrews, macaroni, pipit, Midway, Laysan, Indonesia, Malaysia — проверить на слух), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video32/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video32/render/review_720p.mp4` (до 45 МБ), `video32/render/contact_sheet_full.jpg`;
+- `video32/visuals/credits.txt` и `video32/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video32/youtube/chapters.txt`: `0:00 Intro`, `#10 Big Major Cay, Bahamas`, `#9 Aoshima, Japan`, `#8 Okunoshima, Japan`, `#7 Sable Island, Canada`, `#6 Mongolia`, `#5 Congress Avenue Bridge, USA`, `#4 Saint Paul Island, Alaska`, `#3 South Georgia, South Atlantic`, `#2 Midway Atoll, USA`, `#1 Christmas Island, Australia`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video32/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–28 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video32/video32.mp4.partNN`, рядом `video32.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
