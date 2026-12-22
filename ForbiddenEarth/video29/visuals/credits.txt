@@ -1,0 +1,29 @@
+IMAGE CREDITS - Forbidden Earth, episode 29: 10 Places Where Physics Seems Broken
+
+1. "Mysterious Roving Rocks of Racetrack Playa" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e002004
+2. "Dry Valleys, Antarctica" by NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA12461
+3. "iss070e025882" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss070e025882
+4. "Mysterious Roving Rocks of Racetrack Playa" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e002005
+5. "The Ucayali River in the lowland Amazon rainforest of central Peru" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss074e0492148
+6. "Kelso Dunes, also known as the Kelso Dune Field, the largest field of eolian sand deposits in the Mojave Desert, California" by highsmith, carol m. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2013630951/
+7. "Brockenbahn im Tumkuhlental" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2025709224/
+8. "[Brockenbahn, Hartz, Germany]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2002713778/
+9. "[Schierke, Hartz, Germany]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2002713836/
+10. "Norddeutscher Lloyd Bremen. Thale am Harz. Eingang in das Bodetal" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2025709336/
+11. "Shaded Relief with Height as Color and Landsat, Yucatan Peninsula, Mexico" by NASA/JPL. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA03381
+12. "iss067e311283" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss067e311283
+13. "iss070e025826" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss070e025826
+14. "Earth Observations taken by EHDC2" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss063e050071
+15. "View of portion of Queensland, Australia from Skylab space station" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/sl4-136-3501
+16. "Buffalo, Toronto and Niagara Falls at night as seen from STS-60" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/sts060-06-037
+17. "Portion of the Great Lakes area as seen from Skylab" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/sl4-139-3989
+18. "Mysterious Roving Rocks of Racetrack Playa" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e002043
+19. "Mysterious Roving Rocks of Racetrack Playa" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e002024
+20. "Mysterious Roving Rocks of Racetrack Playa" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e002023
+21. "Mysterious Roving Rocks of Racetrack Playa" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e002042
+22. "Mysterious Roving Rocks of Racetrack Playa" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e002038
+
+Changes: images were cropped, color-graded and animated (zoom/pan).
+Maps: made with Natural Earth data (public domain), naturalearthdata.com.
+Fonts: Oswald and Inter (SIL Open Font License).
+Narration: Kokoro TTS (Apache 2.0).

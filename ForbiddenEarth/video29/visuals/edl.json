@@ -1,0 +1,2031 @@
+{
+ "duration": 682.875,
+ "audio": "../voice/full.mp3",
+ "shots": [
+  {
+   "src": "src/racetrack_playa/rac_01.jpg",
+   "t0": 0.0,
+   "t1": 7.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0,
+   "xout": 0.3,
+   "inset": true
+  },
+  {
+   "src": "src/blood_falls/blo_01.jpg",
+   "t0": 7.6,
+   "t1": 11.54,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "inset": true
+  },
+  {
+   "src": "src/morning_glory/mor_02.jpg",
+   "t0": 11.54,
+   "t1": 17.42,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/racetrack_playa/rac_02.jpg",
+   "t0": 17.42,
+   "t1": 22.56,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/boiling_river/boi_01.jpg",
+   "t0": 22.56,
+   "t1": 29.075,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_magnetic_hill",
+   "num": "#10",
+   "name": "MAGNETIC HILL",
+   "sub": "CANADA",
+   "t0": 29.075,
+   "t1": 32.2,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_magnetic_hill",
+   "t0": 32.2,
+   "t1": 35.7,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_magnetic_hill",
+   "t0": 35.7,
+   "t1": 40.6,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_magnetic_hill/0088.jpg",
+   "t0": 47.6,
+   "t1": 52.63333333333333,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_magnetic_hill/0096.jpg",
+   "t0": 52.63333333333333,
+   "t1": 57.666666666666664,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_magnetic_hill/0072.jpg",
+   "t0": 57.666666666666664,
+   "t1": 62.699999999999996,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_magnetic_hill/0100.jpg",
+   "t0": 73.4,
+   "t1": 78.675,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_magnetic_hill/0080.jpg",
+   "t0": 78.675,
+   "t1": 83.95,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_magnetic_hill/0092.jpg",
+   "t0": 83.95,
+   "t1": 89.225,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_magnetic_hill",
+   "t0": 62.699999999999996,
+   "t1": 73.4,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_magnetic_hill",
+   "t0": 40.6,
+   "t1": 47.6,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_kelso_dunes",
+   "num": "#9",
+   "name": "KELSO DUNES",
+   "sub": "USA",
+   "t0": 89.225,
+   "t1": 92.35,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_kelso_dunes",
+   "t0": 92.35,
+   "t1": 95.85,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/kelso_dunes/kel_01.jpg",
+   "t0": 95.85,
+   "t1": 103.63749999999999,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/kelso_dunes/kel_01.jpg",
+   "t0": 103.63749999999999,
+   "t1": 111.425,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kelso_dunes/0088.jpg",
+   "t0": 111.425,
+   "t1": 116.61666666666666,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kelso_dunes/0096.jpg",
+   "t0": 116.61666666666666,
+   "t1": 121.80833333333334,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kelso_dunes/0072.jpg",
+   "t0": 121.80833333333334,
+   "t1": 127.0,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kelso_dunes/0100.jpg",
+   "t0": 137.2,
+   "t1": 144.375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kelso_dunes/0080.jpg",
+   "t0": 144.375,
+   "t1": 151.55,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_kelso_dunes",
+   "t0": 127.0,
+   "t1": 137.2,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_brocken",
+   "num": "#8",
+   "name": "BROCKEN",
+   "sub": "GERMANY",
+   "t0": 151.55,
+   "t1": 154.675,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_brocken",
+   "t0": 154.675,
+   "t1": 158.175,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/brocken/bro_01.jpg",
+   "t0": 158.175,
+   "t1": 166.08125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/brocken/bro_02.jpg",
+   "t0": 166.08125,
+   "t1": 173.9875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_brocken",
+   "t0": 173.9875,
+   "t1": 181.89375,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/brocken/bro_03.jpg",
+   "t0": 181.89375,
+   "t1": 189.8,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/brocken/bro_04.jpg",
+   "t0": 202.0,
+   "t1": 210.25,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/brocken/bro_04.jpg",
+   "t0": 210.25,
+   "t1": 218.5,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_brocken",
+   "t0": 189.8,
+   "t1": 202.0,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_kinder_downfall",
+   "num": "#7",
+   "name": "KINDER DOWNFALL",
+   "sub": "ENGLAND",
+   "t0": 218.5,
+   "t1": 221.625,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_kinder_downfall",
+   "t0": 221.625,
+   "t1": 225.125,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kinder_downfall/0088.jpg",
+   "t0": 225.125,
+   "t1": 231.38,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kinder_downfall/0096.jpg",
+   "t0": 231.38,
+   "t1": 237.63500000000002,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kinder_downfall/0072.jpg",
+   "t0": 237.63500000000002,
+   "t1": 243.89000000000001,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kinder_downfall/0100.jpg",
+   "t0": 243.89000000000001,
+   "t1": 250.14500000000004,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kinder_downfall/0080.jpg",
+   "t0": 250.14500000000004,
+   "t1": 256.40000000000003,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kinder_downfall/0092.jpg",
+   "t0": 266.6,
+   "t1": 272.07500000000005,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_kinder_downfall/0064.jpg",
+   "t0": 272.07500000000005,
+   "t1": 277.55,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_kinder_downfall",
+   "t0": 256.40000000000003,
+   "t1": 266.6,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_cenote_angelita",
+   "num": "#6",
+   "name": "CENOTE ANGELITA",
+   "sub": "MEXICO",
+   "t0": 277.55,
+   "t1": 280.675,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_cenote_angelita",
+   "t0": 280.675,
+   "t1": 284.175,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/cenote_angelita/cen_01.jpg",
+   "t0": 284.175,
+   "t1": 290.00625,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.49
+   ]
+  },
+  {
+   "src": "src/cenote_angelita/cen_01.jpg",
+   "t0": 290.00625,
+   "t1": 295.8375,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.49
+   ]
+  },
+  {
+   "src": "maps/frames_cenote_angelita/0088.jpg",
+   "t0": 295.8375,
+   "t1": 301.66875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_cenote_angelita/0096.jpg",
+   "t0": 301.66875,
+   "t1": 307.5,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_cenote_angelita/0072.jpg",
+   "t0": 318.7,
+   "t1": 325.68333333333334,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_cenote_angelita/0100.jpg",
+   "t0": 325.68333333333334,
+   "t1": 332.66666666666663,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_cenote_angelita/0080.jpg",
+   "t0": 332.66666666666663,
+   "t1": 339.65,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_cenote_angelita",
+   "t0": 307.5,
+   "t1": 318.7,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_morning_glory",
+   "num": "#5",
+   "name": "MORNING GLORY",
+   "sub": "AUSTRALIA",
+   "t0": 339.65,
+   "t1": 342.775,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_morning_glory",
+   "t0": 342.775,
+   "t1": 346.275,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/morning_glory/mor_01.jpg",
+   "t0": 346.275,
+   "t1": 354.23125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/morning_glory/mor_03.jpg",
+   "t0": 354.23125,
+   "t1": 362.1875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_morning_glory",
+   "t0": 362.1875,
+   "t1": 370.14375,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/morning_glory/mor_04.jpg",
+   "t0": 370.14375,
+   "t1": 378.1,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/morning_glory/mor_05.jpg",
+   "t0": 390.8,
+   "t1": 396.9875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/morning_glory/mor_05.jpg",
+   "t0": 396.9875,
+   "t1": 403.175,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_morning_glory",
+   "t0": 378.1,
+   "t1": 390.8,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_eternal_flame",
+   "num": "#4",
+   "name": "ETERNAL FLAME FALLS",
+   "sub": "USA",
+   "t0": 403.175,
+   "t1": 406.3,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_eternal_flame",
+   "t0": 406.3,
+   "t1": 409.8,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/eternal_flame/ete_01.jpg",
+   "t0": 409.8,
+   "t1": 416.4,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/eternal_flame/ete_01.jpg",
+   "t0": 416.4,
+   "t1": 423.0,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_eternal_flame/0088.jpg",
+   "t0": 423.0,
+   "t1": 429.6,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_eternal_flame/0096.jpg",
+   "t0": 429.6,
+   "t1": 436.2,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/eternal_flame/ete_02.jpg",
+   "t0": 449.4,
+   "t1": 457.4,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/eternal_flame/ete_02.jpg",
+   "t0": 457.4,
+   "t1": 465.4,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_eternal_flame",
+   "t0": 436.2,
+   "t1": 449.4,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_blood_falls",
+   "num": "#3",
+   "name": "BLOOD FALLS",
+   "sub": "ANTARCTICA",
+   "t0": 465.4,
+   "t1": 468.525,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_blood_falls",
+   "t0": 468.525,
+   "t1": 472.025,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_blood_falls/0088.jpg",
+   "t0": 472.025,
+   "t1": 478.21875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_blood_falls/0096.jpg",
+   "t0": 478.21875,
+   "t1": 484.4125,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_blood_falls/0072.jpg",
+   "t0": 484.4125,
+   "t1": 490.60625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_blood_falls/0100.jpg",
+   "t0": 490.60625,
+   "t1": 496.8,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_blood_falls/0080.jpg",
+   "t0": 510.0,
+   "t1": 515.2416666666667,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_blood_falls/0092.jpg",
+   "t0": 515.2416666666667,
+   "t1": 520.4833333333333,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_blood_falls/0064.jpg",
+   "t0": 520.4833333333333,
+   "t1": 525.725,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_blood_falls",
+   "t0": 496.8,
+   "t1": 510.0,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_racetrack_playa",
+   "num": "#2",
+   "name": "RACETRACK PLAYA",
+   "sub": "USA",
+   "t0": 525.725,
+   "t1": 528.85,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_racetrack_playa",
+   "t0": 528.85,
+   "t1": 532.35,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/racetrack_playa/rac_03.jpg",
+   "t0": 532.35,
+   "t1": 540.96,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/racetrack_playa/rac_04.jpg",
+   "t0": 540.96,
+   "t1": 549.57,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_racetrack_playa/0088.jpg",
+   "t0": 549.57,
+   "t1": 553.875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_racetrack_playa/0096.jpg",
+   "t0": 553.875,
+   "t1": 558.18,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/racetrack_playa/rac_05.jpg",
+   "t0": 558.18,
+   "t1": 566.79,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/racetrack_playa/rac_06.jpg",
+   "t0": 566.79,
+   "t1": 575.4,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/racetrack_playa/rac_07.jpg",
+   "t0": 587.6,
+   "t1": 594.5,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_racetrack_playa",
+   "t0": 575.4,
+   "t1": 587.6,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_boiling_river",
+   "num": "#1",
+   "name": "BOILING RIVER",
+   "sub": "PERU",
+   "t0": 594.5,
+   "t1": 597.625,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_boiling_river",
+   "t0": 597.625,
+   "t1": 601.125,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0088.jpg",
+   "t0": 601.125,
+   "t1": 607.2041666666667,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0096.jpg",
+   "t0": 607.2041666666667,
+   "t1": 613.2833333333333,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0072.jpg",
+   "t0": 613.2833333333333,
+   "t1": 619.3625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0100.jpg",
+   "t0": 619.3625,
+   "t1": 625.4416666666666,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0080.jpg",
+   "t0": 625.4416666666666,
+   "t1": 631.5208333333333,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0092.jpg",
+   "t0": 631.5208333333333,
+   "t1": 637.5999999999999,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0064.jpg",
+   "t0": 649.8,
+   "t1": 656.725,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0084.jpg",
+   "t0": 656.725,
+   "t1": 663.65,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_boiling_river/0102.jpg",
+   "t0": 663.65,
+   "t1": 670.575,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_boiling_river",
+   "t0": 637.5999999999999,
+   "t1": 649.8,
+   "f0": 104,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "src": "src/racetrack_playa/rac_01.jpg",
+   "t0": 670.575,
+   "t1": 682.875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.06,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0,
+   "inset": false
+  }
+ ],
+ "overlays": [
+  {
+   "type": "scheme",
+   "name": "magnetic_hill",
+   "t0": 62.9,
+   "t1": 73.4
+  },
+  {
+   "type": "scheme",
+   "name": "magnetic_hill",
+   "pmax": 0.42,
+   "t0": 40.800000000000004,
+   "t1": 47.6
+  },
+  {
+   "type": "scheme",
+   "name": "kelso",
+   "t0": 127.2,
+   "t1": 137.2
+  },
+  {
+   "type": "scheme",
+   "name": "brocken",
+   "t0": 190.0,
+   "t1": 202.0
+  },
+  {
+   "type": "scheme",
+   "name": "kinder",
+   "t0": 256.6,
+   "t1": 266.6
+  },
+  {
+   "type": "scheme",
+   "name": "cenote",
+   "t0": 307.7,
+   "t1": 318.7
+  },
+  {
+   "type": "scheme",
+   "name": "morning_glory",
+   "t0": 378.3,
+   "t1": 390.8
+  },
+  {
+   "type": "scheme",
+   "name": "eternal_flame",
+   "t0": 436.4,
+   "t1": 449.4
+  },
+  {
+   "type": "scheme",
+   "name": "blood_falls",
+   "t0": 497.0,
+   "t1": 510.0
+  },
+  {
+   "type": "scheme",
+   "name": "racetrack",
+   "t0": 575.6,
+   "t1": 587.6
+  },
+  {
+   "type": "scheme",
+   "name": "boiling_river",
+   "t0": 637.8,
+   "t1": 649.8
+  },
+  {
+   "type": "strike",
+   "text": "WATER FLOWS DOWN",
+   "t0": 2.2,
+   "t1": 3.75,
+   "strike": 0.55,
+   "corner": false,
+   "fin": 0.2,
+   "fout": 0.25
+  },
+  {
+   "type": "strike",
+   "text": "FIRE AND WATER DON'T MIX",
+   "t0": 3.75,
+   "t1": 5.8,
+   "strike": 0.55,
+   "corner": false,
+   "fin": 0.2,
+   "fout": 0.25
+  },
+  {
+   "type": "strike",
+   "text": "ROCKS STAY PUT",
+   "t0": 5.8,
+   "t1": 7.7,
+   "strike": 0.55,
+   "corner": false,
+   "fin": 0.2,
+   "fout": 0.25
+  },
+  {
+   "type": "brand",
+   "t0": 23.4,
+   "t1": 28.0,
+   "fin": 0.9,
+   "fout": 0.5
+  },
+  {
+   "type": "strike",
+   "text": "GRAVITY PULLS DOWN",
+   "t0": 35.825,
+   "t1": 62.75,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "HIDDEN HORIZON",
+   "t0": 62.9,
+   "t1": 66.3,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#10",
+   "text": "MAGNETIC HILL, CANADA",
+   "t0": 35.800000000000004,
+   "t1": 88.425
+  },
+  {
+   "type": "strike",
+   "text": "SAND IS SILENT",
+   "t0": 95.975,
+   "t1": 127.05,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "GRAINS IN SYNC",
+   "t0": 127.2,
+   "t1": 130.6,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#9",
+   "text": "KELSO DUNES, USA",
+   "t0": 95.94999999999999,
+   "t1": 150.75
+  },
+  {
+   "type": "strike",
+   "text": "SHADOWS STAY SMALL",
+   "t0": 158.3,
+   "t1": 189.85,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "YOUR OWN SHADOW",
+   "t0": 190.0,
+   "t1": 193.4,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#8",
+   "text": "BROCKEN, GERMANY",
+   "t0": 158.275,
+   "t1": 217.7
+  },
+  {
+   "type": "strike",
+   "text": "WATER FLOWS DOWN",
+   "t0": 225.25,
+   "t1": 256.45000000000005,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "WIND BEATS GRAVITY",
+   "t0": 256.6,
+   "t1": 260.0,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#7",
+   "text": "KINDER DOWNFALL, ENGLAND",
+   "t0": 225.225,
+   "t1": 276.75
+  },
+  {
+   "type": "strike",
+   "text": "NO RIVERS UNDERWATER",
+   "t0": 284.3,
+   "t1": 307.55,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "TWO WATERS MEET",
+   "t0": 307.7,
+   "t1": 311.09999999999997,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#6",
+   "text": "CENOTE ANGELITA, MEXICO",
+   "t0": 284.27500000000003,
+   "t1": 338.84999999999997
+  },
+  {
+   "type": "strike",
+   "text": "CLOUDS DRIFT",
+   "t0": 346.4,
+   "t1": 378.15000000000003,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "A WAVE IN THE AIR",
+   "t0": 378.3,
+   "t1": 381.7,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#5",
+   "text": "MORNING GLORY, AUSTRALIA",
+   "t0": 346.375,
+   "t1": 402.375
+  },
+  {
+   "type": "strike",
+   "text": "FIRE AND WATER DON'T MIX",
+   "t0": 409.925,
+   "t1": 436.25,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "GAS FROM SHALE",
+   "t0": 436.4,
+   "t1": 439.79999999999995,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#4",
+   "text": "ETERNAL FLAME FALLS, USA",
+   "t0": 409.90000000000003,
+   "t1": 464.59999999999997
+  },
+  {
+   "type": "strike",
+   "text": "WATER FREEZES AT ZERO",
+   "t0": 472.15,
+   "t1": 496.85,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "ANCIENT SALT BRINE",
+   "t0": 497.0,
+   "t1": 500.4,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#3",
+   "text": "BLOOD FALLS, ANTARCTICA",
+   "t0": 472.125,
+   "t1": 524.9250000000001
+  },
+  {
+   "type": "strike",
+   "text": "ROCKS DON'T WALK",
+   "t0": 532.475,
+   "t1": 575.45,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "THIN ICE + WIND",
+   "t0": 575.6,
+   "t1": 579.0,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#2",
+   "text": "RACETRACK PLAYA, USA",
+   "t0": 532.45,
+   "t1": 593.7
+  },
+  {
+   "type": "strike",
+   "text": "RIVERS NEED VOLCANOES",
+   "t0": 601.25,
+   "t1": 637.65,
+   "fin": 0.3,
+   "fout": 0.4
+  },
+  {
+   "type": "reality",
+   "text": "RAIN HEATED BY EARTH",
+   "t0": 637.8,
+   "t1": 641.1999999999999,
+   "fin": 0.35,
+   "fout": 0.4
+  },
+  {
+   "type": "lower",
+   "num": "#1",
+   "text": "BOILING RIVER, PERU",
+   "t0": 601.225,
+   "t1": 669.7750000000001
+  },
+  {
+   "type": "endcard",
+   "t0": 671.075,
+   "t1": 682.875,
+   "fin": 1.2,
+   "fout": 0.6
+  }
+ ]
+}

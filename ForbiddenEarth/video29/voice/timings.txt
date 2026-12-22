@@ -1,0 +1,16 @@
+Forbidden Earth - video29 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:28.275   28.275s
+01_magnetic_hill 00:29.075  01:28.425   59.350s
+02_kelso_dunes   01:29.225  02:30.750   61.525s
+03_brocken       02:31.550  03:37.700   66.150s
+04_kinder_downfall 03:38.500  04:36.750   58.250s
+05_cenote_angelita 04:37.550  05:38.850   61.300s
+06_morning_glory 05:39.650  06:42.375   62.725s
+07_eternal_flame 06:43.175  07:44.600   61.425s
+08_blood_falls   07:45.400  08:44.925   59.525s
+09_racetrack_playa 08:45.725  09:53.700   67.975s
+10_boiling_river 09:54.500  11:09.775   75.275s
+11_outro         11:10.575  11:22.875   12.300s
+
+TOTAL            11:22.875  (682.875s)

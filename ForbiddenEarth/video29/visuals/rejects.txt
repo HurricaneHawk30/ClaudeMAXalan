@@ -1,0 +1,7 @@
+cen_02 false colour
+kel_02 false colour
+mag_01 false colour
+rac_08 people on the playa
+boi_02 Yellowstone, not the Boiling River
+ete_03 Kilauea, not Eternal Flame Falls
+mor_06 Africa, not the Morning Glory
