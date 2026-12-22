@@ -2911,7 +2911,7 @@
 
 **Credits** — `visuals/credits.txt`, `visuals/credits_youtube.txt` (144 знака, без HTML-сущностей, заканчивается «Images were cropped and color graded.»). Главы — `youtube/chapters.txt`. Название из плана: `10 Buildings in Places Nobody Should Build (One Hangs on Beams Hidden in the Rock)`.
 
-**Место на диске** — до рендера 40 ГБ свободно (после удаления `video30/visuals/work/seg` и кадров карт video30), после — 40 ГБ.
+**Место на диске** — до рендера 40 ГБ свободно (после удаления `video30/visuals/work/seg` и кадров карт video30), после — 39 ГБ.
 
 **fe-media** — коммит `528f6e7`:
 - `video31/video31.mp4.part00–02` (95 МБ, 95 МБ, 81 МБ);

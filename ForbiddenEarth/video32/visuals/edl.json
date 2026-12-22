@@ -1,0 +1,2351 @@
+{
+ "duration": 712.45,
+ "audio": "../voice/full.mp3",
+ "shots": [
+  {
+   "src": "src/south_georgia/sgi_01.jpg",
+   "t0": 0.0,
+   "t1": 5.26,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0,
+   "xout": 0.3
+  },
+  {
+   "src": "src/midway/mid_01.jpg",
+   "t0": 5.26,
+   "t1": 15.26,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.12,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/congress_bridge/con_01.jpg",
+   "t0": 15.26,
+   "t1": 20.28,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "frames": "maps/frames_christmas_island",
+   "t0": 20.28,
+   "t1": 27.775,
+   "f0": 50,
+   "xin": 0.3,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_big_major_cay",
+   "num": "#10",
+   "name": "BIG MAJOR CAY",
+   "sub": "THE BAHAMAS",
+   "t0": 27.775,
+   "t1": 30.9,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_big_major_cay",
+   "t0": 30.9,
+   "t1": 34.4,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/big_major_cay/big_01.jpg",
+   "t0": 34.4,
+   "t1": 42.60416666666667,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/big_major_cay/big_01.jpg",
+   "t0": 42.60416666666667,
+   "t1": 50.80833333333334,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_big_major_cay/0088.jpg",
+   "t0": 50.80833333333334,
+   "t1": 56.27777777777778,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_big_major_cay/0096.jpg",
+   "t0": 56.27777777777778,
+   "t1": 61.74722222222223,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_big_major_cay/0072.jpg",
+   "t0": 61.74722222222223,
+   "t1": 67.21666666666667,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/big_major_cay/big_02.jpg",
+   "t0": 67.21666666666667,
+   "t1": 75.42083333333333,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/big_major_cay/big_02.jpg",
+   "t0": 75.42083333333333,
+   "t1": 83.625,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_aoshima",
+   "num": "#9",
+   "name": "AOSHIMA",
+   "sub": "JAPAN",
+   "t0": 83.625,
+   "t1": 86.75,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_aoshima",
+   "t0": 86.75,
+   "t1": 90.25,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/aoshima/aos_01.jpg",
+   "t0": 90.25,
+   "t1": 97.128125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.06,
+    0.5,
+    0.86
+   ],
+   "inset": true
+  },
+  {
+   "src": "src/aoshima/aos_01.jpg",
+   "t0": 97.128125,
+   "t1": 104.00625,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.06,
+    0.5,
+    0.86
+   ],
+   "inset": true
+  },
+  {
+   "src": "src/aoshima/aos_02.jpg",
+   "t0": 104.00625,
+   "t1": 110.884375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/aoshima/aos_02.jpg",
+   "t0": 110.884375,
+   "t1": 117.7625,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/frames_aoshima/0088.jpg",
+   "t0": 117.7625,
+   "t1": 124.640625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_aoshima/0096.jpg",
+   "t0": 124.640625,
+   "t1": 131.51875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/aoshima/aos_04.jpg",
+   "t0": 131.51875,
+   "t1": 138.39687500000002,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/aoshima/aos_04.jpg",
+   "t0": 138.39687500000002,
+   "t1": 145.275,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_okunoshima",
+   "num": "#8",
+   "name": "OKUNOSHIMA",
+   "sub": "JAPAN",
+   "t0": 145.275,
+   "t1": 148.4,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_okunoshima",
+   "t0": 148.4,
+   "t1": 151.9,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0088.jpg",
+   "t0": 151.9,
+   "t1": 158.1225,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0096.jpg",
+   "t0": 158.1225,
+   "t1": 164.345,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0072.jpg",
+   "t0": 164.345,
+   "t1": 170.5675,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0100.jpg",
+   "t0": 170.5675,
+   "t1": 176.79,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0080.jpg",
+   "t0": 176.79,
+   "t1": 183.01250000000002,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0092.jpg",
+   "t0": 183.01250000000002,
+   "t1": 189.235,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0064.jpg",
+   "t0": 189.235,
+   "t1": 195.45749999999998,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0084.jpg",
+   "t0": 195.45749999999998,
+   "t1": 201.68,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0102.jpg",
+   "t0": 201.68,
+   "t1": 207.9025,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_okunoshima/0076.jpg",
+   "t0": 207.9025,
+   "t1": 214.125,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_sable_island",
+   "num": "#7",
+   "name": "SABLE ISLAND",
+   "sub": "CANADA",
+   "t0": 214.125,
+   "t1": 217.25,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_sable_island",
+   "t0": 217.25,
+   "t1": 220.75,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0088.jpg",
+   "t0": 220.75,
+   "t1": 226.8925,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0096.jpg",
+   "t0": 226.8925,
+   "t1": 233.035,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0072.jpg",
+   "t0": 233.035,
+   "t1": 239.1775,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0100.jpg",
+   "t0": 239.1775,
+   "t1": 245.32,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0080.jpg",
+   "t0": 245.32,
+   "t1": 251.4625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0092.jpg",
+   "t0": 251.4625,
+   "t1": 257.605,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0064.jpg",
+   "t0": 257.605,
+   "t1": 263.7475,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0084.jpg",
+   "t0": 263.7475,
+   "t1": 269.89,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0102.jpg",
+   "t0": 269.89,
+   "t1": 276.0325,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_sable_island/0076.jpg",
+   "t0": 276.0325,
+   "t1": 282.175,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_mongolia",
+   "num": "#6",
+   "name": "MONGOLIA",
+   "sub": "",
+   "t0": 282.175,
+   "t1": 285.3,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_mongolia",
+   "t0": 285.3,
+   "t1": 288.8,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mongolia/mon_01.jpg",
+   "t0": 288.8,
+   "t1": 294.4975,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mongolia/mon_01.jpg",
+   "t0": 294.4975,
+   "t1": 300.195,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mongolia/mon_02.jpg",
+   "t0": 300.195,
+   "t1": 305.8925,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/mongolia/mon_02.jpg",
+   "t0": 305.8925,
+   "t1": 311.59,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/frames_mongolia/0088.jpg",
+   "t0": 311.59,
+   "t1": 317.2875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_mongolia/0096.jpg",
+   "t0": 317.2875,
+   "t1": 322.985,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mongolia/mon_03.jpg",
+   "t0": 322.985,
+   "t1": 328.6825,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mongolia/mon_03.jpg",
+   "t0": 328.6825,
+   "t1": 334.38,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mongolia/mon_04.jpg",
+   "t0": 334.38,
+   "t1": 340.0775,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/mongolia/mon_04.jpg",
+   "t0": 340.0775,
+   "t1": 345.775,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_congress_bridge",
+   "num": "#5",
+   "name": "CONGRESS AVENUE BRIDGE",
+   "sub": "AUSTIN, USA",
+   "t0": 345.775,
+   "t1": 348.9,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_congress_bridge",
+   "t0": 348.9,
+   "t1": 352.4,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/congress_bridge/con_01.jpg",
+   "t0": 352.4,
+   "t1": 360.28437499999995,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/congress_bridge/con_01.jpg",
+   "t0": 360.28437499999995,
+   "t1": 368.16875,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_congress_bridge",
+   "t0": 368.16875,
+   "t1": 376.053125,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/congress_bridge/con_01.jpg",
+   "t0": 376.053125,
+   "t1": 383.9375,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_congress_bridge/0088.jpg",
+   "t0": 383.9375,
+   "t1": 390.245,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_congress_bridge/0096.jpg",
+   "t0": 390.245,
+   "t1": 396.5525,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_congress_bridge/0072.jpg",
+   "t0": 396.5525,
+   "t1": 402.86,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_congress_bridge/0100.jpg",
+   "t0": 402.86,
+   "t1": 409.1675,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_congress_bridge/0080.jpg",
+   "t0": 409.1675,
+   "t1": 415.475,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_st_paul",
+   "num": "#4",
+   "name": "SAINT PAUL ISLAND",
+   "sub": "ALASKA",
+   "t0": 415.475,
+   "t1": 418.6,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_st_paul",
+   "t0": 418.6,
+   "t1": 422.1,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/st_paul/stp_01.jpg",
+   "t0": 422.1,
+   "t1": 429.734375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/st_paul/stp_01.jpg",
+   "t0": 429.734375,
+   "t1": 437.36875000000003,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/st_paul/stp_02.jpg",
+   "t0": 437.36875000000003,
+   "t1": 445.00312500000007,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/st_paul/stp_02.jpg",
+   "t0": 445.00312500000007,
+   "t1": 452.63750000000005,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/frames_st_paul/0088.jpg",
+   "t0": 452.63750000000005,
+   "t1": 457.7270833333334,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_st_paul/0096.jpg",
+   "t0": 457.7270833333334,
+   "t1": 462.81666666666666,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_st_paul/0072.jpg",
+   "t0": 462.81666666666666,
+   "t1": 467.90625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/st_paul/stp_03.jpg",
+   "t0": 467.90625,
+   "t1": 475.540625,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/st_paul/stp_03.jpg",
+   "t0": 475.540625,
+   "t1": 483.175,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_south_georgia",
+   "num": "#3",
+   "name": "SOUTH GEORGIA",
+   "sub": "SOUTH ATLANTIC",
+   "t0": 483.175,
+   "t1": 486.3,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_south_georgia",
+   "t0": 486.3,
+   "t1": 489.8,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/south_georgia/sgi_01.jpg",
+   "t0": 489.8,
+   "t1": 497.846875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/south_georgia/sgi_01.jpg",
+   "t0": 497.846875,
+   "t1": 505.89374999999995,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_south_georgia",
+   "t0": 505.89374999999995,
+   "t1": 513.940625,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/south_georgia/sgi_01.jpg",
+   "t0": 513.940625,
+   "t1": 521.9875,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_south_georgia/0088.jpg",
+   "t0": 521.9875,
+   "t1": 528.425,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_south_georgia/0096.jpg",
+   "t0": 528.425,
+   "t1": 534.8625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_south_georgia/0072.jpg",
+   "t0": 534.8625,
+   "t1": 541.3,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_south_georgia/0100.jpg",
+   "t0": 541.3,
+   "t1": 547.7375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_south_georgia/0080.jpg",
+   "t0": 547.7375,
+   "t1": 554.175,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_midway",
+   "num": "#2",
+   "name": "MIDWAY ATOLL",
+   "sub": "USA",
+   "t0": 554.175,
+   "t1": 557.3,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_midway",
+   "t0": 557.3,
+   "t1": 560.8,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/midway/mid_01.jpg",
+   "t0": 560.8,
+   "t1": 568.175,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_midway",
+   "t0": 568.175,
+   "t1": 575.55,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/midway/mid_01.jpg",
+   "t0": 575.55,
+   "t1": 582.925,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_midway/0088.jpg",
+   "t0": 582.925,
+   "t1": 588.45625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_midway/0096.jpg",
+   "t0": 588.45625,
+   "t1": 593.9875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_midway/0072.jpg",
+   "t0": 593.9875,
+   "t1": 599.51875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_midway/0100.jpg",
+   "t0": 599.51875,
+   "t1": 605.05,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/midway/mid_02.jpg",
+   "t0": 605.05,
+   "t1": 612.425,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_midway",
+   "t0": 612.425,
+   "t1": 619.8,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/midway/mid_02.jpg",
+   "t0": 619.8,
+   "t1": 627.175,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_christmas_island",
+   "num": "#1",
+   "name": "CHRISTMAS ISLAND",
+   "sub": "AUSTRALIA",
+   "t0": 627.175,
+   "t1": 630.3,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_christmas_island",
+   "t0": 630.3,
+   "t1": 633.8,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0088.jpg",
+   "t0": 633.8,
+   "t1": 639.8545454545454,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0096.jpg",
+   "t0": 639.8545454545454,
+   "t1": 645.9090909090909,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0072.jpg",
+   "t0": 645.9090909090909,
+   "t1": 651.9636363636363,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0100.jpg",
+   "t0": 651.9636363636363,
+   "t1": 658.0181818181818,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0080.jpg",
+   "t0": 658.0181818181818,
+   "t1": 664.0727272727272,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0092.jpg",
+   "t0": 664.0727272727272,
+   "t1": 670.1272727272727,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0064.jpg",
+   "t0": 670.1272727272727,
+   "t1": 676.1818181818181,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0084.jpg",
+   "t0": 676.1818181818181,
+   "t1": 682.2363636363636,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0102.jpg",
+   "t0": 682.2363636363636,
+   "t1": 688.290909090909,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0076.jpg",
+   "t0": 688.290909090909,
+   "t1": 694.3454545454546,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_christmas_island/0058.jpg",
+   "t0": 694.3454545454546,
+   "t1": 700.4,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/big_major_cay/big_01.jpg",
+   "t0": 700.4,
+   "t1": 712.45,
+   "move": {
+    "s0": 1.06,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.55
+    ],
+    "c1": [
+     0.5,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0,
+   "inset": false
+  }
+ ],
+ "overlays": [
+  {
+   "type": "board",
+   "t0": 5.36,
+   "t1": 10.08,
+   "count": 0,
+   "collapse": 0.05,
+   "ratio": "ANIMALS vs PEOPLE"
+  },
+  {
+   "type": "brand",
+   "t0": 22.48,
+   "t1": 27.474999999999998,
+   "fin": 0.6,
+   "fout": 0.4
+  },
+  {
+   "type": "board",
+   "t0": 76.02000000000001,
+   "t1": 83.02000000000001,
+   "count": 0.6,
+   "animal": "pig",
+   "people": 0,
+   "animals": 60,
+   "alabel": "PIGS",
+   "ratio": "0 PEOPLE : 50-60 PIGS",
+   "collapse": 3.6
+  },
+  {
+   "type": "badge",
+   "text": "ZERO RESIDENTS",
+   "t0": 28.174999999999997,
+   "t1": 34.3,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#10",
+   "text": "BIG MAJOR CAY, THE BAHAMAS",
+   "t0": 34.5,
+   "t1": 82.825
+  },
+  {
+   "type": "board",
+   "t0": 128.88,
+   "t1": 138.38,
+   "count": 0.6,
+   "animal": "cat",
+   "people": 4,
+   "animals": 80,
+   "alabel": "CATS",
+   "ratio": "1 PERSON : 20 CATS",
+   "collapse": 6.460000000000013
+  },
+  {
+   "type": "badge",
+   "text": "THE LAST CATS",
+   "t0": 84.025,
+   "t1": 90.15,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#9",
+   "text": "AOSHIMA, JAPAN",
+   "t0": 90.35,
+   "t1": 144.475
+  },
+  {
+   "type": "board",
+   "t0": 152.5,
+   "t1": 160.5,
+   "count": 0.6,
+   "animal": "rabbit",
+   "people": 0,
+   "atext": "HUNDREDS",
+   "alabel": "WILD RABBITS",
+   "ratio": "0 RESIDENTS : HUNDREDS OF RABBITS",
+   "collapse": 4.4
+  },
+  {
+   "type": "badge",
+   "text": "ERASED FROM THE MAP",
+   "t0": 145.675,
+   "t1": 151.8,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#8",
+   "text": "OKUNOSHIMA, JAPAN",
+   "t0": 152.0,
+   "t1": 213.325
+  },
+  {
+   "type": "board",
+   "t0": 243.14000000000001,
+   "t1": 249.64000000000001,
+   "count": 0.6,
+   "animal": "horse",
+   "ptext": "A FEW",
+   "animals": 500,
+   "alabel": "WILD HORSES",
+   "collapse": 99
+  },
+  {
+   "type": "board",
+   "t0": 271.02,
+   "t1": 279.02,
+   "count": 0.6,
+   "animal": "seal",
+   "ptext": "A FEW",
+   "animals": 80000,
+   "alabel": "SEAL PUPS A YEAR",
+   "ratio": "~500 HORSES \u00b7 80,000 SEAL PUPS",
+   "collapse": 4.6
+  },
+  {
+   "type": "badge",
+   "text": "GRAVEYARD OF THE ATLANTIC",
+   "t0": 214.525,
+   "t1": 220.65,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#7",
+   "text": "SABLE ISLAND, CANADA",
+   "t0": 220.85,
+   "t1": 281.375
+  },
+  {
+   "type": "board",
+   "t0": 304.2,
+   "t1": 318.84,
+   "count": 0.6,
+   "animal": "horse",
+   "people": 3.6,
+   "pfmt": "{:.1f} M",
+   "animals": 58,
+   "afmt": "{:.0f} M",
+   "alabel": "LIVESTOCK",
+   "ratio": "3.6 M PEOPLE : 58 M ANIMALS",
+   "collapse": 10.6
+  },
+  {
+   "type": "board",
+   "t0": 320.38,
+   "t1": 328.38,
+   "count": 0.6,
+   "animal": "horse",
+   "people": 3.6,
+   "pfmt": "{:.1f} M",
+   "animals": 5,
+   "afmt": "{:.0f} M",
+   "alabel": "HORSES",
+   "ratio": "5 M HORSES > 3.6 M PEOPLE",
+   "collapse": 4.459999999999956
+  },
+  {
+   "type": "badge",
+   "text": "MORE HORSES THAN PEOPLE",
+   "t0": 282.575,
+   "t1": 288.7,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#6",
+   "text": "MONGOLIA",
+   "t0": 288.90000000000003,
+   "t1": 344.97499999999997
+  },
+  {
+   "type": "board",
+   "t0": 398.46,
+   "t1": 407.46,
+   "count": 0.6,
+   "animal": "bat",
+   "people": 1000000,
+   "animals": 1500000,
+   "alabel": "BATS",
+   "ratio": "1,000,000 PEOPLE : 1,500,000 BATS",
+   "collapse": 5.4
+  },
+  {
+   "type": "badge",
+   "text": "ONE BRIDGE, 1.5 MILLION BATS",
+   "t0": 346.17499999999995,
+   "t1": 352.29999999999995,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#5",
+   "text": "CONGRESS AVENUE BRIDGE, AUSTIN, USA",
+   "t0": 352.5,
+   "t1": 414.675
+  },
+  {
+   "type": "board",
+   "t0": 423.41999999999996,
+   "t1": 441.84,
+   "count": 0.6,
+   "animal": "seal",
+   "people": 400,
+   "atext": "HUNDREDS OF THOUSANDS",
+   "alabel": "FUR SEALS",
+   "ratio": "1 PERSON : SEVERAL HUNDRED SEALS",
+   "collapse": 14.219999999999994
+  },
+  {
+   "type": "badge",
+   "text": "THE TOWN THE SEALS BUILT",
+   "t0": 415.875,
+   "t1": 422.0,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#4",
+   "text": "SAINT PAUL ISLAND, ALASKA",
+   "t0": 422.20000000000005,
+   "t1": 482.375
+  },
+  {
+   "type": "board",
+   "t0": 496.97999999999996,
+   "t1": 507.97999999999996,
+   "count": 0.6,
+   "animal": "penguin",
+   "people": 16,
+   "atext": "MILLIONS",
+   "alabel": "ANIMALS",
+   "ratio": "16 PEOPLE : MILLIONS",
+   "collapse": 9.900000000000034
+  },
+  {
+   "type": "badge",
+   "text": "16 PEOPLE, MILLIONS OF ANIMALS",
+   "t0": 483.575,
+   "t1": 489.7,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#3",
+   "text": "SOUTH GEORGIA, SOUTH ATLANTIC",
+   "t0": 489.90000000000003,
+   "t1": 553.375
+  },
+  {
+   "type": "board",
+   "t0": 579.8199999999999,
+   "t1": 594.3199999999999,
+   "count": 0.6,
+   "animal": "albatross",
+   "people": 40,
+   "animals": 3000000,
+   "alabel": "SEABIRDS",
+   "ratio": "1 PERSON : 75,000 BIRDS",
+   "collapse": 10.340000000000009
+  },
+  {
+   "type": "badge",
+   "text": "THE OLDEST WILD BIRD",
+   "t0": 554.5749999999999,
+   "t1": 560.6999999999999,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#2",
+   "text": "MIDWAY ATOLL, USA",
+   "t0": 560.9,
+   "t1": 626.375
+  },
+  {
+   "type": "board",
+   "t0": 639.5,
+   "t1": 648.5,
+   "count": 0.6,
+   "animal": "crab",
+   "people": 1700,
+   "animals": 100000000,
+   "afmt": "{:,.0f}+",
+   "alabel": "RED CRABS",
+   "collapse": 99
+  },
+  {
+   "type": "board",
+   "t0": 689.62,
+   "t1": 699.5,
+   "count": 0,
+   "collapse": 0.05,
+   "ratio": "1 PERSON : 60,000 CRABS"
+  },
+  {
+   "type": "badge",
+   "text": "THE ISLAND TURNS RED",
+   "t0": 627.5749999999999,
+   "t1": 633.6999999999999,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#1",
+   "text": "CHRISTMAS ISLAND, AUSTRALIA",
+   "t0": 633.9,
+   "t1": 699.6
+  },
+  {
+   "type": "endcard",
+   "t0": 700.9,
+   "t1": 712.45,
+   "fin": 1.2,
+   "fout": 0.6
+  }
+ ]
+}

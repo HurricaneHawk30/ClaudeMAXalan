@@ -1,0 +1,23 @@
+IMAGE CREDITS - Forbidden Earth, episode 32: 10 Places Where Animals Outnumber People
+
+1. "A snow-covered South Georgia Island" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss071e581850
+2. "Laysan Albatross Colony on Midway Atoll" by USGS. Public domain (USGS) (https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits). Source: https://www.usgs.gov/media/images/laysan-albatross-colony-midway-atoll
+3. "A view of Lake Austin from Mount Bonnell, above Austin, Texas" by highsmith, carol m. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2014632034/
+4. "The Bahamas" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss069e033721
+5. "Bahama Islands" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/s06-45-097
+6. "Fishing village of Obatake on the Inland Sea--looking north to the terraced rice-fields, Japan" by underwood & underwood (Library of Congress). Public domain. Source: http://www.loc.gov/item/2020684919/
+7. "Domestic cat" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2009630098/
+8. "[A cat cleaning its claws]" by katsushika, hokusai (Library of Congress). Public domain. Source: http://www.loc.gov/item/2009631922/
+9. "Ulaanbaatar, Mongolia" by NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA26289
+10. "Uvs Nuur, Mongolia" by NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA10613
+11. "The ice-covered Khuvsgul Lake in northern Mongolia" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss073e0119404
+12. "The northern Mongolian provinces of Bulgan and Tov" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss072e030405
+13. "Saint Paul Island, Saint Paul Island, Aleutians West Census Area, AK" by historic american landscapes survey, lowe, jet (Library of Congress). Public domain. Source: http://www.loc.gov/item/ak0532/
+14. "Saints Peter & Paul Russian Orthodox Church, Church Street, Saint Paul, Aleutians West Census Area, AK" by schwan, lynda b., state of alaska (Library of Congress). Public domain. Source: http://www.loc.gov/item/ak0258/
+15. "Coloring the Sea Around the Pribilof Islands" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e000840
+16. "The Oldest Bird in the Northern Hemisphere Raises a Chick" by USGS. Public domain (USGS) (https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits). Source: https://www.usgs.gov/media/images/oldest-bird-northern-hemisphere-raises-chick
+
+Changes: images were cropped, color-graded and animated (zoom/pan).
+Maps: made with Natural Earth data (public domain), naturalearthdata.com.
+Fonts: Oswald and Inter (SIL Open Font License).
+Narration: Kokoro TTS (Apache 2.0).

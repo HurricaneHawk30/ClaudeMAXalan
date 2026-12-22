@@ -1,0 +1,16 @@
+Forbidden Earth - video32 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:26.975   26.975s
+01_big_major_cay 00:27.775  01:22.825   55.050s
+02_aoshima       01:23.625  02:24.475   60.850s
+03_okunoshima    02:25.275  03:33.325   68.050s
+04_sable_island  03:34.125  04:41.375   67.250s
+05_mongolia      04:42.175  05:44.975   62.800s
+06_congress_bridge 05:45.775  06:54.675   68.900s
+07_st_paul       06:55.475  08:02.375   66.900s
+08_south_georgia 08:03.175  09:13.375   70.200s
+09_midway        09:14.175  10:26.375   72.200s
+10_christmas_island 10:27.175  11:39.600   72.425s
+11_outro         11:40.400  11:52.450   12.050s
+
+TOTAL            11:52.450  (712.450s)
