@@ -1,0 +1,5 @@
+hook_03 close riders on camels
+bel_01 posed group of people in front of the temple
+por_02 people close to camera
+osp_01 night image too dark to read
+han_05 crowd close to camera

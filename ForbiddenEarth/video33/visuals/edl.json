@@ -1,0 +1,2536 @@
+{
+ "duration": 745.175,
+ "audio": "../voice/full.mp3",
+ "shots": [
+  {
+   "src": "src/hook/hook_01.jpg",
+   "t0": 0.0,
+   "t1": 9.66,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0,
+   "xout": 0.3,
+   "crop": [
+    0.51,
+    0.08,
+    0.97,
+    0.95
+   ]
+  },
+  {
+   "src": "src/colossus_rhodes/col_01.jpg",
+   "t0": 9.66,
+   "t1": 16.16,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/temple_of_artemis/art_01.jpg",
+   "t0": 16.16,
+   "t1": 21.4,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/hanging_gardens/han_03.jpg",
+   "t0": 21.4,
+   "t1": 30.675,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.12,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "crop": [
+    0.3,
+    0.02,
+    0.74,
+    0.98
+   ],
+   "inset": true
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_porcelain_tower",
+   "num": "#10",
+   "name": "PORCELAIN TOWER OF NANJING",
+   "sub": "CHINA",
+   "t0": 30.675,
+   "t1": 33.8,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_porcelain_tower",
+   "t0": 33.8,
+   "t1": 37.3,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/porcelain_tower/por_01.jpg",
+   "t0": 37.3,
+   "t1": 44.18055555555555,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_porcelain_tower",
+   "t0": 44.18055555555555,
+   "t1": 51.06111111111111,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/porcelain_tower/por_01.jpg",
+   "t0": 51.06111111111111,
+   "t1": 57.94166666666666,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_porcelain_tower/0088.jpg",
+   "t0": 57.94166666666666,
+   "t1": 64.82222222222222,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_porcelain_tower/0096.jpg",
+   "t0": 64.82222222222222,
+   "t1": 71.70277777777777,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_porcelain_tower/0072.jpg",
+   "t0": 71.70277777777777,
+   "t1": 78.58333333333333,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/porcelain_tower/por_03.jpg",
+   "t0": 78.58333333333333,
+   "t1": 85.46388888888889,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.33,
+    0.28,
+    0.62,
+    1.0
+   ],
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_porcelain_tower",
+   "t0": 85.46388888888889,
+   "t1": 92.34444444444443,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/porcelain_tower/por_03.jpg",
+   "t0": 92.34444444444443,
+   "t1": 99.225,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.33,
+    0.28,
+    0.62,
+    1.0
+   ],
+   "inset": true
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_old_summer_palace",
+   "num": "#9",
+   "name": "OLD SUMMER PALACE",
+   "sub": "CHINA",
+   "t0": 99.225,
+   "t1": 102.35,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_old_summer_palace",
+   "t0": 102.35,
+   "t1": 105.85,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0088.jpg",
+   "t0": 105.85,
+   "t1": 111.625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0096.jpg",
+   "t0": 111.625,
+   "t1": 117.39999999999999,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0072.jpg",
+   "t0": 117.39999999999999,
+   "t1": 123.175,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0100.jpg",
+   "t0": 123.175,
+   "t1": 128.95,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0080.jpg",
+   "t0": 128.95,
+   "t1": 134.725,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0092.jpg",
+   "t0": 134.725,
+   "t1": 140.5,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0064.jpg",
+   "t0": 140.5,
+   "t1": 146.275,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0084.jpg",
+   "t0": 146.275,
+   "t1": 152.05,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0102.jpg",
+   "t0": 152.05,
+   "t1": 157.825,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0076.jpg",
+   "t0": 157.825,
+   "t1": 163.6,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_old_summer_palace/0058.jpg",
+   "t0": 163.6,
+   "t1": 169.375,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_temple_of_bel",
+   "num": "#8",
+   "name": "TEMPLE OF BEL",
+   "sub": "SYRIA",
+   "t0": 169.375,
+   "t1": 172.5,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_temple_of_bel",
+   "t0": 172.5,
+   "t1": 176.0,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/temple_of_bel/bel_02.jpg",
+   "t0": 176.0,
+   "t1": 185.64166666666665,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/temple_of_bel/bel_03.jpg",
+   "t0": 185.64166666666665,
+   "t1": 195.28333333333333,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/temple_of_bel/bel_04.jpg",
+   "t0": 195.28333333333333,
+   "t1": 204.925,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_temple_of_bel/0088.jpg",
+   "t0": 204.925,
+   "t1": 209.74583333333334,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_temple_of_bel/0096.jpg",
+   "t0": 209.74583333333334,
+   "t1": 214.56666666666666,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/temple_of_bel/bel_05.jpg",
+   "t0": 214.56666666666666,
+   "t1": 224.20833333333331,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/temple_of_bel/bel_06.jpg",
+   "t0": 224.20833333333331,
+   "t1": 233.85,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_bamiyan",
+   "num": "#7",
+   "name": "BUDDHAS OF BAMIYAN",
+   "sub": "AFGHANISTAN",
+   "t0": 233.85,
+   "t1": 236.975,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_bamiyan",
+   "t0": 236.975,
+   "t1": 240.475,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/bamiyan/bam_01.jpg",
+   "t0": 240.475,
+   "t1": 247.946875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/bamiyan/bam_01.jpg",
+   "t0": 247.946875,
+   "t1": 255.41875,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "frames": "maps/frames_bamiyan",
+   "t0": 255.41875,
+   "t1": 262.890625,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/bamiyan/bam_01.jpg",
+   "t0": 262.890625,
+   "t1": 270.3625,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/frames_bamiyan/0088.jpg",
+   "t0": 270.3625,
+   "t1": 276.34000000000003,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_bamiyan/0096.jpg",
+   "t0": 276.34000000000003,
+   "t1": 282.3175,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_bamiyan/0072.jpg",
+   "t0": 282.3175,
+   "t1": 288.295,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_bamiyan/0100.jpg",
+   "t0": 288.295,
+   "t1": 294.2725,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_bamiyan/0080.jpg",
+   "t0": 294.2725,
+   "t1": 300.25,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_halicarnassus",
+   "num": "#6",
+   "name": "MAUSOLEUM AT HALICARNASSUS",
+   "sub": "TURKEY",
+   "t0": 300.25,
+   "t1": 303.375,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_halicarnassus",
+   "t0": 303.375,
+   "t1": 306.875,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0088.jpg",
+   "t0": 306.875,
+   "t1": 312.9925,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0096.jpg",
+   "t0": 312.9925,
+   "t1": 319.11,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0072.jpg",
+   "t0": 319.11,
+   "t1": 325.2275,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0100.jpg",
+   "t0": 325.2275,
+   "t1": 331.345,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0080.jpg",
+   "t0": 331.345,
+   "t1": 337.4625,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0092.jpg",
+   "t0": 337.4625,
+   "t1": 343.58,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0064.jpg",
+   "t0": 343.58,
+   "t1": 349.6975,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0084.jpg",
+   "t0": 349.6975,
+   "t1": 355.815,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0102.jpg",
+   "t0": 355.815,
+   "t1": 361.9325,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_halicarnassus/0076.jpg",
+   "t0": 361.9325,
+   "t1": 368.05,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_zeus_olympia",
+   "num": "#5",
+   "name": "STATUE OF ZEUS AT OLYMPIA",
+   "sub": "GREECE",
+   "t0": 368.05,
+   "t1": 371.175,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_zeus_olympia",
+   "t0": 371.175,
+   "t1": 374.675,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zeus_olympia/zeu_01.jpg",
+   "t0": 374.675,
+   "t1": 380.61,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zeus_olympia/zeu_01.jpg",
+   "t0": 380.61,
+   "t1": 386.545,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zeus_olympia/zeu_02.jpg",
+   "t0": 386.545,
+   "t1": 392.48,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/zeus_olympia/zeu_02.jpg",
+   "t0": 392.48,
+   "t1": 398.415,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "maps/frames_zeus_olympia/0088.jpg",
+   "t0": 398.415,
+   "t1": 404.35,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_zeus_olympia/0096.jpg",
+   "t0": 404.35,
+   "t1": 410.28499999999997,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/zeus_olympia/zeu_03.jpg",
+   "t0": 410.28499999999997,
+   "t1": 416.21999999999997,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/zeus_olympia/zeu_03.jpg",
+   "t0": 416.21999999999997,
+   "t1": 422.155,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/zeus_olympia/zeu_04.jpg",
+   "t0": 422.155,
+   "t1": 428.09,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/zeus_olympia/zeu_04.jpg",
+   "t0": 428.09,
+   "t1": 434.025,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_colossus_rhodes",
+   "num": "#4",
+   "name": "COLOSSUS OF RHODES",
+   "sub": "GREECE",
+   "t0": 434.025,
+   "t1": 437.15,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_colossus_rhodes",
+   "t0": 437.15,
+   "t1": 440.65,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/colossus_rhodes/col_01.jpg",
+   "t0": 440.65,
+   "t1": 449.0,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/colossus_rhodes/col_01.jpg",
+   "t0": 449.0,
+   "t1": 457.34999999999997,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_colossus_rhodes",
+   "t0": 457.34999999999997,
+   "t1": 465.69999999999993,
+   "f0": 0,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/colossus_rhodes/col_01.jpg",
+   "t0": 465.69999999999993,
+   "t1": 474.04999999999995,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_colossus_rhodes/0088.jpg",
+   "t0": 474.04999999999995,
+   "t1": 479.6166666666666,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_colossus_rhodes/0096.jpg",
+   "t0": 479.6166666666666,
+   "t1": 485.1833333333333,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_colossus_rhodes/0072.jpg",
+   "t0": 485.1833333333333,
+   "t1": 490.75,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.5,
+     0.42
+    ],
+    "c1": [
+     0.5,
+     0.58
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_colossus_rhodes/0100.jpg",
+   "t0": 490.75,
+   "t1": 496.31666666666666,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.18,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_colossus_rhodes/0080.jpg",
+   "t0": 496.31666666666666,
+   "t1": 501.8833333333333,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_colossus_rhodes/0092.jpg",
+   "t0": 501.8833333333333,
+   "t1": 507.45,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_lighthouse_alexandria",
+   "num": "#3",
+   "name": "LIGHTHOUSE OF ALEXANDRIA",
+   "sub": "EGYPT",
+   "t0": 507.45,
+   "t1": 510.575,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_lighthouse_alexandria",
+   "t0": 510.575,
+   "t1": 514.075,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_01.jpg",
+   "t0": 514.075,
+   "t1": 520.4375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_01.jpg",
+   "t0": 520.4375,
+   "t1": 526.8000000000001,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_02.jpg",
+   "t0": 526.8000000000001,
+   "t1": 533.1625000000001,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_02.jpg",
+   "t0": 533.1625000000001,
+   "t1": 539.5250000000001,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_lighthouse_alexandria/0088.jpg",
+   "t0": 539.5250000000001,
+   "t1": 545.8875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_lighthouse_alexandria/0096.jpg",
+   "t0": 545.8875,
+   "t1": 552.25,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_03.jpg",
+   "t0": 552.25,
+   "t1": 558.6125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_03.jpg",
+   "t0": 558.6125,
+   "t1": 564.975,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_04.jpg",
+   "t0": 564.975,
+   "t1": 571.3375000000001,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/lighthouse_alexandria/lig_04.jpg",
+   "t0": 571.3375000000001,
+   "t1": 577.7,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_temple_of_artemis",
+   "num": "#2",
+   "name": "TEMPLE OF ARTEMIS AT EPHESUS",
+   "sub": "TURKEY",
+   "t0": 577.7,
+   "t1": 580.825,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_temple_of_artemis",
+   "t0": 580.825,
+   "t1": 584.325,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/temple_of_artemis/art_01.jpg",
+   "t0": 584.325,
+   "t1": 593.5928571428572,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/temple_of_artemis/art_02.jpg",
+   "t0": 593.5928571428572,
+   "t1": 602.8607142857144,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.07,
+    0.49,
+    0.86
+   ]
+  },
+  {
+   "src": "src/temple_of_artemis/art_03.jpg",
+   "t0": 602.8607142857144,
+   "t1": 612.1285714285715,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/temple_of_artemis/art_04.jpg",
+   "t0": 612.1285714285715,
+   "t1": 621.3964285714286,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/frames_temple_of_artemis/0088.jpg",
+   "t0": 621.3964285714286,
+   "t1": 626.0303571428572,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_temple_of_artemis/0096.jpg",
+   "t0": 626.0303571428572,
+   "t1": 630.6642857142857,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/temple_of_artemis/art_05.jpg",
+   "t0": 630.6642857142857,
+   "t1": 639.9321428571429,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/temple_of_artemis/art_06.jpg",
+   "t0": 639.9321428571429,
+   "t1": 649.2,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_hanging_gardens",
+   "num": "#1",
+   "name": "HANGING GARDENS OF BABYLON",
+   "sub": "IRAQ",
+   "t0": 649.2,
+   "t1": 652.325,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_hanging_gardens",
+   "t0": 652.325,
+   "t1": 655.825,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hanging_gardens/han_01.jpg",
+   "t0": 655.825,
+   "t1": 662.2625,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/hanging_gardens/han_01.jpg",
+   "t0": 662.2625,
+   "t1": 668.7,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/hanging_gardens/han_02.jpg",
+   "t0": 668.7,
+   "t1": 675.1375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hanging_gardens/han_02.jpg",
+   "t0": 675.1375,
+   "t1": 681.575,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hanging_gardens/han_03.jpg",
+   "t0": 681.575,
+   "t1": 688.0125,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.3,
+    0.02,
+    0.74,
+    0.98
+   ],
+   "inset": true
+  },
+  {
+   "src": "src/hanging_gardens/han_03.jpg",
+   "t0": 688.0125,
+   "t1": 694.45,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.3,
+    0.02,
+    0.74,
+    0.98
+   ],
+   "inset": true
+  },
+  {
+   "src": "maps/frames_hanging_gardens/0088.jpg",
+   "t0": 694.45,
+   "t1": 700.8875,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.2,
+    "c0": [
+     0.42,
+     0.5
+    ],
+    "c1": [
+     0.58,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hanging_gardens/0096.jpg",
+   "t0": 700.8875,
+   "t1": 707.325,
+   "move": {
+    "s0": 1.2,
+    "s1": 1.02,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hanging_gardens/han_04.jpg",
+   "t0": 707.325,
+   "t1": 713.7625,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hanging_gardens/han_04.jpg",
+   "t0": 713.7625,
+   "t1": 720.2,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hanging_gardens/han_06.jpg",
+   "t0": 720.2,
+   "t1": 726.6375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hanging_gardens/han_06.jpg",
+   "t0": 726.6375,
+   "t1": 733.075,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hook/hook_02.jpg",
+   "t0": 733.075,
+   "t1": 745.175,
+   "move": {
+    "s0": 1.06,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0,
+   "inset": false,
+   "crop": [
+    0.52,
+    0.05,
+    0.98,
+    0.95
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "wonders",
+   "t0": 0.4,
+   "t1": 9.56,
+   "toff": 6.3,
+   "label": "7 WONDERS \u00b7 1 LEFT"
+  },
+  {
+   "type": "brand",
+   "t0": 27.080000000000002,
+   "t1": 30.375,
+   "fin": 0.6,
+   "fout": 0.4
+  },
+  {
+   "type": "timeline",
+   "shape": "pagoda",
+   "y0": 1431,
+   "y1": 1856,
+   "built": "1431",
+   "gone": "1856",
+   "stood": "STOOD FOR 425 YEARS",
+   "t0": 37.875,
+   "tgone": 78.98,
+   "t1": 87.48
+  },
+  {
+   "type": "badge",
+   "text": "THE TOWER OF PORCELAIN",
+   "t0": 31.075,
+   "t1": 37.199999999999996,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#10",
+   "text": "PORCELAIN TOWER OF NANJING, CHINA",
+   "t0": 37.4,
+   "t1": 98.425
+  },
+  {
+   "type": "timeline",
+   "shape": "pavilion",
+   "y0": 1707,
+   "y1": 1860,
+   "built": "1707",
+   "gone": "1860",
+   "stood": "STOOD FOR 153 YEARS",
+   "t0": 106.425,
+   "tgone": 146.96,
+   "t1": 155.46
+  },
+  {
+   "type": "badge",
+   "text": "BURNED FOR THREE DAYS",
+   "t0": 99.625,
+   "t1": 105.75,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#9",
+   "text": "OLD SUMMER PALACE, CHINA",
+   "t0": 105.94999999999999,
+   "t1": 168.575
+  },
+  {
+   "type": "timeline",
+   "shape": "temple",
+   "y0": 32,
+   "y1": 2015,
+   "built": "AD 32",
+   "gone": "2015",
+   "stood": "STOOD FOR NEARLY 2,000 YEARS",
+   "t0": 176.575,
+   "tgone": 214.46,
+   "t1": 222.96
+  },
+  {
+   "type": "badge",
+   "text": "ONLY THE GATE REMAINS",
+   "t0": 169.775,
+   "t1": 175.9,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#8",
+   "text": "TEMPLE OF BEL, SYRIA",
+   "t0": 176.1,
+   "t1": 233.04999999999998
+  },
+  {
+   "type": "timeline",
+   "shape": "buddha",
+   "y0": 600,
+   "y1": 2001,
+   "built": "c. AD 600",
+   "gone": "2001",
+   "stood": "STOOD FOR ~1,400 YEARS",
+   "t0": 241.04999999999998,
+   "tgone": 272.3,
+   "t1": 280.8
+  },
+  {
+   "type": "badge",
+   "text": "TWO EMPTY NICHES",
+   "t0": 234.25,
+   "t1": 240.375,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#7",
+   "text": "BUDDHAS OF BAMIYAN, AFGHANISTAN",
+   "t0": 240.575,
+   "t1": 299.45
+  },
+  {
+   "type": "timeline",
+   "shape": "mausoleum",
+   "y0": -350,
+   "y1": 1494,
+   "built": "c.350 BC",
+   "gone": "1494",
+   "stood": "STOOD FOR 1,500+ YEARS",
+   "t0": 307.45,
+   "tgone": 336.06,
+   "t1": 347.06
+  },
+  {
+   "type": "badge",
+   "text": "RECYCLED INTO A CASTLE",
+   "t0": 300.65,
+   "t1": 306.775,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#6",
+   "text": "MAUSOLEUM AT HALICARNASSUS, TURKEY",
+   "t0": 306.975,
+   "t1": 367.25
+  },
+  {
+   "type": "timeline",
+   "shape": "zeus",
+   "y0": -435,
+   "y1": 475,
+   "built": "c.435 BC",
+   "gone": "AD 475?",
+   "stood": "STOOD FOR ~900 YEARS",
+   "t0": 375.25,
+   "tgone": 413.06,
+   "t1": 421.56
+  },
+  {
+   "type": "badge",
+   "text": "IVORY, GOLD AND OLIVE OIL",
+   "t0": 368.45,
+   "t1": 374.575,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#5",
+   "text": "STATUE OF ZEUS AT OLYMPIA, GREECE",
+   "t0": 374.77500000000003,
+   "t1": 433.22499999999997
+  },
+  {
+   "type": "timeline",
+   "shape": "colossus",
+   "y0": -280,
+   "y1": -226,
+   "built": "c.280 BC",
+   "gone": "226 BC",
+   "stood": "STOOD FOR 54 YEARS",
+   "t0": 441.22499999999997,
+   "tgone": 470.64,
+   "t1": 486.58,
+   "extra": "LAY ON THE GROUND 800+ YEARS"
+  },
+  {
+   "type": "badge",
+   "text": "STOOD JUST 54 YEARS",
+   "t0": 434.42499999999995,
+   "t1": 440.54999999999995,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#4",
+   "text": "COLOSSUS OF RHODES, GREECE",
+   "t0": 440.75,
+   "t1": 506.65
+  },
+  {
+   "type": "timeline",
+   "shape": "lighthouse",
+   "y0": -280,
+   "y1": 1303,
+   "built": "c.280 BC",
+   "gone": "1303",
+   "stood": "STOOD FOR ~1,600 YEARS",
+   "t0": 514.65,
+   "tgone": 543.84,
+   "t1": 552.34
+  },
+  {
+   "type": "badge",
+   "text": "ITS STONES BUILT A FORTRESS",
+   "t0": 507.84999999999997,
+   "t1": 513.975,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#3",
+   "text": "LIGHTHOUSE OF ALEXANDRIA, EGYPT",
+   "t0": 514.1750000000001,
+   "t1": 576.9000000000001
+  },
+  {
+   "type": "timeline",
+   "shape": "temple",
+   "y0": -550,
+   "y1": -356,
+   "built": "c.550 BC",
+   "gone": "356 BC",
+   "stood": "STOOD FOR ~200 YEARS",
+   "t0": 584.9000000000001,
+   "tgone": 601.16,
+   "t1": 609.66
+  },
+  {
+   "type": "badge",
+   "text": "BURNED IN ONE NIGHT",
+   "t0": 578.1,
+   "t1": 584.225,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#2",
+   "text": "TEMPLE OF ARTEMIS AT EPHESUS, TURKEY",
+   "t0": 584.4250000000001,
+   "t1": 648.4000000000001
+  },
+  {
+   "type": "timeline",
+   "shape": "gardens",
+   "y0": 0,
+   "y1": 0,
+   "built": "????",
+   "gone": "????",
+   "stood": "STOOD FOR ??? YEARS",
+   "t0": 656.4000000000001,
+   "tgone": 679.86,
+   "t1": 690.86,
+   "glitch": true,
+   "after": "DID IT EVER EXIST?"
+  },
+  {
+   "type": "badge",
+   "text": "MAYBE IN THE WRONG CITY",
+   "t0": 649.6,
+   "t1": 655.725,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#1",
+   "text": "HANGING GARDENS OF BABYLON, IRAQ",
+   "t0": 655.9250000000001,
+   "t1": 732.2750000000001
+  },
+  {
+   "type": "endcard",
+   "t0": 733.575,
+   "t1": 745.175,
+   "fin": 1.2,
+   "fout": 0.6
+  },
+  {
+   "type": "tag",
+   "text": "ARTIST'S IMPRESSION, 1770",
+   "t0": 9.96,
+   "t1": 15.96,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "tag",
+   "text": "ARTIST'S IMPRESSION",
+   "t0": 21.7,
+   "t1": 30.475,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "tag",
+   "text": "ARTIST'S IMPRESSION, 1770",
+   "t0": 440.95,
+   "t1": 448.8,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "tag",
+   "text": "ARTIST'S IMPRESSION, 1770",
+   "t0": 449.3,
+   "t1": 457.15,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "tag",
+   "text": "ARTIST'S IMPRESSION, 1770",
+   "t0": 465.99999999999994,
+   "t1": 473.84999999999997,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "tag",
+   "text": "ARTIST'S IMPRESSION",
+   "t0": 681.875,
+   "t1": 687.8125,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "tag",
+   "text": "ARTIST'S IMPRESSION",
+   "t0": 688.3125,
+   "t1": 694.25,
+   "fin": 0.4,
+   "fout": 0.3
+  }
+ ]
+}

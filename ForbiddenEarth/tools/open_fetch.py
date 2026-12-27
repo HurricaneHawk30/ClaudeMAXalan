@@ -9,6 +9,7 @@ One request at a time with a pause; 429/503 honour Retry-After.
 
 The .json uses the same fields as the Wikimedia downloader, so make_credits.py works unchanged.
 """
+import http.client
 import html, json, os, re, sys, time, urllib.parse, urllib.request
 
 UA = ("ForbiddenEarthBot/1.0 (https://www.youtube.com/@ForbiddenEarthStories; images for a documentary "
@@ -36,6 +37,10 @@ def fetch(url, binary=False):
             if e.code >= 500 and tries < 3:            # transient server error (e.g. loc.gov 520): retry a few times
                 tries += 1; print(f"HTTP {e.code}, retry {tries} in 30 s", flush=True); time.sleep(30); continue
             raise
+        except (http.client.IncompleteRead, ConnectionError, TimeoutError) as e:   # cut-off transfer: retry a few times
+            if tries < 3:
+                tries += 1; print(f"{type(e).__name__}, retry {tries} in 30 s", flush=True); time.sleep(30); continue
+            raise
 
 
 def first(x):
@@ -46,7 +51,7 @@ def first(x):
 def loc_search(query, pages):
     out = []
     for p in range(1, pages + 1):
-        d = json.loads(fetch("https://www.loc.gov/photos/?" + urllib.parse.urlencode({"q": query, "fo": "json", "c": 50, "sp": p})))
+        d = json.loads(fetch("https://www.loc.gov/photos/?" + urllib.parse.urlencode({"q": query, "fo": "json", "c": 25, "sp": p})))
         for r in d.get("results", []):
             rights = first(r.get("rights_advisory") or r.get("item", {}).get("rights_advisory"))
             imgs = [u for u in r.get("image_url", []) if u.startswith("https://tile.loc.gov") and ".jpg" in u]

@@ -1,0 +1,37 @@
+IMAGE CREDITS - Forbidden Earth, episode 33: 10 Wonders of the World That Vanished
+
+1. "Great Pyramid, Gizeh" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019700161/
+2. "Secundum mirabile mundi magnus colossus solis in Urbe Rhodi" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2004669342/
+3. "Diana's temple (foreground), Roman gate (right), and fort at Ephesus" by underwood & underwood (Library of Congress). Public domain. Source: http://www.loc.gov/item/2009632292/
+4. "[Reproduction of illustration showing Hanging Gardens of Babylon]" by foulquier, jean antoine valentin, johnston, frances benjamin (Library of Congress). Public domain. Source: http://www.loc.gov/item/2007686367/
+5. "Generalissimo, Ming Tombs, Nanking, China" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2025703735/
+6. "[Details of Chinese architecture]" by winkles, henry, winkles, henry,approximately 1860 (Library of Congress). Public domain. Source: http://www.loc.gov/item/95522106/
+7. "Syria. Palmyra. Inner part of the "cella." Temple Baal" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019697211/
+8. "Palmyra" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019701162/
+9. "Palmyra" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019701163/
+10. "Palmyra" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019701159/
+11. "Palmyra" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019703539/
+12. "Earthquake in Hindu Kush Region, Afghanistan" by NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA20035
+13. "Olympie. Temple de Zeus" by photoglob co. (Library of Congress). Public domain. Source: http://www.loc.gov/item/2017658128/
+14. "Great Columns of the Temple of Zeus, Olympia, Greece" by underwood & underwood (Library of Congress). Public domain. Source: http://www.loc.gov/item/2020680923/
+15. "Great Fallen Columns of the Temple of Zeus, Olympia, Greece" by h.c. white co (Library of Congress). Public domain. Source: http://www.loc.gov/item/2020680930/
+16. "Temple of Zeus and Kronos Hill from the Wall Altis, Olympia, Greece" by h.c. white co (Library of Congress). Public domain. Source: http://www.loc.gov/item/2020680932/
+17. "Cairo and Alexandria, Egypt at Night (NASA, International Space Station Science, 10:28:10)" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/GSFC_20171208_Archive_e001998
+18. "Egyptian views; Alexandria (Iskanderiye). The harbor of Alexandria" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019705897/
+19. "Alexandria, Egypt" by underwood & underwood (Library of Congress). Public domain. Source: http://www.loc.gov/item/2004672939/
+20. "Alexandria" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2004679911/
+21. "Ephesus, ruined mosque of Isa Bey on probable site of Diana's Temple" by underwood & underwood (Library of Congress). Public domain. Source: http://www.loc.gov/item/2009632284/
+22. "Near Ephesus. Site of the great Temple of Artemis once excavated here and later silted over. Ruins under soil" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019692257/
+23. "[Ruins at Ephesus]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/94513613/
+24. "[Ruins at Ephesus]" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/94513614/
+25. "Ephesus. Marble street. Ruins of theater on left?" by Unknown (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019692243/
+26. "Babylon, Iraq" by NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/PIA13436
+27. "The Euphrates River runs in between Lake Tharthar and Lake Habbaniyah" by NASA. Public domain (NASA) (https://www.nasa.gov/nasa-brand-center/images-and-media/). Source: https://images.nasa.gov/details/iss073e0379780
+28. "Iraq. Nineveh. "The Glory of Kingdoms." Mounds covering ancient site taken from a distance" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019707001/
+29. "Neby Yunis near Nineveh" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019702751/
+30. "Egyptian views; The pyramids of Gizeh. General view of Pyramids of Gizeh" by american colony (jerusalem). photo department (Library of Congress). Public domain. Source: http://www.loc.gov/item/2019693051/
+
+Changes: images were cropped, color-graded and animated (zoom/pan).
+Maps: made with Natural Earth data (public domain), naturalearthdata.com.
+Fonts: Oswald and Inter (SIL Open Font License).
+Narration: Kokoro TTS (Apache 2.0).

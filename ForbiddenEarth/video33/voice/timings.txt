@@ -1,0 +1,16 @@
+Forbidden Earth - video33 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:29.875   29.875s
+01_porcelain_tower 00:30.675  01:38.425   67.750s
+02_old_summer_palace 01:39.225  02:48.575   69.350s
+03_temple_of_bel 02:49.375  03:53.050   63.675s
+04_bamiyan       03:53.850  04:59.450   65.600s
+05_halicarnassus 05:00.250  06:07.250   67.000s
+06_zeus_olympia  06:08.050  07:13.225   65.175s
+07_colossus_rhodes 07:14.025  08:26.650   72.625s
+08_lighthouse_alexandria 08:27.450  09:36.900   69.450s
+09_temple_of_artemis 09:37.700  10:48.400   70.700s
+10_hanging_gardens 10:49.200  12:12.275   83.075s
+11_outro         12:13.075  12:25.175   12.100s
+
+TOTAL            12:25.175  (745.175s)
