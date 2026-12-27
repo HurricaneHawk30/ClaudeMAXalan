@@ -1,0 +1,16 @@
+Forbidden Earth - video34 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:29.075   29.075s
+01_arizona       00:29.875  01:36.950   67.075s
+02_nepal         01:37.750  02:41.125   63.375s
+03_eucla         02:41.925  03:51.150   69.225s
+04_chatham_islands 03:51.950  04:57.000   65.050s
+05_lord_howe     04:57.800  05:59.375   61.575s
+06_xinjiang      06:00.175  06:58.150   57.975s
+07_rjukan        06:58.950  08:14.000   75.050s
+08_utqiagvik     08:14.800  09:24.500   69.700s
+09_south_pole    09:25.300  10:42.925   77.625s
+10_samoa         10:43.725  12:14.625   90.900s
+11_outro         12:15.425  12:28.275   12.850s
+
+TOTAL            12:28.275  (748.275s)

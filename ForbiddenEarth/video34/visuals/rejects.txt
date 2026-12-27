@@ -1,0 +1,5 @@
+euc_01 ISS coast, place not stated
+euc_02 open ocean bloom, place not stated
+sam_01 radar interferogram, hard to read
+sam_03 the Moon, not Samoa
+utq_04 people's legs close to camera
