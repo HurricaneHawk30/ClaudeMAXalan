@@ -3024,3 +3024,184 @@
 
 **Попутно:** в коммитах video30–32 по ошибке оказались папки превью поиска (`src/*/c_*`, ~113 МБ). Я снял их с отслеживания (`git rm --cached`), на диске файлы остались. В истории ветки они сохраняются.
 
+
+## 41. Полное видео video33 + обложка — TODO
+
+Видео 33: **10 Wonders of the World That Vanished**. Выход — вторник, 5 января; видео нужно к 4 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 41–44 по порядку.
+
+Текст: `ForbiddenEarth/video33/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video33/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Пальмира и Бамиан: уничтожение — одной нейтральной фразой, без кадров взрывов и людей.
+- Юаньминъюань — нейтрально, без оценок.
+- Гравюры XVI–XVIII вв. (Heemskerck, Фишер фон Эрлах) — это реконструкции художников, не выдавать их за фото.
+- Главный приём — BUILT → GONE: шкала лет от постройки до исчезновения, контур чуда «осыпается», янтарная строка `STOOD FOR … YEARS`; у Висячих садов счётчик сбивается в `????` и строка `DID IT EVER EXIST?`.
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `porcelain_tower` | Porcelain Tower of Nanjing, China |
+| `old_summer_palace` | Old Summer Palace, China |
+| `temple_of_bel` | Temple of Bel, Syria |
+| `bamiyan` | Buddhas of Bamiyan, Afghanistan |
+| `halicarnassus` | Mausoleum at Halicarnassus, Turkey |
+| `zeus_olympia` | Statue of Zeus at Olympia, Greece |
+| `colossus_rhodes` | Colossus of Rhodes, Greece |
+| `lighthouse_alexandria` | Lighthouse of Alexandria, Egypt |
+| `temple_of_artemis` | Temple of Artemis at Ephesus, Turkey |
+| `hanging_gardens` | Hanging Gardens of Babylon, Iraq |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны конкретные коллекции и номера LoC); если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video32/visuals/work/seg` и кадры карт video32. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «226», «280», «305», «350», «356», «435», «475», «550», «1303», «1400s», «1431», «1480», «1494», «1707», «1801», «1856», «1860», «1950s», «1994», «2001», «2015», «2020», «2025»), фонемы (Nanjing, Nieuhof, Taiping, Yuanmingyuan, Elgin, Palmyra, Bamiyan, Halicarnassus, Mausolus, Artemisia, Bodrum, Phidias, Helios, Pliny, Pharos, Qaitbay, Ephesus, Croesus, Herostratus, Nebuchadnezzar, Euphrates, Herodotus, Dalley, Nineveh, Sennacherib, Assyrian, Giza — проверить на слух; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video33/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video33/render/review_720p.mp4` (до 45 МБ), `video33/render/contact_sheet_full.jpg`;
+- `video33/visuals/credits.txt` и `video33/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video33/youtube/chapters.txt`: `0:00 Intro`, `#10 Porcelain Tower of Nanjing, China`, `#9 Old Summer Palace, China`, `#8 Temple of Bel, Syria`, `#7 Buddhas of Bamiyan, Afghanistan`, `#6 Mausoleum at Halicarnassus, Turkey`, `#5 Statue of Zeus at Olympia, Greece`, `#4 Colossus of Rhodes, Greece`, `#3 Lighthouse of Alexandria, Egypt`, `#2 Temple of Artemis at Ephesus, Turkey`, `#1 Hanging Gardens of Babylon, Iraq`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video33/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–32 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video33/video33.mp4.partNN`, рядом `video33.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 42. Полное видео video34 + обложка — TODO
+
+Видео 34: **10 Places Where Time Is Broken**. Выход — четверг, 7 января; видео нужно к 6 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 41–44 по порядку.
+
+Текст: `ForbiddenEarth/video34/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video34/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Синьцзян — только история о часовых поясах: природа и город общим планом, без политики.
+- Навахо и хопи — без церемоний и деревень хопи; путаница — свойство карты, не людей.
+- Диомид (v24), Лонгйир (v23), Вилья-Лас-Эстрельяс (v23) уже были — не брать.
+- Главный приём — «СЛОМАННЫЕ ЧАСЫ»: полоса из двух циферблатов (UTC слева, место справа), правые часы прыгают/отстают/двоятся, затем янтарная строка вроде `UTC +5:45`; в №1 лист календаря `30` вырывается — `DEC 30, 2011: DELETED`.
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `arizona` | Arizona, USA |
+| `nepal` | Nepal |
+| `eucla` | Eucla, Australia |
+| `chatham_islands` | Chatham Islands, New Zealand |
+| `lord_howe` | Lord Howe Island, Australia |
+| `xinjiang` | Xinjiang, China |
+| `rjukan` | Rjukan, Norway |
+| `utqiagvik` | Utqiagvik, Alaska, USA |
+| `south_pole` | South Pole, Antarctica |
+| `samoa` | Samoa |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны конкретные коллекции и номера LoC); если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video33/visuals/work/seg` и кадры карт video33. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «1877», «1890s», «1892», «1913», «1920s», «1928», «1956», «1967», «1986», «1994», «2011», «2013», «2016», «2027», «2083»), фонемы (Navajo, Hopi, Greenwich, Kathmandu, Gauri, Shankar, Bikram, Sambat, Eucla, Eyre, Nullarbor, Caiguna, Chatham, Moriori, Rekohu, Howe, Xinjiang, Urumqi, Rjukan, Eyde, Utqiagvik, Inupiat, Inupiaq, Amundsen, McMurdo, Samoa, Tokelau, Kiribati — проверить на слух; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video34/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video34/render/review_720p.mp4` (до 45 МБ), `video34/render/contact_sheet_full.jpg`;
+- `video34/visuals/credits.txt` и `video34/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video34/youtube/chapters.txt`: `0:00 Intro`, `#10 Arizona, USA`, `#9 Nepal`, `#8 Eucla, Australia`, `#7 Chatham Islands, New Zealand`, `#6 Lord Howe Island, Australia`, `#5 Xinjiang, China`, `#4 Rjukan, Norway`, `#3 Utqiagvik, Alaska, USA`, `#2 South Pole, Antarctica`, `#1 Samoa`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video34/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–32 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video34/video34.mp4.partNN`, рядом `video34.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 43. Полное видео video35 + обложка — TODO
+
+Видео 35: **10 Places With Curses People Still Fear**. Выход — суббота, 9 января; видео нужно к 8 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 41–44 по порядку.
+
+Текст: `ForbiddenEarth/video35/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video35/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Никогда не утверждать, что проклятия реальны.
+- Без мумий, останков и черепов крупно (Тутанхамон, Тимур, Казимир IV).
+- Улуру и Пеле — уважительно, без людей на скале.
+- Вавель — числа погибших не показывать на плашках.
+- Главный приём — досье LEGEND / EVIDENCE: падает треснувший янтарный штамп `LEGEND` со строкой легенды, затем серая плашка `STILL OBEYED`, потом белая карточка `EVIDENCE` с фактом и янтарная строка-вердикт (все строки — в `visuals_plan.md`).
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `busby_chair` | Busby's Stoop Chair, Thirsk, England |
+| `shakespeare_grave` | Shakespeare's grave, Stratford-upon-Avon, England |
+| `petrified_forest` | Petrified Forest National Park, USA |
+| `pele_rocks` | Hawaii Volcanoes National Park, USA |
+| `uluru` | Uluru, Australia |
+| `white_house` | White House, USA |
+| `hope_diamond` | Hope Diamond, Washington, USA |
+| `wawel` | Wawel Cathedral, Kraków, Poland |
+| `valley_of_kings` | Valley of the Kings, Egypt |
+| `gur_e_amir` | Gur-e-Amir, Samarkand, Uzbekistan |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны конкретные коллекции и номера LoC); если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video34/visuals/work/seg` и кадры карт video34. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «1405», «1492», «1616», «1700s», «1702», «1811», «1840», «1900s», «1922», «1923», «1931», «1939», «1941», «1942», «1958», «1970s», «1973», «1978», «1980», «1981», «1985», «2000», «2002», «2016», «2019», «2020», «2025»), фонемы (Thirsk, Busby, Busby's, Avon, charnel, Kilauea, Pele, Hilo, Uluru, Anangu, Tecumseh, Shawnee, Tippecanoe, Cartier, Evalyn, McLean, Wawel, Kraków, Casimir, Veit, Stoss, Jagiellons, Bolesław, Smyk, Aspergillus, flavus, Luxor, Carnarvon, Tutankhamun, Tutankhamun's, Gur-e-Amir, Samarkand, Timur, Timur's, Tamerlane, Gerasimov, Mikhail, leukemia, asperigimycins — проверить на слух; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video35/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video35/render/review_720p.mp4` (до 45 МБ), `video35/render/contact_sheet_full.jpg`;
+- `video35/visuals/credits.txt` и `video35/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video35/youtube/chapters.txt`: `0:00 Intro`, `#10 Busby's Stoop Chair, Thirsk, England`, `#9 Shakespeare's grave, Stratford-upon-Avon, England`, `#8 Petrified Forest National Park, USA`, `#7 Hawaii Volcanoes National Park, USA`, `#6 Uluru, Australia`, `#5 White House, USA`, `#4 Hope Diamond, Washington, USA`, `#3 Wawel Cathedral, Kraków, Poland`, `#2 Valley of the Kings, Egypt`, `#1 Gur-e-Amir, Samarkand, Uzbekistan`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video35/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–32 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video35/video35.mp4.partNN`, рядом `video35.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 44. Полное видео video36 + обложка — TODO
+
+Видео 36: **10 Deadliest Mountains on Earth**. Выход — воскресенье, 10 января; видео нужно к 9 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 41–44 по порядку.
+
+Текст: `ForbiddenEarth/video36/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video36/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Без тел, пострадавших и спасработ; современных погибших не называть и не показывать.
+- 1936 на Эйгере — без имён и без известного фото.
+- Шерпы и непальские гиды — уважительно.
+- Главный приём — высотомер + шкала опасности: силуэт горы растёт под счётчик высоты в футах, на общей шкале остаются засечки прошлых гор, внизу янтарная строка `KILLER: …`; у пяти гималайских вершин — полоска «смертей на восхождения» (1:40, 1:4 и т. п.).
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `mount_washington` | Mount Washington, USA |
+| `mont_blanc` | Mont Blanc, France and Italy |
+| `matterhorn` | Matterhorn, Switzerland and Italy |
+| `eiger` | Eiger North Face, Switzerland |
+| `denali` | Denali, USA |
+| `everest` | Mount Everest, Nepal and China |
+| `kangchenjunga` | Kangchenjunga, Nepal and India |
+| `nanga_parbat` | Nanga Parbat, Pakistan |
+| `k2` | K2, Pakistan and China |
+| `annapurna` | Annapurna, Nepal |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны конкретные коллекции и номера LoC); если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Если кадров по месту мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video35/visuals/work/seg` и кадры карт video35. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «12», «14», «16», «1849», «1865», «1905», «1934», «1936», «1937», «1938», «1950», «1953», «1955», «1967», «1990», «2003», «2008», «2012», «2014», «2017», «2019», «2021», «2023», «2025»), фонемы (Goûter, Couloir, Mont, Blanc, Zermatt, Whymper, Matterhorn, Eiger, Grindelwald, Nordwand, Mordwand, Denali, Wilcox, Khumbu, Icefall, Sherpa, Sherpas, Nepali, Kangchenjunga, Sikkim, Nanga, Parbat, Rupal, Karakoram, serac, Annapurna's, Annapurna, Himalayas, Himalayan, Fahrenheit, monsoon — проверить на слух; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video36/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video36/render/review_720p.mp4` (до 45 МБ), `video36/render/contact_sheet_full.jpg`;
+- `video36/visuals/credits.txt` и `video36/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video36/youtube/chapters.txt`: `0:00 Intro`, `#10 Mount Washington, USA`, `#9 Mont Blanc, France and Italy`, `#8 Matterhorn, Switzerland and Italy`, `#7 Eiger North Face, Switzerland`, `#6 Denali, USA`, `#5 Mount Everest, Nepal and China`, `#4 Kangchenjunga, Nepal and India`, `#3 Nanga Parbat, Pakistan`, `#2 K2, Pakistan and China`, `#1 Annapurna, Nepal`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video36/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–32 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video36/video36.mp4.partNN`, рядом `video36.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.

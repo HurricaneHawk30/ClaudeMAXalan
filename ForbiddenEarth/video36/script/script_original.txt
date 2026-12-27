@@ -1,0 +1,95 @@
+=== 00_hook ===
+Some mountains kill with height. Others kill with wind, falling rock, or snow that comes down without warning. Every mountain on this list takes lives in its own way. There is a peak in New Hampshire, barely six thousand feet high, where the wind once hit two hundred and thirty-one miles per hour. There is a mountain in Pakistan where thirty-one people died before anyone reached the top. And at number one: a mountain far deadlier than Everest.
+
+=== 01_mount_washington ===
+Number ten. Mount Washington, USA.
+
+Mount Washington, in New Hampshire, is the highest peak in the northeastern United States. But it is only about six thousand three hundred feet tall. In summer, you can even drive to the top.
+
+The killer here is the wind. Several storm tracks meet over this mountain, and the range stands right in their path. On April 12, 1934, the summit observatory measured a gust of two hundred and thirty-one miles per hour. For more than sixty years, it was the fastest wind ever recorded on Earth. In February 2023, the wind chill at the top fell to minus one hundred and eight degrees Fahrenheit, a record for the United States.
+
+The weather can turn in minutes, even in summer. Since 1849, more than one hundred and sixty people have died on Mount Washington and its neighboring peaks, many from cold and exposure, sometimes only a few miles from a parking lot.
+
+=== 02_mont_blanc ===
+Number nine. Mont Blanc, France and Italy.
+
+Mont Blanc is the highest mountain in Western Europe, at about fifteen thousand eight hundred feet. Every summer, around twenty thousand people try to climb it. Most take the Goûter route, and that route crosses a steep, narrow gully called the Grand Couloir.
+
+The killer here is falling rock. As the sun warms the mountain, the ice that holds the stones in place melts, and rocks crash down the gully without warning. Most fall between late morning and afternoon, so climbers try to cross early and fast. The French press calls it the corridor of death.
+
+The numbers back that up. Between 1990 and 2017, mountain police recorded more than one hundred deaths and about two hundred and thirty injuries in and around this one gully. Scientists say melting permafrost is making it worse. Since 2019, climbers on this route have needed a booked place in a mountain hut, partly because of the danger.
+
+=== 03_matterhorn ===
+Number eight. The Matterhorn, Switzerland and Italy.
+
+With its sharp pyramid shape, the Matterhorn may be the most famous mountain in the world. It rises about fourteen thousand seven hundred feet above the Swiss village of Zermatt.
+
+Its story began with a tragedy. On July 14, 1865, a party of seven, led by the Englishman Edward Whymper, finally reached the summit. On the way down, one man slipped and pulled others with him. The rope snapped. Four of the seven fell. Only three came home.
+
+Since then, more than five hundred people have died here. The killer is the descent. The rock is steep and loose, the routes are crowded, and tired climbers lose their footing or their way on the long climb down. And the mountain itself is crumbling. In July 2003, during a heat wave, a huge slab of rock broke off the main Swiss ridge, and about ninety climbers had to be flown off by helicopter.
+
+=== 04_eiger ===
+Number seven. The Eiger North Face, Switzerland.
+
+Above the village of Grindelwald rises a wall of rock and ice nearly six thousand feet high. In German, north face is Nordwand. Climbers changed one letter and called it the Mordwand, the murder wall.
+
+The killer here is the wall itself. It gets little sun, and it is raked by falling stones and sudden storms. In July 1936, four young climbers tried it, and a storm trapped them high on the face. Rescuers came out through a hole in a railway tunnel that runs inside the mountain, and got within a few yards of the last survivor. But they could not reach him. All four died, while people far below followed the drama through telescopes.
+
+In July 1938, a team of four finally climbed the face. In all, more than seventy climbers have died on or around this wall. And trains still run through the tunnel, just behind it.
+
+=== 05_denali ===
+Number six. Denali, USA.
+
+Denali, in Alaska, is the highest mountain in North America, at about twenty thousand three hundred feet. From base to summit, it rises about eighteen thousand feet, one of the biggest rises of any mountain on land.
+
+The killer here is cold, made worse by where the mountain stands. Denali lies far to the north. Near the poles, the atmosphere is thinner, so the air at the top holds less oxygen than at the same height in the Himalayas. Storms blow in fast, and temperatures can fall to forty degrees below zero.
+
+In July 1967, a team of twelve, known as the Wilcox expedition, was caught high on the mountain by a storm that lasted about six days. Experts later estimated that winds near the summit were well over one hundred miles per hour. Seven of the twelve never came home. In all, more than one hundred and thirty people have died on Denali.
+
+=== 06_everest ===
+Number five. Mount Everest, Nepal and China.
+
+At about twenty-nine thousand feet, Everest is the highest mountain on Earth. More than three hundred and thirty people have died on it, more than on any other peak.
+
+High up lies what climbers call the death zone. Near the summit, each breath holds only about a third of the oxygen it would at sea level, and the body slowly begins to fail. On the Nepal side, the route crosses the Khumbu Icefall, a moving river of ice with deep cracks and towers that can collapse at any moment. In 2014, an avalanche there killed sixteen Nepali mountain workers in a single morning.
+
+So why is Everest only number five? Because so many people climb it. There have been more than thirteen thousand summits, roughly one death for every forty. Fixed ropes, bottled oxygen, good forecasts and skilled Sherpa guides make it far safer than its neighbors. The mountains still to come have smaller crowds, and much worse odds.
+
+=== 07_kangchenjunga ===
+Number four. Kangchenjunga, Nepal and India.
+
+Kangchenjunga is the third-highest mountain on Earth, at about twenty-eight thousand two hundred feet, on the border of Nepal and the Indian state of Sikkim. Its name is usually translated as the Five Treasures of the Great Snow.
+
+The killers here are avalanches and weather. The mountain is huge and remote, it is hit hard by monsoon storms, and its long routes cross slopes loaded with snow. The first serious attempt, in 1905, ended when an avalanche killed four men. Even today, roughly one climber dies for every ten to thirteen who reach the top, several times Everest's rate.
+
+But this mountain is also sacred. In 1955, a British team made the first ascent. They had promised the ruler of Sikkim that they would not stand on the very top, so they stopped a few steps short. Many climbers since have kept that tradition, out of respect for the people who worship the mountain as a guardian spirit.
+
+=== 08_nanga_parbat ===
+Number three. Nanga Parbat, Pakistan.
+
+Nanga Parbat stands at the western end of the Himalayas, about twenty-six thousand seven hundred feet high. On its southern side is the Rupal Face, which rises about fifteen thousand feet above its base, one of the biggest mountain walls in the world.
+
+Climbers call it the Killer Mountain. In 1934, a German expedition was caught by a storm high on the ridge. By the end, ten men were dead, six of them Sherpas. In 1937, an avalanche buried a camp at night, and all sixteen men inside were killed. By the time anyone reached the summit, in 1953, thirty-one people had already died here.
+
+The killer is sheer scale: giant faces, deep snow, avalanches, and storms that pin climbers down for days. More than eighty people have died here, and for much of its history, about one climber died for every five who reached the top.
+
+=== 09_k2 ===
+Number two. K2, Pakistan and China.
+
+K2 is the second-highest mountain on Earth, about twenty-eight thousand two hundred and fifty feet tall, in the Karakoram range. In 1953, an American climber called it a savage mountain that tries to kill you. The name stuck.
+
+The killer here is the Bottleneck. High on the main route, climbers squeeze up a narrow gully of snow and ice, right below a hanging cliff of ice called a serac. If a piece breaks off, there is almost nowhere to go. In 2008, falling ice and accidents around the Bottleneck took eleven lives in about two days. For decades, roughly one climber died for every four who reached the summit. Today it is closer to one in ten, still several times worse than Everest.
+
+K2 was the last of the great eight-thousand-meter peaks never climbed in winter. Then, on January 16, 2021, ten Nepali climbers walked the final steps together, singing their national anthem, and stood on the summit as one team.
+
+=== 10_annapurna ===
+Number one. Annapurna, Nepal.
+
+Annapurna's main summit, in central Nepal, is only the tenth-highest mountain on Earth, about twenty-six thousand five hundred feet high. But in 1950, it became the first mountain over eight thousand meters ever climbed. A French team reached the top, and their leader came home with frostbite so severe that he lost most of his fingers and toes.
+
+The killer here is avalanches. Its slopes are covered in hanging glaciers and towers of ice, and even the usual routes cross ground swept by avalanches that can fall at any hour.
+
+For decades, Annapurna had the worst record of all the great Himalayan peaks. By 2012, only one hundred and ninety-one people had reached its summit, and NASA put its death rate at about thirty-two percent, roughly one death for every three climbers who made it. By early 2025, there had been seventy-five deaths for about five hundred and sixty summits, about one for every seven or eight. That is still more than five times Everest's rate, and the highest of all the fourteen giants.
+
+=== 11_outro ===
+Ten mountains, and ten different ways a mountain can take a life. And yet, every year, climbers go back to all of them. Which one would you dare to climb? Tell us in the comments. And subscribe, so you don't miss the next story from Forbidden Earth.
