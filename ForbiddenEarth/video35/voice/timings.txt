@@ -1,0 +1,16 @@
+Forbidden Earth - video35 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:28.425   28.425s
+01_busby_chair   00:29.225  01:31.250   62.025s
+02_shakespeare_grave 01:32.050  02:38.250   66.200s
+03_petrified_forest 02:39.050  03:45.875   66.825s
+04_pele_rocks    03:46.675  04:49.325   62.650s
+05_uluru         04:50.125  05:55.175   65.050s
+06_white_house   05:55.975  07:15.300   79.325s
+07_hope_diamond  07:16.100  08:26.050   69.950s
+08_wawel         08:26.850  09:38.825   71.975s
+09_valley_of_kings 09:39.625  10:49.800   70.175s
+10_gur_e_amir    10:50.600  12:17.125   86.525s
+11_outro         12:17.925  12:30.575   12.650s
+
+TOTAL            12:30.575  (750.575s)

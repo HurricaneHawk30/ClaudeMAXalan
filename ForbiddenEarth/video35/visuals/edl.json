@@ -1,0 +1,2460 @@
+{
+ "duration": 750.575,
+ "audio": "../voice/full.mp3",
+ "shots": [
+  {
+   "src": "src/valley_of_kings/val_01.jpg",
+   "t0": 0.0,
+   "t1": 10.96,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0,
+   "xout": 0.3
+  },
+  {
+   "src": "src/valley_of_kings/val_03.jpg",
+   "t0": 10.96,
+   "t1": 16.9,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.06,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "crop": [
+    0.05,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "src/hope_diamond/hop_02.jpg",
+   "t0": 16.9,
+   "t1": 21.78,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.06,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3
+  },
+  {
+   "src": "src/gur_e_amir/gur_03.jpg",
+   "t0": 21.78,
+   "t1": 24.36,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "inset": true
+  },
+  {
+   "src": "maps/war_1941.jpg",
+   "t0": 24.36,
+   "t1": 29.225,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.05,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.3,
+   "xout": 0.3,
+   "inset": false
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_busby_chair",
+   "num": "#10",
+   "name": "BUSBY'S STOOP CHAIR",
+   "sub": "THIRSK, ENGLAND",
+   "t0": 29.225,
+   "t1": 32.35,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_busby_chair",
+   "t0": 32.35,
+   "t1": 35.85,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/busby_chair/bus_01.jpg",
+   "t0": 35.85,
+   "t1": 47.09,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/busby_chair/bus_02.jpg",
+   "t0": 47.09,
+   "t1": 58.33,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_busby_chair/0102.jpg",
+   "t0": 58.33,
+   "t1": 63.949999999999996,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_busby_chair/0098.jpg",
+   "t0": 63.949999999999996,
+   "t1": 69.57,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/busby_chair/bus_03.jpg",
+   "t0": 69.57,
+   "t1": 80.81,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/busby_chair/bus_04.jpg",
+   "t0": 80.81,
+   "t1": 92.05,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_shakespeare_grave",
+   "num": "#9",
+   "name": "SHAKESPEARE'S GRAVE",
+   "sub": "STRATFORD-UPON-AVON, ENGLAND",
+   "t0": 92.05,
+   "t1": 95.175,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_shakespeare_grave",
+   "t0": 95.175,
+   "t1": 98.675,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/shakespeare_grave/sha_01.jpg",
+   "t0": 98.675,
+   "t1": 107.3,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/shakespeare_grave/sha_02.jpg",
+   "t0": 107.3,
+   "t1": 115.925,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/shakespeare_grave/sha_03.jpg",
+   "t0": 115.925,
+   "t1": 124.55000000000001,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.085,
+    0.1,
+    0.475,
+    0.88
+   ]
+  },
+  {
+   "src": "src/shakespeare_grave/sha_04.jpg",
+   "t0": 124.55000000000001,
+   "t1": 133.175,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.085,
+    0.1,
+    0.475,
+    0.88
+   ]
+  },
+  {
+   "src": "maps/frames_shakespeare_grave/0102.jpg",
+   "t0": 133.175,
+   "t1": 137.4875,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_shakespeare_grave/0098.jpg",
+   "t0": 137.4875,
+   "t1": 141.8,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/shakespeare_grave/sha_05.jpg",
+   "t0": 141.8,
+   "t1": 150.425,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/shakespeare_grave/sha_06.jpg",
+   "t0": 150.425,
+   "t1": 159.05,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_petrified_forest",
+   "num": "#8",
+   "name": "PETRIFIED FOREST",
+   "sub": "ARIZONA, USA",
+   "t0": 159.05,
+   "t1": 162.175,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_petrified_forest",
+   "t0": 162.175,
+   "t1": 165.675,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/petrified_forest/pet_01.jpg",
+   "t0": 165.675,
+   "t1": 175.84166666666667,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/petrified_forest/pet_03.jpg",
+   "t0": 175.84166666666667,
+   "t1": 186.00833333333335,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/petrified_forest/pet_04.jpg",
+   "t0": 186.00833333333335,
+   "t1": 196.175,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_petrified_forest/0102.jpg",
+   "t0": 196.175,
+   "t1": 201.25833333333333,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_petrified_forest/0098.jpg",
+   "t0": 201.25833333333333,
+   "t1": 206.34166666666667,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/petrified_forest/pet_05.jpg",
+   "t0": 206.34166666666667,
+   "t1": 216.50833333333333,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/petrified_forest/pet_06.jpg",
+   "t0": 216.50833333333333,
+   "t1": 226.675,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_pele_rocks",
+   "num": "#7",
+   "name": "HAWAII VOLCANOES",
+   "sub": "HAWAII, USA",
+   "t0": 226.675,
+   "t1": 229.8,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_pele_rocks",
+   "t0": 229.8,
+   "t1": 233.3,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/pele_rocks/pel_01.jpg",
+   "t0": 233.3,
+   "t1": 242.77083333333334,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/pele_rocks/pel_02.jpg",
+   "t0": 242.77083333333334,
+   "t1": 252.24166666666667,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/pele_rocks/pel_03.jpg",
+   "t0": 252.24166666666667,
+   "t1": 261.7125,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_pele_rocks/0102.jpg",
+   "t0": 261.7125,
+   "t1": 266.44791666666663,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_pele_rocks/0098.jpg",
+   "t0": 266.44791666666663,
+   "t1": 271.18333333333334,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/pele_rocks/pel_06.jpg",
+   "t0": 271.18333333333334,
+   "t1": 280.6541666666667,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/pele_rocks/pel_07.jpg",
+   "t0": 280.6541666666667,
+   "t1": 290.125,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.085,
+    0.1,
+    0.475,
+    0.88
+   ]
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_uluru",
+   "num": "#6",
+   "name": "ULURU",
+   "sub": "AUSTRALIA",
+   "t0": 290.125,
+   "t1": 293.25,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_uluru",
+   "t0": 293.25,
+   "t1": 296.75,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/uluru/ulu_01.jpg",
+   "t0": 296.75,
+   "t1": 304.153125,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/uluru/ulu_01.jpg",
+   "t0": 304.153125,
+   "t1": 311.55625,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "frames": "maps/frames_uluru",
+   "t0": 311.55625,
+   "t1": 318.959375,
+   "f0": 104,
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/uluru/ulu_01.jpg",
+   "t0": 318.959375,
+   "t1": 326.3625,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_uluru/0102.jpg",
+   "t0": 326.3625,
+   "t1": 332.285,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_uluru/0098.jpg",
+   "t0": 332.285,
+   "t1": 338.20750000000004,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_uluru/0104.jpg",
+   "t0": 338.20750000000004,
+   "t1": 344.13,
+   "move": {
+    "s0": 1.08,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.55
+    ],
+    "c1": [
+     0.33,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_uluru/0100.jpg",
+   "t0": 344.13,
+   "t1": 350.0525,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_uluru/0103.jpg",
+   "t0": 350.0525,
+   "t1": 355.975,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_white_house",
+   "num": "#5",
+   "name": "THE WHITE HOUSE",
+   "sub": "WASHINGTON, D.C., USA",
+   "t0": 355.975,
+   "t1": 359.1,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_white_house",
+   "t0": 359.1,
+   "t1": 362.6,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/white_house/whi_01.jpg",
+   "t0": 362.6,
+   "t1": 373.1,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/white_house/whi_02.jpg",
+   "t0": 373.1,
+   "t1": 383.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/white_house/whi_03.jpg",
+   "t0": 383.6,
+   "t1": 394.1,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/white_house/whi_04.jpg",
+   "t0": 394.1,
+   "t1": 404.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_white_house/0102.jpg",
+   "t0": 404.6,
+   "t1": 409.85,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_white_house/0098.jpg",
+   "t0": 409.85,
+   "t1": 415.1,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/white_house/whi_05.jpg",
+   "t0": 415.1,
+   "t1": 425.6,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/white_house/whi_06.jpg",
+   "t0": 425.6,
+   "t1": 436.1,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.085,
+    0.1,
+    0.475,
+    0.88
+   ]
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_hope_diamond",
+   "num": "#4",
+   "name": "THE HOPE DIAMOND",
+   "sub": "WASHINGTON, USA",
+   "t0": 436.1,
+   "t1": 439.225,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_hope_diamond",
+   "t0": 439.225,
+   "t1": 442.725,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hope_diamond/hop_01.jpg",
+   "t0": 442.725,
+   "t1": 450.740625,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hope_diamond/hop_01.jpg",
+   "t0": 450.740625,
+   "t1": 458.75625,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hope_diamond/hop_02.jpg",
+   "t0": 458.75625,
+   "t1": 466.771875,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hope_diamond/hop_02.jpg",
+   "t0": 466.771875,
+   "t1": 474.7875,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hope_diamond/0102.jpg",
+   "t0": 474.7875,
+   "t1": 480.13125,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hope_diamond/0098.jpg",
+   "t0": 480.13125,
+   "t1": 485.475,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_hope_diamond/0104.jpg",
+   "t0": 485.475,
+   "t1": 490.81875,
+   "move": {
+    "s0": 1.08,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.55
+    ],
+    "c1": [
+     0.33,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hope_diamond/hop_03.jpg",
+   "t0": 490.81875,
+   "t1": 498.834375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/hope_diamond/hop_03.jpg",
+   "t0": 498.834375,
+   "t1": 506.85,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_wawel",
+   "num": "#3",
+   "name": "WAWEL CATHEDRAL",
+   "sub": "KRAK\u00d3W, POLAND",
+   "t0": 506.85,
+   "t1": 509.975,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_wawel",
+   "t0": 509.975,
+   "t1": 513.475,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/wawel/waw_01.jpg",
+   "t0": 513.475,
+   "t1": 522.9250000000001,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/wawel/waw_02.jpg",
+   "t0": 522.9250000000001,
+   "t1": 532.375,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.085,
+    0.1,
+    0.475,
+    0.88
+   ]
+  },
+  {
+   "src": "src/wawel/waw_03.jpg",
+   "t0": 532.375,
+   "t1": 541.825,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.12,
+    "c0": [
+     0.35,
+     0.5
+    ],
+    "c1": [
+     0.65,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/wawel/waw_04.jpg",
+   "t0": 541.825,
+   "t1": 551.275,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_wawel/0102.jpg",
+   "t0": 551.275,
+   "t1": 556.0,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_wawel/0098.jpg",
+   "t0": 556.0,
+   "t1": 560.725,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/wawel/waw_05.jpg",
+   "t0": 560.725,
+   "t1": 570.175,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/wawel/waw_06.jpg",
+   "t0": 570.175,
+   "t1": 579.625,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_valley_of_kings",
+   "num": "#2",
+   "name": "THE VALLEY OF THE KINGS",
+   "sub": "EGYPT",
+   "t0": 579.625,
+   "t1": 582.75,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_valley_of_kings",
+   "t0": 582.75,
+   "t1": 586.25,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/valley_of_kings/val_01.jpg",
+   "t0": 586.25,
+   "t1": 592.685,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/valley_of_kings/val_01.jpg",
+   "t0": 592.685,
+   "t1": 599.12,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/valley_of_kings/val_02.jpg",
+   "t0": 599.12,
+   "t1": 605.5550000000001,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/valley_of_kings/val_02.jpg",
+   "t0": 605.5550000000001,
+   "t1": 611.99,
+   "move": {
+    "s0": 1.3,
+    "s1": 1.45,
+    "c0": [
+     0.5,
+     0.45
+    ],
+    "c1": [
+     0.5,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_valley_of_kings/0102.jpg",
+   "t0": 611.99,
+   "t1": 618.425,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_valley_of_kings/0098.jpg",
+   "t0": 618.425,
+   "t1": 624.86,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/valley_of_kings/val_03.jpg",
+   "t0": 624.86,
+   "t1": 631.2950000000001,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.05,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "src/valley_of_kings/val_03.jpg",
+   "t0": 631.2950000000001,
+   "t1": 637.73,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.3,
+     0.45
+    ],
+    "c1": [
+     0.55,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.05,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "src/valley_of_kings/val_04.jpg",
+   "t0": 637.73,
+   "t1": 644.165,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.35
+    ],
+    "c1": [
+     0.5,
+     0.6
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.085,
+    0.1,
+    0.475,
+    0.88
+   ]
+  },
+  {
+   "src": "src/valley_of_kings/val_04.jpg",
+   "t0": 644.165,
+   "t1": 650.6,
+   "move": {
+    "s0": 1.35,
+    "s1": 1.35,
+    "c0": [
+     0.7,
+     0.55
+    ],
+    "c1": [
+     0.45,
+     0.55
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.085,
+    0.1,
+    0.475,
+    0.88
+   ]
+  },
+  {
+   "card": true,
+   "bg_map": "maps/frames_gur_e_amir",
+   "num": "#1",
+   "name": "GUR-E-AMIR",
+   "sub": "SAMARKAND, UZBEKISTAN",
+   "t0": 650.6,
+   "t1": 653.725,
+   "xin": 0.5,
+   "xout": 0.5
+  },
+  {
+   "frames": "maps/frames_gur_e_amir",
+   "t0": 653.725,
+   "t1": 657.225,
+   "xin": 0.5,
+   "xout": 0.6
+  },
+  {
+   "src": "src/gur_e_amir/gur_01.jpg",
+   "t0": 657.225,
+   "t1": 667.1287500000001,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "crop": [
+    0.03,
+    0.0,
+    0.97,
+    1.0
+   ]
+  },
+  {
+   "src": "src/gur_e_amir/gur_02.jpg",
+   "t0": 667.1287500000001,
+   "t1": 677.0325,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/frames_gur_e_amir/0102.jpg",
+   "t0": 677.0325,
+   "t1": 681.984375,
+   "move": {
+    "s0": 1.1,
+    "s1": 1.0,
+    "c0": [
+     0.33,
+     0.5
+    ],
+    "c1": [
+     0.33,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "maps/frames_gur_e_amir/0098.jpg",
+   "t0": 681.984375,
+   "t1": 686.93625,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.33,
+     0.45
+    ],
+    "c1": [
+     0.33,
+     0.45
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6
+  },
+  {
+   "src": "src/gur_e_amir/gur_04.jpg",
+   "t0": 686.93625,
+   "t1": 696.84,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/gur_e_amir/gur_05.jpg",
+   "t0": 704.78,
+   "t1": 715.8283333333333,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.1,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/gur_e_amir/gur_06.jpg",
+   "t0": 715.8283333333333,
+   "t1": 726.8766666666667,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.08,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "src/gur_e_amir/gur_07.jpg",
+   "t0": 726.8766666666667,
+   "t1": 737.925,
+   "move": {
+    "s0": 1.12,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": true
+  },
+  {
+   "src": "maps/war_1941.jpg",
+   "t0": 696.84,
+   "t1": 704.78,
+   "move": {
+    "s0": 1.0,
+    "s1": 1.04,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0.6,
+   "inset": false
+  },
+  {
+   "src": "src/gur_e_amir/gur_03.jpg",
+   "t0": 737.925,
+   "t1": 750.575,
+   "move": {
+    "s0": 1.06,
+    "s1": 1.0,
+    "c0": [
+     0.5,
+     0.5
+    ],
+    "c1": [
+     0.5,
+     0.5
+    ]
+   },
+   "xin": 0.6,
+   "xout": 0,
+   "inset": false
+  }
+ ],
+ "overlays": [
+  {
+   "type": "stamp",
+   "t0": 2.5,
+   "t1": 10.760000000000002,
+   "tleg": 2.7
+  },
+  {
+   "type": "prop",
+   "kind": "chair",
+   "t0": 11.06,
+   "t1": 16.7
+  },
+  {
+   "type": "prop",
+   "kind": "parcel",
+   "t0": 17.0,
+   "t1": 21.580000000000002,
+   "tstamp": 18.099999999999998,
+   "labels": [
+    [
+     "$2.44",
+     19.299999999999997,
+     [
+      40,
+      30
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "brand",
+   "t0": 25.36,
+   "t1": 28.925,
+   "fin": 0.6,
+   "fout": 0.4
+  },
+  {
+   "type": "prop",
+   "kind": "chair",
+   "t0": 40.06,
+   "t1": 43.779999999999994,
+   "text": "OUT OF REACH"
+  },
+  {
+   "type": "prop",
+   "kind": "chair",
+   "t0": 72.54,
+   "t1": 78.0,
+   "text": "HUNG UP \u00b7 1978"
+  },
+  {
+   "type": "dossier",
+   "t0": 51.22,
+   "t1": 91.55,
+   "tleg": 51.32,
+   "tstill": 72.54,
+   "tevi": 80.82,
+   "tver": 87.48,
+   "legend": "SIT IN IT AND DIE",
+   "still": "HUNG ON A MUSEUM WALL SINCE 1978",
+   "evidence": "MACHINE-TURNED SPINDLES \u00b7 MADE c.1840",
+   "verdict": "VERDICT: THE CHAIR IS TOO YOUNG"
+  },
+  {
+   "type": "tag",
+   "text": "1702 \u00b7 WWII \u00b7 1970s \u00b7 1978",
+   "t0": 59.08,
+   "t1": 72.24000000000001,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "badge",
+   "text": "THE CHAIR NOBODY SITS IN",
+   "t0": 29.625,
+   "t1": 35.75,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#10",
+   "text": "BUSBY'S STOOP CHAIR, THIRSK, ENGLAND",
+   "t0": 35.95,
+   "t1": 91.25
+  },
+  {
+   "type": "prop",
+   "kind": "epitaph",
+   "t0": 107.52,
+   "t1": 116.86,
+   "lines": [
+    "GOOD FREND FOR IESVS SAKE FORBEARE,",
+    "TO DIGG THE DVST ENCLOASED HEARE.",
+    "BLESTE BE Y MAN Y SPARES THES STONES,",
+    "AND CVRST BE HE Y MOVES MY BONES."
+   ],
+   "cps": 26
+  },
+  {
+   "type": "prop",
+   "kind": "radar",
+   "t0": 128.64,
+   "t1": 147.98,
+   "tpatch": 139.68
+  },
+  {
+   "type": "dossier",
+   "t0": 113.16000000000001,
+   "t1": 158.55,
+   "tleg": 113.26,
+   "tstill": 124.12,
+   "tevi": 139.68,
+   "tver": 150.58,
+   "legend": "CURSED BE HE THAT MOVES MY BONES",
+   "still": "GRAVE NEVER OPENED",
+   "evidence": "2016 RADAR: DISTURBANCE AT HEAD END",
+   "verdict": "VERDICT: UNSOLVED"
+  },
+  {
+   "type": "badge",
+   "text": "DO NOT MOVE MY BONES",
+   "t0": 92.45,
+   "t1": 98.575,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#9",
+   "text": "SHAKESPEARE'S GRAVE, STRATFORD-UPON-AVON, ENGLAND",
+   "t0": 98.77499999999999,
+   "t1": 158.25
+  },
+  {
+   "type": "prop",
+   "kind": "letters",
+   "t0": 189.12,
+   "t1": 214.18,
+   "target": "CONSCIENCE PILE",
+   "caption": "CONSCIENCE LETTERS",
+   "n": 30,
+   "every": 0.45,
+   "stone": true
+  },
+  {
+   "type": "dossier",
+   "t0": 184.42000000000002,
+   "t1": 226.175,
+   "tleg": 184.52,
+   "tstill": 189.12,
+   "tevi": 214.38,
+   "tver": 221.83999999999997,
+   "legend": "TAKE A STONE, LOSE YOUR LUCK",
+   "still": "CONSCIENCE LETTERS EVERY YEAR",
+   "evidence": "\"A TON A MONTH\" = MYTH",
+   "verdict": "VERDICT: GUILT, NOT A CURSE"
+  },
+  {
+   "type": "badge",
+   "text": "THE CONSCIENCE PILE",
+   "t0": 159.45000000000002,
+   "t1": 165.57500000000002,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#8",
+   "text": "PETRIFIED FOREST, ARIZONA, USA",
+   "t0": 165.775,
+   "t1": 225.875
+  },
+  {
+   "type": "prop",
+   "kind": "letters",
+   "t0": 258.28,
+   "t1": 265.22,
+   "target": "HILO",
+   "caption": "ROCKS MAILED BACK",
+   "n": 16,
+   "every": 0.35,
+   "stone": true
+  },
+  {
+   "type": "dossier",
+   "t0": 248.36,
+   "t1": 289.625,
+   "tleg": 248.46,
+   "tstill": 258.28,
+   "tevi": 271.08,
+   "tver": 283.74,
+   "legend": "PELE PUNISHES ROCK THIEVES",
+   "still": "ROCKS MAILED BACK TO HILO",
+   "evidence": "NOT IN THE OLD ORAL TRADITIONS",
+   "verdict": "VERDICT: A MODERN LEGEND"
+  },
+  {
+   "type": "badge",
+   "text": "PELE'S ROCKS",
+   "t0": 227.07500000000002,
+   "t1": 233.20000000000002,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#7",
+   "text": "HAWAII VOLCANOES, HAWAII, USA",
+   "t0": 233.4,
+   "t1": 289.325
+  },
+  {
+   "type": "prop",
+   "kind": "letters",
+   "t0": 316.58,
+   "t1": 329.72,
+   "target": "ULURU",
+   "caption": "SORRY ROCKS",
+   "n": 20,
+   "every": 0.35,
+   "stone": true
+  },
+  {
+   "type": "dossier",
+   "t0": 321.71999999999997,
+   "t1": 355.475,
+   "tleg": 321.82,
+   "tstill": 323.3,
+   "tevi": 339.42,
+   "tver": 350.64,
+   "legend": "SORRY ROCKS",
+   "still": "ONE PACKAGE A DAY",
+   "evidence": "CLIMB CLOSED \u00b7 26 OCT 2019",
+   "verdict": "VERDICT: RESPECT, NOT A CURSE"
+  },
+  {
+   "type": "tag",
+   "text": "1985 \u00b7 LAND HANDED BACK",
+   "t0": 343.98,
+   "t1": 350.64,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "badge",
+   "text": "SORRY ROCKS",
+   "t0": 290.525,
+   "t1": 296.65,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#6",
+   "text": "ULURU, AUSTRALIA",
+   "t0": 296.85,
+   "t1": 355.175
+  },
+  {
+   "type": "years",
+   "t0": 366.58,
+   "t1": 435.5,
+   "items": [
+    [
+     1840,
+     "HARRISON",
+     373.1,
+     "red"
+    ],
+    [
+     1860,
+     "LINCOLN",
+     376.72,
+     "red"
+    ],
+    [
+     1880,
+     "GARFIELD",
+     377.42,
+     "red"
+    ],
+    [
+     1900,
+     "McKINLEY",
+     378.22,
+     "red"
+    ],
+    [
+     1920,
+     "HARDING",
+     379.02000000000004,
+     "red"
+    ],
+    [
+     1940,
+     "F. ROOSEVELT",
+     379.82,
+     "red"
+    ],
+    [
+     1960,
+     "KENNEDY",
+     381.62,
+     "red"
+    ],
+    [
+     1980,
+     "REAGAN",
+     415.3,
+     "green"
+    ],
+    [
+     2000,
+     "FINISHED TERM",
+     425.97999999999996,
+     "green"
+    ],
+    [
+     2020,
+     "FINISHED TERM",
+     426.78,
+     "green"
+    ]
+   ]
+  },
+  {
+   "type": "dossier",
+   "t0": 366.47999999999996,
+   "t1": 435.6,
+   "tleg": 366.58,
+   "tstill": 383.14,
+   "tevi": 403.16,
+   "tver": 421.34,
+   "legend": "ELECTED IN A ZERO YEAR = DIES IN OFFICE",
+   "still": "7 PRESIDENTS \u00b7 1840\u20131960",
+   "evidence": "NO RECORD FROM 1811 \u00b7 RIPLEY'S 1931",
+   "verdict": "VERDICT: PATTERN BROKEN 3 TIMES"
+  },
+  {
+   "type": "tag",
+   "text": "TIPPECANOE \u00b7 1811",
+   "t0": 396.6,
+   "t1": 402.96000000000004,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "badge",
+   "text": "THE ZERO-YEAR CURSE",
+   "t0": 356.375,
+   "t1": 362.5,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#5",
+   "text": "THE WHITE HOUSE, WASHINGTON, D.C., USA",
+   "t0": 362.70000000000005,
+   "t1": 435.3
+  },
+  {
+   "type": "prop",
+   "kind": "parcel",
+   "t0": 489.42,
+   "t1": 501.64,
+   "tstamp": 490.22,
+   "labels": [
+    [
+     "INSURED $1,000,000",
+     493.58,
+     [
+      40,
+      30
+     ]
+    ],
+    [
+     "POSTAGE $2.44",
+     496.56,
+     [
+      40,
+      440
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "dossier",
+   "t0": 455.4,
+   "t1": 506.45000000000005,
+   "tleg": 455.5,
+   "tstill": 501.84,
+   "tevi": 489.62,
+   "tver": 503.64,
+   "legend": "RUIN FOR EVERY OWNER",
+   "still": "MILLIONS WALK PAST IT EVERY YEAR",
+   "evidence": "MAILED 1958 \u00b7 POSTAGE $2.44",
+   "verdict": "VERDICT: A SALES STORY"
+  },
+  {
+   "type": "tag",
+   "text": "45.52 CARATS",
+   "t0": 444.28,
+   "t1": 455.3,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "badge",
+   "text": "MAILED FOR $2.44",
+   "t0": 436.5,
+   "t1": 442.625,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#4",
+   "text": "THE HOPE DIAMOND, WASHINGTON, USA",
+   "t0": 442.82500000000005,
+   "t1": 506.05
+  },
+  {
+   "type": "prop",
+   "kind": "spores",
+   "t0": 555.9200000000001,
+   "t1": 565.42,
+   "caption": "ASPERGILLUS FLAVUS"
+  },
+  {
+   "type": "dossier",
+   "t0": 545.92,
+   "t1": 569.8599999999999,
+   "tleg": 546.02,
+   "tstill": 547.52,
+   "tevi": 556.22,
+   "tver": 566.5,
+   "legend": "CURSE OF THE JAGIELLONS",
+   "still": "TOMB OPENED 1973",
+   "evidence": "ASPERGILLUS FLAVUS FOUND",
+   "verdict": "VERDICT: A FUNGUS, NOT A KING"
+  },
+  {
+   "type": "tag",
+   "text": "2025 \u00b7 LEUKEMIA CELLS \u00b7 LAB ONLY",
+   "t0": 570.06,
+   "t1": 579.025,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "badge",
+   "text": "THE CURSE OF THE JAGIELLONS",
+   "t0": 507.25,
+   "t1": 513.375,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#3",
+   "text": "WAWEL CATHEDRAL, KRAK\u00d3W, POLAND",
+   "t0": 513.575,
+   "t1": 578.825
+  },
+  {
+   "type": "prop",
+   "kind": "headline",
+   "t0": 615.88,
+   "t1": 620.72
+  },
+  {
+   "type": "dossier",
+   "t0": 615.98,
+   "t1": 650.1,
+   "tleg": 616.08,
+   "tstill": 617.58,
+   "tevi": 623.5,
+   "tver": 640.2,
+   "legend": "THE PHARAOH'S CURSE",
+   "still": "CARNARVON DIED APRIL 1923",
+   "evidence": "CARTER LIVED TO 1939 \u00b7 AVG AGE ~70",
+   "verdict": "VERDICT: NO EXCESS DEATHS"
+  },
+  {
+   "type": "tag",
+   "text": "NOV 1922 \u00b7 APR 1923 \u00b7 1939",
+   "t0": 591.12,
+   "t1": 612.84,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "badge",
+   "text": "THE PHARAOH'S CURSE",
+   "t0": 580.025,
+   "t1": 586.15,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#2",
+   "text": "THE VALLEY OF THE KINGS, EGYPT",
+   "t0": 586.35,
+   "t1": 649.8000000000001
+  },
+  {
+   "type": "dossier",
+   "t0": 684.12,
+   "t1": 737.425,
+   "tleg": 684.22,
+   "tstill": 693.96,
+   "tevi": 723.3,
+   "tver": 731.82,
+   "legend": "WHOEVER OPENS IT UNLEASHES WAR",
+   "still": "OPENED ~20 JUNE 1941",
+   "evidence": "INVASION 22 JUNE 1941 \u00b7 PLANNED FOR MONTHS",
+   "verdict": "VERDICT: A COINCIDENCE IN TIME",
+   "tleg2": 696.94
+  },
+  {
+   "type": "tag",
+   "text": "LATE 1942 \u00b7 REBURIED \u00b7 STALINGRAD",
+   "t0": 704.88,
+   "t1": 715.3199999999999,
+   "fin": 0.4,
+   "fout": 0.3
+  },
+  {
+   "type": "badge",
+   "text": "DON'T OPEN THE TOMB",
+   "t0": 651.0,
+   "t1": 657.125,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "type": "lower",
+   "num": "#1",
+   "text": "GUR-E-AMIR, SAMARKAND, UZBEKISTAN",
+   "t0": 657.325,
+   "t1": 737.125
+  },
+  {
+   "type": "endcard",
+   "t0": 738.425,
+   "t1": 750.575,
+   "fin": 1.2,
+   "fout": 0.6
+  }
+ ]
+}
