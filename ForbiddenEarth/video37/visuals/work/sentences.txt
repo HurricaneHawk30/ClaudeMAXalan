@@ -1,0 +1,132 @@
+   0.00    4.78 Some cities are famous for their history. These ten are famous for their pollution.
+   5.62   13.50 Smoke, soot, toxic rivers and mountains of trash. And in every one of them, millions of ordinary people still live, work and breathe.
+  14.24   18.72 There is a city where black soot started falling from the sky and kept falling for years.
+  19.44   22.92 There is a river that a major bank once called the dirtiest in the world.
+  22.92   28.92 And at number one, a city less than an hour from Delhi with air even worse than Delhi's.
+  31.94   38.82 Linfun lies in Shanxi Province, in the heart of China's coal country.
+  39.90   45.96 Mines, coke ovens and power plants surround the city, and for years the air was thick with coal smoke.
+  46.70   51.72 In 2007, it appeared on a famous list of the most polluted places on Earth.
+  51.72   56.84 Reporters wrote that clothes hung outside turned black before they could dry.
+  57.84   62.12 China's own environment agency said Linfun had the worst air in the country.
+  63.66   69.54 Then the city tried to clean up. Old coke ovens were shut down and the skies began to improve.
+  70.90   78.16 But the story was not over. From April 2017, someone kept tampering with the city's official air monitors.
+  78.16   86.06 Investigators found it had happened more than 100 times in a single year to make the air look cleaner than it was.
+  86.86   96.20 16 people were punished. And in 2018, Linfun still ranked last for air quality among 169 Chinese cities.
+  97.96  100.22 9. Port Harcourt, Nigeria
+ 101.38  108.32 Port Harcourt was once known as the Garden City for its tall palm trees and green open spaces.
+ 109.12  113.68 Today it is the center of Nigeria's oil industry, in the Niger Delta.
+ 114.50  120.90 In 2013, the Niger Delta was named one of the 10 worst toxic pollution threats in the world.
+ 121.98  127.54 In November 2016, people woke up to find their city covered in black dust.
+ 128.32  134.78 Soot settled on cars, floors, and window sills. Laundry hung outside turned dark.
+ 135.42  138.96 Some residents said they found black traces when they blew their noses.
+ 140.50  144.32 Where does it come from? People blame illegal oil refining.
+ 144.32  150.80 Crude oil is stolen from pipelines and cooked in drums over open fires to make cheap fuel.
+ 151.60  157.46 Gas flares, burning tires, and the destruction of illegal refinery camps add more smoke.
+ 158.28  166.56 Years later, in 2021, an investigation found that the soot was still falling, and the activities behind it were still common.
+ 168.26  171.88 8. The Ríachuelo, Buenos Aires, Argentina
+ 173.04  177.28 Buenos Aires is one of the most beautiful cities in South America,
+ 177.80  185.18 but along its southern edge runs a small river about 40 miles long called the Matanz Ríachuelo.
+ 185.74  191.54 Near its mouth stand the colorful houses of La Boca. Millions of people live in its basin.
+ 192.50  196.54 For more than a century, factories used the river as a drain.
+ 197.42  200.92 Tanneries, chemical plants, and sewage poured into it.
+ 201.38  206.04 In 2013, it was named one of the 10 most polluted places in the world.
+ 206.84  210.90 Tests found heavy metals like lead and mercury above safe limits.
+ 211.62  216.78 One diver said going down to the riverbed was like sinking into thick black yogurt.
+ 218.14  222.98 In 1993, the government approved a three-year plan to clean it up.
+ 223.54  224.78 It never really started.
+ 225.56  234.00 Then, in 2008, after a case brought by local residents, Argentina's Supreme Court ordered the government to fix the river,
+ 234.64  237.14 recognizing their right to a healthy environment.
+ 237.92  239.80 The work goes on to this day.
+ 241.80  244.48 7. The Chitarum River, Indonesia
+ 245.42  251.78 The Chitarum is the longest river in West Java, about 170 miles long.
+ 252.38  257.68 It flows past the city of Bondo and feeds three big hydroelectric dams.
+ 258.48  265.16 Its water irrigates huge rice fields, and the reservoir it feeds supplies most of the capital's water.
+ 266.00  268.34 Millions of people depend on it every day.
+ 269.16  276.08 But around 2,000 factories, many of them making textiles, have been dumping waste into it.
+ 276.78  281.18 Dyes and chemicals turned the water strange colors, and in some stretches,
+ 281.82  286.32 floating trash covered the surface so thickly that you could barely see the river.
+ 287.72  294.18 In 2008, the Asian Development Bank approved a loan of $500 million to clean it up
+ 294.18  297.28 and called the Chitarum the world's dirtiest river.
+ 297.28  304.56 Ten years later, in February 2018, Indonesia's president launched a seven-year cleanup plan
+ 304.56  308.36 and sent about 7,000 soldiers to help clear the river.
+ 309.24  311.54 Progress has been real, but slow.
+ 313.92  316.18 6. Agbagh Bloshi, Accra, Ghana
+ 317.46  322.96 Agbagh Bloshi sits on the Corle lagoon, near the center of Ghana's capital, Accra.
+ 322.96  327.68 For years, it was the country's largest site for electronic waste.
+ 328.42  334.90 Old phones, computers and car parts arrived here, some from Europe and some from Africa's own cities.
+ 335.66  341.80 One study estimated the site received about 15,000 tons of electronic waste every year.
+ 343.36  347.94 Thousands of workers made a living here by taking old devices apart by hand.
+ 347.94  355.66 To get the copper out of cables, they burned off the plastic in open fires, often fed with old tires.
+ 356.56  359.56 Thick black smoke hung over the area day and night.
+ 360.98  362.60 The poison went into everything.
+ 363.24  368.20 In 2019, scientists tested chicken eggs from free-range hens nearby.
+ 368.96  376.64 One egg held about 220 times the amount of dioxins that European food safety experts consider safe.
+ 376.64  383.08 In July 2021, the government began to clear the site, but the work did not vanish.
+ 384.10  387.48 Workers were still burning cables near the lagoon two years later.
+ 389.70  391.24 5. Dhaka, Bangladesh
+ 392.74  397.86 Dhaka is one of the most crowded cities on Earth, and its air is among the worst.
+ 398.54  403.90 In 2025, only Delhi had dirtier air among the world's capital cities.
+ 403.90  407.98 Bangladesh was the second most polluted country on Earth.
+ 409.56  412.18 But Dhaka's most famous pollution came from leather.
+ 412.92  419.14 In the neighborhood of Hazaribagh, about 150 tanneries were packed into just 50 acres.
+ 419.94  423.86 Up to 95% of all tanneries in Bangladesh were here.
+ 424.52  429.52 In 2013, it was named one of the 10 worst toxic places in the world.
+ 430.50  432.38 Here is the shocking part.
+ 432.92  439.64 Every day, the tanneries poured about 21,600 cubic meters of untreated waste into the Burigunga River.
+ 440.32  447.18 That is more than eight Olympic swimming pools of toxic water every single day, full of chromium and acids.
+ 447.92  454.92 In 2017, the tanneries were finally moved to a new industrial park outside the city, at Savar.
+ 454.92  459.68 But reports say the pollution moved with them into another river.
+ 461.96  463.38 4. Lahore, Pakistan
+ 464.72  473.38 Lahore is Pakistan's second largest city, home to about 13 million people with grand old mosques, gardens, and forts.
+ 473.94  477.34 But every autumn, a thick gray smog settles over it.
+ 477.94  484.34 Smoke from burning crop fields, traffic, factories, and brick kilns gets trapped close to the ground by cold,
+ 484.34  485.50 still air.
+ 487.12  490.42 In early November 2024, it got worse than ever.
+ 491.18  496.84 One monitor in Lahore recorded a reading of nearly 1,900 on the air quality index.
+ 497.50  501.46 On that scale, anything above 300 is already hazardous.
+ 502.44  510.26 Satellites could see the smog from space, a gray blanket stretching across Pakistan's Punjab province and into India.
+ 511.40  519.54 Schools were closed, parks, zoos, and museums were shut, and offices were told to send people home to work.
+ 520.36  525.10 Across the province, tens of thousands of people were treated for breathing problems.
+ 525.68  530.28 And in 2025, Pakistan was named the most polluted country on Earth.
+ 532.58  533.98 3. Delhi, India
+ 535.04  540.86 Delhi is home to about 30 million people if you count the whole metropolitan area.
+ 541.46  544.06 It is also the world's most polluted capital.
+ 544.76  554.84 In 2025, it held that title for the eighth year in a row, with air more than 16 times dirtier than the safe level set by the World Health Organization.
+ 556.14  558.20 Every winter, the problem peaks.
+ 559.24  567.34 Farmers in nearby states burn the stubble left in their fields, cars and trucks fill the roads, and dust rises from building sites.
+ 568.26  573.40 Cold air traps it all over the city, and the sun turns into a pale orange disk.
+ 574.94  577.30 But Delhi has another kind of dirt too, garbage.
+ 577.98  581.38 On the city's eastern edge rises the Ghazipur landfill.
+ 581.38  586.04 It opened in 1984, and it was already full by 2002.
+ 586.88  588.18 But the trucks kept coming.
+ 588.90  598.66 By 2019, the pile had grown to about 213 feet, almost as tall as the Kutub Minar, the city's famous medieval tower.
+ 600.46  602.50 2. Bernahat, India
+ 603.92  607.48 Bernahat is a small town most people have never heard of.
+ 607.48  617.16 It sits on the border of two Indian states, Meghalaya and Assam, along the busy highway that links the cities of Guwahati and Shillong.
+ 617.94  623.06 Not long ago, this was mostly countryside, famous for beetle nut farms.
+ 624.58  626.08 Then the factories arrived.
+ 626.78  633.58 Since the late 1990s, Bernahat has become an industrial hub, with about 80 industries today.
+ 633.58  639.06 Smoke from their chimneys mixes with dust and exhaust from traffic on the highway.
+ 640.70  646.48 In 2024, a global air quality report named Bernahat the most polluted city in the world.
+ 647.14  650.78 Its air was more than 25 times dirtier than the safe level.
+ 651.56  655.90 Local officials disputed the figure and blamed factories across the state border.
+ 656.48  660.80 But in 2025, it was still the third most polluted city on earth.
+ 660.80  668.76 Local health records showed cases of respiratory infections rising by more than three quarters in just two years.
+ 670.98  672.34 1. Loni, India
+ 673.48  681.22 Loni is a fast-growing industrial town in Uttar Pradesh, less than an hour's drive from the center of Delhi.
+ 682.08  684.78 Around 700,000 people live here.
+ 684.78  692.26 And according to the 2025 World Air Quality Report, it has the dirtiest air of any city on earth.
+ 693.84  700.24 Its average level of fine particles was 112.5 micrograms per cubic meter.
+ 700.84  705.54 That is more than 22 times the safe limit set by the World Health Organization,
+ 706.12  708.74 and almost a quarter higher than the year before.
+ 709.40  711.74 It beat even its famous neighbor, Delhi.
+ 711.74  714.76 There is no single villain.
+ 715.70  722.22 Factory fumes, traffic exhaust, construction dust and broken, unpaved roads all add to the haze.
+ 722.94  725.60 In winter, cold air traps it close to the ground.
+ 726.40  730.46 Local doctors say they see more children with breathing problems every year.
+ 731.12  733.38 The people of Loni did not choose this air.
+ 733.88  737.82 But cities that once looked hopeless have shown that skies can be cleaned.
+ 739.40  746.80 10 cities and 10 different kinds of dirt, smoke, soot, toxic rivers, e-waste and mountains of trash.
+ 747.78  751.44 Behind everyone are people who deserve clean air and clean water.
+ 752.16  753.84 Which of these surprised you most?
+ 754.48  759.62 Tell us in the comments and subscribe so you don't miss the next story from Forbidden Earth.

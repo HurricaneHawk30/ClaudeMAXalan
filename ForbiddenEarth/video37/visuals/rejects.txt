@@ -1,0 +1,9 @@
+agb_01 not Accra (inland river and fields; the folder note names Accra but the frame does not show it)
+cit_05 a cargo spacecraft, not Jakarta
+dha_04 SWOT chart with legends and insets
+lon_02 night horizon and stars, no city visible
+lah_07 a man close in the foreground
+ria_05 unpacking a tractor, unrelated to the river
+por_01 MISR multi-panel strip, unreadable once cropped
+agb_03 MISR multi-panel strip, unreadable once cropped
+cit_03 tall false-colour strip, renders as stacked tiles

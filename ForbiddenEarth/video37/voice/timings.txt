@@ -1,0 +1,16 @@
+Forbidden Earth - video37 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:29.725   29.725s
+01_linfen        00:30.525  01:36.850   66.325s
+02_port_harcourt 01:37.650  02:47.275   69.625s
+03_riachuelo     02:48.075  04:00.475   72.400s
+04_citarum       04:01.275  05:12.275   71.000s
+05_agbogbloshie  05:13.075  06:28.075   75.000s
+06_dhaka         06:28.875  07:40.175   71.300s
+07_lahore        07:40.975  08:51.025   70.050s
+08_delhi         08:51.825  09:59.375   67.550s
+09_byrnihat      10:00.175  11:09.375   69.200s
+10_loni          11:10.175  12:18.650   68.475s
+11_outro         12:19.450  12:40.375   20.925s
+
+TOTAL            12:40.375  (760.375s)
