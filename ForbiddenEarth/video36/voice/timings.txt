@@ -1,0 +1,16 @@
+Forbidden Earth - video36 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:29.025   29.025s
+01_mount_washington 00:29.825  01:35.300   65.475s
+02_mont_blanc    01:36.100  02:44.825   68.725s
+03_matterhorn    02:45.625  03:50.650   65.025s
+04_eiger         03:51.450  04:54.100   62.650s
+05_denali        04:54.900  06:01.850   66.950s
+06_everest       06:02.650  07:10.375   67.725s
+07_kangchenjunga 07:11.175  08:20.875   69.700s
+08_nanga_parbat  08:21.675  09:27.850   66.175s
+09_k2            09:28.650  10:40.175   71.525s
+10_annapurna     10:40.975  11:56.675   75.700s
+11_outro         11:57.475  12:13.775   16.300s
+
+TOTAL            12:13.775  (733.775s)
