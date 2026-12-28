@@ -1,0 +1,16 @@
+Forbidden Earth - video40 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:29.950   29.950s
+01_port_arthur   00:30.750  01:39.725   68.975s
+02_robben_island 01:40.525  02:51.000   70.475s
+03_rikers_island 02:51.800  04:01.975   70.175s
+04_bang_kwang    04:02.775  05:11.975   69.200s
+05_devils_island 05:12.775  06:30.875   78.100s
+06_petak_island  06:31.675  07:46.425   74.750s
+07_black_dolphin 07:47.225  08:57.725   70.500s
+08_alcatraz      08:58.525  10:15.500   76.975s
+09_cecot         10:16.300  11:27.900   71.600s
+10_adx_florence  11:28.700  12:43.650   74.950s
+11_outro         12:44.450  13:05.300   20.850s
+
+TOTAL            13:05.300  (785.300s)
