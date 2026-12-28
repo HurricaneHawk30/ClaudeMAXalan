@@ -1,0 +1,16 @@
+Forbidden Earth - video38 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:28.450   28.450s
+01_bakken        00:29.250  01:33.725   64.475s
+02_blackpool     01:34.525  02:42.600   68.075s
+03_action_park   02:43.400  03:53.275   69.875s
+04_energylandia  03:54.075  05:06.575   72.500s
+05_nagashima     05:07.375  06:13.125   65.750s
+06_great_adventure 06:13.925  07:26.975   73.050s
+07_cedar_point   07:27.775  08:41.325   73.550s
+08_the_strat     08:42.125  09:48.800   66.675s
+09_ferrari_world 09:49.600  10:57.175   67.575s
+10_qiddiya       10:57.975  12:10.950   72.975s
+11_outro         12:11.750  12:30.850   19.100s
+
+TOTAL            12:30.850  (750.850s)

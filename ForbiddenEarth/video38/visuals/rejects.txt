@@ -1,0 +1,12 @@
+nag_02 typhoon over the Pacific, not the bay
+nag_03 typhoon over the Pacific, not the bay
+bak_03 duplicate of bak_01
+bak_07 stereo card
+bla_07 stereo card
+ced_09 false-colour farmland, not Cedar Point
+qid_01 composite chart panels
+str_04 casino neon sign (logo)
+str_10 two-panel Landsat comparison
+ene_04 false-colour forest, not Zator
+act_04 shop sign with a business name
+gre_06 unclear location (looks like Cape Cod)

@@ -17,7 +17,7 @@ TOKEN = re.compile(r"(?<![\w.])\d[\d]*(?:\.\d+)?(?:st|nd|rd|th|s)?\b")
 PHON = {"Bakken":"bˈɑkən","Pjerrot":"pjɛɹˈɑt","Piil":"pˈil","Rutschebanen":"ɹˈuʧəbˌɑnən","Energylandia":"ˌɛnəɹʤilˈændiə","Zator":"zˈɑtɔɹ",
   "Kraków":"kɹˈɑkuf","Zadra":"zˈɑdɹə","Hyperion":"hIpˈɪɹiən","Nagashima":"nˌɑɡəʃˈimə","Kuwana":"kuwˈɑnə","Nagoya":"nəɡˈYə","Kingda":"kˈɪŋdə","Ka":"kˈɑ",
   "Toro":"tˈOɹO","Sandusky":"səndˈʌski","Yas":"jˈæs","Abu":"ˈɑbu","Dhabi":"dˈɑbi","Ferrari":"fəɹˈɑɹi","Rossa":"ɹˈOsə","Monza":"mˈɑnzə",
-  "Qiddiya":"kɪdˈiə","Riyadh":"ɹijˈɑd","Tuwaiq":"tuwˈAk","Maxim":"mˈæksɪm"}
+  "Qiddiya":"kɪdˈiə","Riyadh":"ɹijˈɑd","Tuwaiq":"tuwˈAk","Maxim":"mˈæksɪm","dives":"dˈIvz"}
 NAME = re.compile(r"\b(" + "|".join(PHON) + r")\b")
 
 def parse(path):
