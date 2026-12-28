@@ -3406,3 +3406,185 @@
 - `video36/thumbnail.jpg`.
 
 Склейка частей проверена по хешу (8c912f8e…). Папки превью `src/*/c_*` не закоммичены.
+
+## 45. Полное видео video37 + обложка
+
+Видео 37: **10 Dirtiest Cities on Earth**. Выход — вторник, 12 января; видео нужно к 11 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 45–48 по порядку.
+
+Текст: `ForbiddenEarth/video37/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video37/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Злодей — загрязнение, а не люди: жителей, рабочих свалок, кожевен и нелегальной переработки нефти не показывать крупно и не выставлять «грязными» или униженными.
+- Без больных, детей в больницах, людей в масках крупным планом; частных лиц не называть и не показывать.
+- Фото агентств (Reuters, AP, Getty) со свалок и рек не брать — только PD и открытые лицензии.
+- Главный приём — фильтр + лимит ВОЗ: круглый фильтр справа «пачкается» частицами, над ним метка типа грязи (`AIR`, `SOOT`, `RIVER`, `E-WASTE`, `TANNERY WASTE`, `LANDFILL`), под ним янтарная полоса растёт до кратности лимита ВОЗ (`×16`, `×25`, `×22`) или янтарный счётчик главного факта; у Delhi, Byrnihat и Loni шкалы остаются стопкой.
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `linfen` | Linfen, China |
+| `port_harcourt` | Port Harcourt, Nigeria |
+| `riachuelo` | The Riachuelo, Buenos Aires, Argentina |
+| `citarum` | The Citarum River, Indonesia |
+| `agbogbloshie` | Agbogbloshie, Accra, Ghana |
+| `dhaka` | Dhaka, Bangladesh |
+| `lahore` | Lahore, Pakistan |
+| `delhi` | Delhi, India |
+| `byrnihat` | Byrnihat, India |
+| `loni` | Loni, India |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, EPA, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны конкретные коллекции LoC и снимки NASA Earth Observatory / Worldview / ISS, Landsat); если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Для Byrnihat, Loni, Port Harcourt и Citarum фото, скорее всего, будет мало — карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video36/visuals/work/seg` и кадры карт video36. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «1984», «1990s», «1993», «2002», «2007», «2008», «2013», «2016», «2017», «2018», «2019», «2021», «2024», «2025»), фонемы (Linfen, Shanxi, Harcourt, Niger, Buenos, Aires, Riachuelo, Matanza, Boca, Citarum, Bandung, Agbogbloshie, Accra, Korle, dioxins, Dhaka's, Dhaka, Hazaribagh, Buriganga, Savar, Lahore, Punjab, Delhi's, Delhi, Ghazipur, Qutub, Minar, Byrnihat, Meghalaya, Assam, Guwahati, Shillong, betel, Loni, Uttar, Pradesh, micrograms — проверить на слух; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video37/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video37/render/review_720p.mp4` (до 45 МБ), `video37/render/contact_sheet_full.jpg`;
+- `video37/visuals/credits.txt` и `video37/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video37/youtube/chapters.txt`: `0:00 Intro`, `#10 Linfen, China`, `#9 Port Harcourt, Nigeria`, `#8 The Riachuelo, Buenos Aires, Argentina`, `#7 The Citarum River, Indonesia`, `#6 Agbogbloshie, Accra, Ghana`, `#5 Dhaka, Bangladesh`, `#4 Lahore, Pakistan`, `#3 Delhi, India`, `#2 Byrnihat, India`, `#1 Loni, India`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video37/youtube/thumbnail.jpg` (большой текст `WORSE THAN DELHI`, янтарная строка `THE WORLD'S DIRTIEST AIR, 2025`).
+
+**5. Доставка** — как для видео 25–36 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video37/video37.mp4.partNN`, рядом `video37.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами (особенно имена Agbogbloshie, Riachuelo, Byrnihat, Hazaribagh, Buriganga, Qutub Minar), где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 46. Полное видео video38 + обложка
+
+Видео 38: **10 Most Extreme Amusement Parks on Earth**. Выход — четверг, 14 января; видео нужно к 13 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 45–48 по порядку.
+
+Текст: `ForbiddenEarth/video38/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video38/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Без аварий, пострадавших, скорой и мемориалов; погибших в Action Park не называть и не показывать — только число в тексте.
+- Action Park: не брать кадры из документального фильма HBO «Class Action Park»; Cannonball Loop, бассейн и Alpine Slide — схемой-анимацией или общими планами территории.
+- Падение башни Kingda Ka — не брать новостные видео, только анимация приёма (силуэт складывается, засечка 456 FT становится серой).
+- Главный приём — профиль горки + билет рекорда: белый профиль аттракциона, по нему бежит точка под счётчик скорости, на общей линейке высоты 0–700 ft остаются засечки прошлых горок (для The Strat шкала временно растягивается до 1 200 ft), на «The killer fact» выезжает янтарный билет с текстом из колонки «Плашка».
+- Без портретов и крупных лиц (посетители — только мелкие фигуры), без логотипов парков крупно, без водяных знаков, без кадров из фильмов и сериалов, без рекламных фото с сайтов парков, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `bakken` | Bakken, Denmark |
+| `blackpool` | Blackpool Pleasure Beach, England |
+| `action_park` | Action Park, USA |
+| `energylandia` | Energylandia, Poland |
+| `nagashima` | Nagashima Spa Land, Japan |
+| `great_adventure` | Six Flags Great Adventure, USA |
+| `cedar_point` | Cedar Point, USA |
+| `the_strat` | The Strat, USA |
+| `ferrari_world` | Ferrari World, United Arab Emirates |
+| `qiddiya` | Six Flags Qiddiya City, Saudi Arabia |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны конкретные коллекции: LoC Photochrom для Bakken/Klampenborg и Blackpool, Detroit Publishing для Cedar Point, Carol M. Highsmith для Лас-Вегаса и Нью-Джерси, NASA ISS / Earth Observatory для Абу-Даби, Эр-Рияда и уступа Тувайк, Нагои, Кракова, Лас-Вегаса ночью; USGS/NAIP аэрофото для Vernon и Jackson, NJ). Если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. По современным паркам (Energylandia, Nagashima, Ferrari World, Qiddiya, Action Park) свободных кадров, скорее всего, мало — тогда карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video37/visuals/work/seg` и кадры карт video37. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «1», «2», «28», «31», «1583», «1870», «1892», «1896», «1904», «1923», «1932», «1978», «1985», «1989», «1994», «1996», «2000», «2003», «2005», «2006», «2009», «2010», «2014», «2024», «2025», «2026»; замены PRE: «SkyJump» → «Sky Jump», «nine Gs» → «nine gees»), фонемы (Bakken, Pjerrot, Piil, Rutschebanen, Energylandia, Zator, Kraków, Zadra, Hyperion, Nagashima, Kuwana, Nagoya, Kingda, Ka, Toro, Sandusky, Yas, Abu, Dhabi, Ferrari, Rossa, Monza, Qiddiya, Riyadh, Tuwaiq, Maxim — проверить на слух; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Отдельно послушать «Top Thrill 2» (должно звучать «Top Thrill two»), «Steel Dragon 2000» («two thousand»), «four point eight G». Результат в `video38/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video38/render/review_720p.mp4` (до 45 МБ), `video38/render/contact_sheet_full.jpg`;
+- `video38/visuals/credits.txt` и `video38/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video38/youtube/chapters.txt`: `0:00 Intro`, `#10 Bakken, Denmark`, `#9 Blackpool Pleasure Beach, England`, `#8 Action Park, USA`, `#7 Energylandia, Poland`, `#6 Nagashima Spa Land, Japan`, `#5 Six Flags Great Adventure, USA`, `#4 Cedar Point, USA`, `#3 The Strat, USA`, `#2 Ferrari World, United Arab Emirates`, `#1 Six Flags Qiddiya City, Saudi Arabia`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video38/youtube/thumbnail.jpg` (кадр — уступ Тувайк с нарисованной в коде линией-горкой, обрывающейся вниз; текст `OFF A CLIFF`, янтарная строка `155 MPH · 640 FT`).
+
+**5. Доставка** — как для видео 25–32 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video38/video38.mp4.partNN`, рядом `video38.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 47. Полное видео video39 + обложка
+
+Видео 39: **10 Most Poisonous Animals on Earth**. Выход — суббота, 16 января; видео нужно к 15 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 45–48 по порядку.
+
+Текст: `ForbiddenEarth/video39/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video39/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Без укусов, ран, пострадавших, больниц и мёртвых животных; жертв не называть и не показывать.
+- Змеи, пауки, скорпион — только спокойные кадры в природе или старые иллюстрации, без «нападения» и без открытой пасти рядом с человеком.
+- Народ эмбера (Колумбия) — уважительно, людей не показывать; учёных — без портретов.
+- Никаких советов первой помощи на экране — только «нужна срочная медицинская помощь».
+- Главный приём — «карточка яда»: на «Number …» справа рисуется белая карточка-этикетка с названием животного и двумя переключателями (рука = `POISONOUS`, клык = `VENOMOUS`), нужный горит янтарным, ниже способ (`TOUCH` / `EAT` / `BITE` / `STING`) и одна янтарная строка с главным фактом; в хуке рука и клык объясняют разницу.
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `varirata` | Varirata National Park, Papua New Guinea |
+| `durango` | Durango, Mexico |
+| `sao_paulo` | São Paulo, Brazil |
+| `shimonoseki` | Shimonoseki, Japan |
+| `agumbe` | Agumbe, India |
+| `kruger` | Kruger National Park, South Africa |
+| `sydney` | Sydney, Australia |
+| `channel_country` | The Channel Country, Australia |
+| `darwin` | Darwin, Australia |
+| `choco` | The Chocó rainforest, Colombia |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, CDC PHIL (только фото животных), NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны коллекции и слова для поиска: старые литографии птиц, японские гравюры с рыбой фугу, NASA Earth Observatory по Channel Country и Чоко, NOAA — кубомедуза и рыба-фугу); если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. PD-фото самих животных будет мало — это нормально: карты для 10 мест, спутник и анимации карточки яда (силуэты животных рисуй в коде линиями), и напиши в отчёте, где кадров было мало.
+
+**Место на диске.** Перед стартом удали `video38/visuals/work/seg` и кадры карт video38. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «1592», «1749», «1882», «1884», «1888», «1901», «1910», «1920s», «1926», «1962», «1969», «1972», «1975», «1978», «1981», «1989», «1992», «1998», «2000», «2005», «2019»; замена NOAA → «Noah»), фонемы (Varirata, Moresby, Papua, pitohui, batrachotoxin, Durango, São, Paulo, Phoneutria, Butantan, Shimonoseki, fugu, fuku, tetrodotoxin, Ito, Hirobumi, Agumbe, Ghats, Romulus, kraits, Kruger, mamba, taipan, Windorah, Chocó, Emberá — проверить на слух; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video39/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video39/render/review_720p.mp4` (до 45 МБ), `video39/render/contact_sheet_full.jpg`;
+- `video39/visuals/credits.txt` и `video39/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video39/youtube/chapters.txt`: `0:00 Intro`, `#10 Varirata National Park, Papua New Guinea`, `#9 Durango, Mexico`, `#8 São Paulo, Brazil`, `#7 Shimonoseki, Japan`, `#6 Agumbe, India`, `#5 Kruger National Park, South Africa`, `#4 Sydney, Australia`, `#3 The Channel Country, Australia`, `#2 Darwin, Australia`, `#1 The Chocó rainforest, Colombia`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video39/youtube/thumbnail.jpg` (кадр с лягушкой только если есть PD-фото, иначе запасной кадр с кубомедузой NOAA и его текст).
+
+**5. Доставка** — как для видео 25–32 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video39/video39.mp4.partNN`, рядом `video39.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
+
+## 48. Полное видео video40 + обложка
+
+Видео 40: **10 Most Dangerous Prisons in the World**. Выход — воскресенье, 17 января; видео нужно к 16 января. Задача одна на всё видео, без остановок: кадры → озвучка → монтаж → обложка → доставка. Делай задачи 45–48 по порядку.
+
+Текст: `ForbiddenEarth/video40/script/script_original.txt` (12 разделов `00_hook` … `11_outro`). План кадров, главный приём, плашки, обложка и произношение: `ForbiddenEarth/video40/script/visuals_plan.md`.
+
+**Деликатные места и приём** (подробно — в `visuals_plan.md`):
+- Заключённых не показывать вообще (ни лиц, ни групп в камерах, ни фото из пресс-туров CECOT); живых заключённых не называть.
+- Без насилия, оружия, крови, сцен казни; камеру казни Bang Kwang не показывать.
+- Мандела, Дрейфус, Капоне — только словом, без портретов; «головы-муляжи» ФБР 1962 г. не брать.
+- CECOT — нейтрально, без кадров с людьми; Port Arthur — только эпоха каторги 1833–1877.
+- Главный приём — «маршрут побега»: схема места сверху белыми линиями, пунктир из камеры упирается в главное препятствие (вода, собаки, стены, двери), янтарный крестик и строка `BLOCKED: …`; в №1 пунктир гаснет на всех четырёх сторонах и появляется `0 ESCAPES`.
+- Без портретов и крупных лиц, без водяных знаков, без кадров из фильмов и сериалов, как всегда.
+
+**1. Кадры** — как в задаче 18, что искать по каждому месту — в таблице `visuals_plan.md`:
+| Папка | Место |
+| --- | --- |
+| `port_arthur` | Port Arthur, Australia |
+| `robben_island` | Robben Island, South Africa |
+| `rikers_island` | Rikers Island, USA |
+| `bang_kwang` | Bang Kwang, Thailand |
+| `devils_island` | Devil's Island, French Guiana |
+| `petak_island` | Petak Island, Russia |
+| `black_dolphin` | Black Dolphin, Russia |
+| `alcatraz` | Alcatraz, USA |
+| `cecot` | CECOT, El Salvador |
+| `adx_florence` | ADX Florence, USA |
+
+Лицензии — как в README: Library of Congress (PD), NASA, NOAA, USGS, NPS, USFWS, Federal Bureau of Prisons (федеральные фото, PD), NSF/USAP, ESA (Copernicus Sentinel — с указанием), Wikimedia Commons (PD, CC0, CC BY, CC BY-SA), Geograph (CC BY-SA); без NC/ND, без водяных знаков. В облаке лучше всего работали LoC и NASA — начинай с них (в плане указаны конкретные коллекции и поисковые слова LoC); если Wikimedia/Openverse/Flickr ограничивают облачный IP, не обходи лимит. Карты для 10 мест. Для Black Dolphin, CECOT, Petak и Bang Kwang PD-фото самих тюрем почти нет — заранее рассчитывай на карты в разных масштабах, спутник и анимации главного приёма, и напиши об этом в отчёте.
+
+**Место на диске.** Перед стартом удали `video39/visuals/work/seg` и кадры карт video39. Исходные кадры (`visuals/src`), озвучку, `render/*.mp4`, обложки, credits и скрипты старых видео не трогай. Если перед рендером свободно меньше 1,5 ГБ — ничего другого не удаляй, остановись и напиши Алану. В отчёте — сколько места свободно до и после рендера. Папки превью поиска (`src/*/c_*`) не коммить.
+
+**2. Озвучка** — как в задаче 18: `voice_build.py` уже со словарями под этот текст (числа: «11», «21», «1517», «1745», «1833», «1834», «1852», «1877», «1895», «1899», «1917», «1932», «1934», «1938», «1953», «1961», «1962», «1963», «1964», «1965», «1994», «1996», «1997», «1999», «2000», «2004», «2013», «2018», «2023», «2025», «2026», «2027», «2032», «1600s», «1800s», «1930s»; замена ADX → «A D X»), фонемы (Eaglehawk, Tasman, Robben, Mandela, Makhanda, apartheid, Rikers, LaGuardia, Kwang, Chao, Phraya, Guiana, guillotine, Dreyfus, Vologda, Novozero, Petak, Pyatak, Sol, Iletsk, Kazakhstan, Alcatraz, Capone, CECOT, supermax, Fahrenheit — проверить на слух, особенно CECOT, Petak/Pyatak, Sol-Iletsk и «A D X»; сначала прогон `--check`), Kokoro `am_michael`, 0.95, проверка Whisper. Результат в `video40/voice/`.
+
+**3. Видео** — как в задаче 18: плашки по таблице `visuals_plan.md` (появляются с «Number …», держатся ~6 с) и главный приём видео. Результат:
+- полное видео 1920×1080, 30 fps, H.264 + AAC, −16 LUFS, до 299 МБ;
+- `video40/render/review_720p.mp4` (до 45 МБ), `video40/render/contact_sheet_full.jpg`;
+- `video40/visuals/credits.txt` и `video40/visuals/credits_youtube.txt` (не больше 3500 символов; без HTML-сущностей; без хвостов в именах авторов; в конце — «Images were cropped and color graded.»);
+- `video40/youtube/chapters.txt`: `0:00 Intro`, `#10 Port Arthur, Australia`, `#9 Robben Island, South Africa`, `#8 Rikers Island, USA`, `#7 Bang Kwang, Thailand`, `#6 Devil's Island, French Guiana`, `#5 Petak Island, Russia`, `#4 Black Dolphin, Russia`, `#3 Alcatraz, USA`, `#2 CECOT, El Salvador`, `#1 ADX Florence, USA`, `Outro`.
+
+**4. Обложка** — по разделу «Обложка» в `visuals_plan.md`, скриптом `tools/thumbnail/make_thumbnail.js` → `video40/youtube/thumbnail.jpg`.
+
+**5. Доставка** — как для видео 25–32 через ветку `fe-media`: `split -b 95M` полного mp4 → `fe-media/video40/video40.mp4.partNN`, рядом `video40.mp4.sha256` и `thumbnail.jpg`; закоммить и запушь в `fe-media`. Отдельно файлом в чат не нужно.
+
+В отчёте — длина, как получился главный приём, что послушать и проверить глазами, где кадров было мало, какой кадр взят на обложку, сколько места на диске, что лежит в `fe-media`.
