@@ -1,0 +1,19 @@
+agu_01 snake charmer with the snake (person close)
+agu_02 snake charmers (people close)
+cha_06 four-panel composite
+dur_04 a yacht named Scorpion
+dur_05 a yacht named Scorpion
+kru_02 Transvaal near Johannesburg, not Kruger
+shi_01 print with two figures close
+sao_03 unclear place, station hardware in frame
+dur_07 full moon over the horizon, not Durango
+agu_04 too dark, horizon only
+agu_06 Himalayas and China, not Agumbe
+kru_05 anteater is South American
+var_03 false-colour radar
+sao_05 spider on a web (the wandering spider builds none)
+shi_04 lobster print
+syd_06 too small (500 px)
+cho_01 radar of a volcano in the south, not the Chocó
+cho_02 Puracé waterfall in Cauca, the Andes, not the Chocó
+cho_03 Utah lake (catalogue mix-up)

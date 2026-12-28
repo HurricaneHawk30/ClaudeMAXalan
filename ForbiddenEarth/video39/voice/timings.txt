@@ -1,0 +1,16 @@
+Forbidden Earth - video39 - full.mp3 (Kokoro am_michael, speed 0.95)
+section          start        end          length
+00_hook          00:00.000  00:28.925   28.925s
+01_varirata      00:29.725  01:39.975   70.250s
+02_durango       01:40.775  02:55.200   74.425s
+03_sao_paulo     02:56.000  04:06.300   70.300s
+04_shimonoseki   04:07.100  05:21.425   74.325s
+05_agumbe        05:22.225  06:34.300   72.075s
+06_kruger        06:35.100  07:46.225   71.125s
+07_sydney        07:47.025  08:57.075   70.050s
+08_channel_country 08:57.875  10:08.625   70.750s
+09_darwin        10:09.425  11:20.975   71.550s
+10_choco         11:21.775  12:36.825   75.050s
+11_outro         12:37.625  12:56.400   18.775s
+
+TOTAL            12:56.400  (776.400s)
